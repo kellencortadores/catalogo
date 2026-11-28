@@ -1,215 +1,558 @@
 {
- "atualizado": "2026-11-27T21:58:26",
+ "atualizado": "2026-11-28T15:36:55",
  "produtos": [
   {
-   "titulo": "Dia das Mães",
+   "titulo": "Dia Das Mães",
    "tema": "Dia das Mães",
    "url": "Dia%20das%20M%C3%A3es/Dia%20das%20M%C3%A3es.html",
    "imagem": "_capas/produtos/dia-das-maes-dia-das-maes.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Cenouras",
+   "titulo": "Páscoa - Cenouras",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Cenouras.html",
    "imagem": "_capas/produtos/pascoa-cenouras.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Coelhos",
+   "titulo": "Páscoa - Coelhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Coelhos.html",
    "imagem": "_capas/produtos/pascoa-coelhos.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Jogos e Quadradinhos",
+   "titulo": "Páscoa - Jogos e Quadradinhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Jogos%20e%20Quadradinhos.html",
    "imagem": "_capas/produtos/pascoa-jogos-e-quadradinhos.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Kits",
+   "titulo": "Páscoa - Kits",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Kits.html",
    "imagem": "_capas/produtos/pascoa-kits.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Outros",
+   "titulo": "Páscoa - Outros",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Outros.html",
    "imagem": "_capas/produtos/pascoa-outros.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Ovos",
+   "titulo": "Páscoa - Ovos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Ovos.html",
    "imagem": "_capas/produtos/pascoa-ovos.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Paletas e Palitinhos",
+   "titulo": "Páscoa - Paletas e Palitinhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Paletas%20e%20Palitinhos.html",
    "imagem": "_capas/produtos/pascoa-paletas-e-palitinhos.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Pintinhos",
+   "titulo": "Páscoa - Pintinhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Pintinhos.html",
    "imagem": "_capas/produtos/pascoa-pintinhos.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Religioso",
+   "titulo": "Páscoa - Religioso",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Religioso.html",
    "imagem": "_capas/produtos/pascoa-religioso.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Tags e Frases",
+   "titulo": "Páscoa - Tags e Frases",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/Tags%20e%20Frases.html",
    "imagem": "_capas/produtos/pascoa-tags-e-frases.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Arvore de Natal",
+   "titulo": "Árvore de Natal",
    "tema": "Natal",
    "url": "Natal/arvore_de_natal.html",
    "imagem": "_capas/produtos/natal-arvore-de-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Árvore de Natal (Kit 4 em 1) (Mod.1) 15cm",
+     "modelo": "Árvore de Natal Kit 4 em 1 (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Árvore de Natal (Linzer) (Mod.1) 5,5cm",
+     "modelo": "Árvore de Natal Linzer (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 6cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 7cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 8cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.10) 6cm",
+     "modelo": "Árvore de Natal (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.10) 7cm",
+     "modelo": "Árvore de Natal (Mod.10)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.11) 8cm",
+     "modelo": "Árvore de Natal (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.12) 5cm",
+     "modelo": "Árvore de Natal (Mod.12)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.12) 6cm",
+     "modelo": "Árvore de Natal (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.13) 6cm",
+     "modelo": "Árvore de Natal (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.13) 8cm",
+     "modelo": "Árvore de Natal (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 10cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 12cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "12cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 6cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 8cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 9cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 5cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 6cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 8cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.16) 6cm",
+     "modelo": "Árvore de Natal (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.16) 7cm",
+     "modelo": "Árvore de Natal (Mod.16)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.18) 4cm",
+     "modelo": "Árvore de Natal (Mod.18)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.18) 5cm",
+     "modelo": "Árvore de Natal (Mod.18)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.19) 6cm",
+     "modelo": "Árvore de Natal (Mod.19)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.2) 8cm",
+     "modelo": "Árvore de Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.20) 6cm",
+     "modelo": "Árvore de Natal (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.20) 7cm",
+     "modelo": "Árvore de Natal (Mod.20)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.21) 8cm",
+     "modelo": "Árvore de Natal (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.22) 8,5cm",
+     "modelo": "Árvore de Natal (Mod.22)",
+     "tamanho": "8,5cm",
+     "preco": 13.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.22) 8cm",
+     "modelo": "Árvore de Natal (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.23) 12cm",
+     "modelo": "Árvore de Natal (Mod.23)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.25) 8cm",
+     "modelo": "Árvore de Natal (Mod.25)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.26) 9cm",
+     "modelo": "Árvore de Natal (Mod.26)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.27) 12cm",
+     "modelo": "Árvore de Natal (Mod.27)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.27) 14cm",
+     "modelo": "Árvore de Natal (Mod.27)",
+     "tamanho": "14cm",
+     "preco": 19.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.28) 6cm",
+     "modelo": "Árvore de Natal (Mod.28)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.29) 6cm",
+     "modelo": "Árvore de Natal (Mod.29)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.3) 8cm",
+     "modelo": "Árvore de Natal (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.30) 6cm",
+     "modelo": "Árvore de Natal (Mod.30)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.31) 7,5cm",
+     "modelo": "Árvore de Natal (Mod.31)",
+     "tamanho": "7,5cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.31) 7cm",
+     "modelo": "Árvore de Natal (Mod.31)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.32) 8cm",
+     "modelo": "Árvore de Natal (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.33) 6,5cm",
+     "modelo": "Árvore de Natal (Mod.33)",
+     "tamanho": "6,5cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.34) 6cm",
+     "modelo": "Árvore de Natal (Mod.34)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.4) 6cm",
+     "modelo": "Árvore de Natal (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.4) 9cm",
+     "modelo": "Árvore de Natal (Mod.4)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.5) 8cm",
+     "modelo": "Árvore de Natal (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.6) 21cm",
+     "modelo": "Árvore de Natal (Mod.6)",
+     "tamanho": "21cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.7) 6cm",
+     "modelo": "Árvore de Natal (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.8) 8cm",
+     "modelo": "Árvore de Natal (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.9) 8cm",
+     "modelo": "Árvore de Natal (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ]
   },
   {
-   "titulo": "Bengala de Natal",
+   "titulo": "Bengala De Natal",
    "tema": "Natal",
    "url": "Natal/bengala_de_natal.html",
    "imagem": "_capas/produtos/natal-bengala-de-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Boneco de Gengibre",
+   "titulo": "Boneco De Gengibre",
    "tema": "Natal",
    "url": "Natal/boneco_de_gengibre.html",
    "imagem": "_capas/produtos/natal-boneco-de-gengibre.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Boneco de Neve",
+   "titulo": "Boneco De Neve",
    "tema": "Natal",
    "url": "Natal/boneco_de_neve.html",
    "imagem": "_capas/produtos/natal-boneco-de-neve.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Casinha Natal",
+   "titulo": "Casinhas De Natal",
    "tema": "Natal",
    "url": "Natal/casinha_natal.html",
    "imagem": "_capas/produtos/natal-casinha-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
    "titulo": "Casinha Natal 3D",
    "tema": "Natal",
    "url": "Natal/casinha_natal_3d.html",
    "imagem": "_capas/produtos/natal-casinha-natal-3d.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Globo de Neve",
+   "titulo": "Globo De Neve",
    "tema": "Natal",
    "url": "Natal/globo_de_neve.html",
    "imagem": "_capas/produtos/natal-globo-de-neve.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
    "titulo": "Guirlanda",
    "tema": "Natal",
    "url": "Natal/guirlanda.html",
    "imagem": "_capas/produtos/natal-guirlanda.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Kits Mini Natal",
+   "titulo": "Kit Mini Natal",
    "tema": "Natal",
    "url": "Natal/kits_mini_natal.html",
    "imagem": "_capas/produtos/natal-kits-mini-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Mamae Noel",
+   "titulo": "Mamãe Noel",
    "tema": "Natal",
    "url": "Natal/mamae_noel.html",
    "imagem": "_capas/produtos/natal-mamae-noel.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Montadinhos Natal",
+   "titulo": "Kit Montadinhos De Natal",
    "tema": "Natal",
    "url": "Natal/montadinhos_natal.html",
    "imagem": "_capas/produtos/natal-montadinhos-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Paletas Natal",
+   "titulo": "Paletas De Natal",
    "tema": "Natal",
    "url": "Natal/paletas_natal.html",
    "imagem": "_capas/produtos/natal-paletas-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
    "titulo": "Papai Noel",
    "tema": "Natal",
    "url": "Natal/papai_noel.html",
    "imagem": "_capas/produtos/natal-papai-noel.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Presepios",
+   "titulo": "Presépio",
    "tema": "Natal",
    "url": "Natal/presepios.html",
    "imagem": "_capas/produtos/natal-presepios.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Quebra Nozes",
+   "titulo": "Quebra-Nozes",
    "tema": "Natal",
    "url": "Natal/quebra_nozes.html",
    "imagem": "_capas/produtos/natal-quebra-nozes.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Renas",
+   "titulo": "Rena",
    "tema": "Natal",
    "url": "Natal/renas.html",
    "imagem": "_capas/produtos/natal-renas.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Sagrada Familia",
+   "titulo": "Sagrada Família",
    "tema": "Natal",
    "url": "Natal/sagrada_familia.html",
    "imagem": "_capas/produtos/natal-sagrada-familia.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
-   "titulo": "Tags Natal",
+   "titulo": "Tags - Natal",
    "tema": "Natal",
    "url": "Natal/tags_natal.html",
    "imagem": "_capas/produtos/natal-tags-natal.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   },
   {
    "titulo": "Capivara",
    "tema": "Animais",
    "url": "Animais/capivara.html",
    "imagem": "_capas/produtos/animais-capivara.jpg",
-   "palavras": []
+   "palavras": [],
+   "itens": []
   }
  ]
 }

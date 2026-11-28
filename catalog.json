@@ -58,7 +58,9 @@
       "name": "Animais",
       "folder": "Animais",
       "cover": "_capas/capa-animais.png",
-      "subimgs": {}
+      "subimgs": {
+        "capivara.html": "Animais/_capas/capivara.png"
+      }
     }
   ]
 }
