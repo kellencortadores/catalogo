@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T15:36:55",
+ "atualizado": "2026-11-29T15:48:40",
  "produtos": [
   {
    "titulo": "Dia Das Mães",
@@ -8,6 +8,21 @@
    "imagem": "_capas/produtos/dia-das-maes-dia-das-maes.jpg",
    "palavras": [],
    "itens": []
+  },
+  {
+   "titulo": "Carrinhos de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/carrinhos_de_pascoa.html",
+   "imagem": "",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Carrinho de Páscoa (Mod.1) 7cm",
+     "modelo": "Carrinho de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
   },
   {
    "titulo": "Páscoa - Cenouras",
@@ -40,6 +55,87 @@
    "imagem": "_capas/produtos/pascoa-kits.jpg",
    "palavras": [],
    "itens": []
+  },
+  {
+   "titulo": "Kits de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/kits_de_pascoa.html",
+   "imagem": "",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Coelhos Fofos (Mod.1) 8cm",
+     "modelo": "Kit Coelhos Fofos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Kit Cristina de Páscoa (Mod.1) 10cm",
+     "modelo": "Kit Cristina de Páscoa (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 25.0
+    },
+    {
+     "nome": "Kit Equezia (Mod.1) 11cm",
+     "modelo": "Kit Equezia (Mod.1)",
+     "tamanho": "11cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Kit Gabriela de Páscoa (Mod.1) 6cm",
+     "modelo": "Kit Gabriela de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Gabriela de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Gabriela de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 63.0
+    },
+    {
+     "nome": "Kit Happy Easter de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Happy Easter de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Kit Joyce de Páscoa (Mod.1) 7cm",
+     "modelo": "Kit Joyce de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Kit Keila de Páscoa (Mod.1) 6cm",
+     "modelo": "Kit Keila de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Kit Melanie de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Melanie de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Kit Orelhudos (Mod.1) 9cm",
+     "modelo": "Kit Orelhudos (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Kit Patrícia de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Patrícia de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Kit Thatiane Dantas de Páscoa (Mod.1) 5,5cm",
+     "modelo": "Kit Thatiane Dantas de Páscoa (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 60.0
+    }
+   ]
   },
   {
    "titulo": "Páscoa - Outros",
