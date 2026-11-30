@@ -629,105 +629,6 @@ function compartilharLista(){
   if(POP&&canal){canal.postMessage({lista:t,id:cur});avisoRapido("✔ Lista enviada para a caixa de mensagem da janela principal.");return}
   colocarNaCaixa(t);
 }
-// ---- lista como imagem: cartão com foto, nome, tamanho e preço de cada item, enviado como foto na conversa ----
-const carregarImg=src=>new Promise(ok=>{if(!src)return ok(null);const i=new Image();i.crossOrigin="anonymous";i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=src});
-// fotos dos itens: cada página de produto do catálogo traz a foto de cada modelo/tamanho dentro do próprio HTML (.card[data-nome] img)
-const paginasCatalogo={};
-function fotosDaPagina(url){
-  if(!paginasCatalogo[url])paginasCatalogo[url]=fetch(CATALOGO_URL+url,{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{
-    const mapa={},d=new DOMParser().parseFromString(t,"text/html");
-    d.querySelectorAll(".card[data-nome]").forEach(c=>{const im=c.querySelector("img"),s=im&&im.getAttribute("src");if(s)mapa[c.getAttribute("data-nome").trim()]=s});
-    return mapa;
-  }).catch(()=>({}));
-  return paginasCatalogo[url];
-}
-async function fotoDoItem(m){
-  const msg=cache[m.msg||m.mid];
-  if(msg&&typeof msg.imagem==="string"&&msg.imagem.startsWith("data:image/"))return msg.imagem;
-  const nome=nomeOrc(m).trim();
-  let q=null;
-  if(m.origem==="catalogo"&&m.modelo)q=produtos.find(r=>m.modelo.url&&r.url===m.modelo.url)||produtos.find(r=>r.titulo===m.modelo.titulo&&r.tema===m.modelo.tema);
-  if(!q)q=produtos.find(r=>(r.itens||[]).some(i=>i.nome===nome));
-  if(q){
-    const f=(await fotosDaPagina(q.url))[nome];
-    if(f)return f;
-    if(q.imagem)return CATALOGO_URL+q.imagem;
-  }
-  if(msg&&typeof msg.imagem==="string"&&msg.imagem.startsWith(CATALOGO_URL))return msg.imagem;
-  return "";
-}
-function cortar(x,t,max){if(x.measureText(t).width<=max)return t;while(t.length>1&&x.measureText(t+"…").width>max)t=t.slice(0,-1);return t+"…"}
-async function imagemDaLista(L,semEnvio){
-  const Li=L.filter(m=>!ehEnvio(m)),Le=L.filter(ehEnvio);
-  const fotos=await Promise.all(Li.map(async m=>carregarImg(await fotoDoItem(m))));
-  const W=900,P=40,TOP=130,LH=140,FOOT=(Le.length||semEnvio)?80:0;
-  const comTotal=Li.length>0&&!Li.some(m=>!m.preco);
-  const H=TOP+Li.length*LH+FOOT+(comTotal?80:0)+70;
-  const FONTE="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
-  for(const [esc,q] of [[1,.85],[.8,.75],[.6,.7],[.45,.6]]){
-    const c=document.createElement("canvas");c.width=Math.round(W*esc);c.height=Math.round(H*esc);
-    const x=c.getContext("2d");x.scale(esc,esc);x.textBaseline="middle";
-    x.fillStyle="#fff";x.fillRect(0,0,W,H);
-    x.fillStyle="#6B2D5C";x.fillRect(0,0,W,TOP-20);
-    x.fillStyle="#fff";x.font="bold 40px "+FONTE;x.fillText("Kellen Cortadores",P,42);
-    x.font="28px "+FONTE;x.fillText("Itens separados para você",P,84);
-    Li.forEach((m,i)=>{
-      const y=TOP+i*LH;
-      x.fillStyle="#F6F2FA";x.fillRect(P,y+15,110,110);
-      const f=fotos[i];
-      if(f){const r=Math.min(110/f.width,110/f.height),w=f.width*r,h=f.height*r;x.drawImage(f,P+(110-w)/2,y+15+(110-h)/2,w,h)}
-      const tx=P+110+24,preco=m.preco?fmtBRL(m.preco):"";
-      x.font="bold 30px "+FONTE;const lp=preco?x.measureText(preco).width+20:0;
-      x.fillStyle="#2A1F2D";x.fillText(cortar(x,(m.nome||"Item").trim(),W-P-tx-lp),tx,y+(m.tamanho?55:70));
-      if(m.tamanho){x.font="24px "+FONTE;x.fillStyle="#6D6174";x.fillText(m.tamanho,tx,y+92)}
-      if(preco){x.font="bold 30px "+FONTE;x.fillStyle="#6B2D5C";x.textAlign="right";x.fillText(preco,W-P,y+70);x.textAlign="left"}
-      x.fillStyle="#E4DCEC";x.fillRect(P,y+LH-1,W-2*P,2);
-    });
-    let y=TOP+Li.length*LH;
-    if(FOOT){
-      x.fillStyle="#2A1F2D";x.font="bold 28px "+FONTE;
-      x.fillText(Le.length?"Envio: "+Le.map(nomeOrc).join(" + "):"Retirada (sem envio)",P,y+40);
-      if(Le.some(m=>m.preco)){x.textAlign="right";x.fillStyle="#6B2D5C";x.fillText(fmtBRL(somaMarcas(Le)),W-P,y+40);x.textAlign="left"}
-      y+=FOOT;
-    }
-    if(comTotal){
-      x.fillStyle="#FFE9A8";x.fillRect(P,y+5,W-2*P,70);
-      x.fillStyle="#2A1F2D";x.font="bold 32px "+FONTE;x.fillText(Le.length?"Total com envio":"Total",P+20,y+40);
-      x.textAlign="right";x.fillText(fmtBRL(somaMarcas(L)),W-P-20,y+40);x.textAlign="left";
-      y+=80;
-    }
-    x.fillStyle="#6D6174";x.font="22px "+FONTE;x.textAlign="center";x.fillText("Se estiver tudo certo, me avise para seguirmos!",W/2,H-35);x.textAlign="left";
-    const d=c.toDataURL("image/jpeg",q);
-    if(d.length<900000)return d;
-  }
-  throw new Error("lista grande demais para uma imagem");
-}
-function fecharPrevia(){const o=$("previaLista");if(o)o.remove()}
-async function listaComoImagem(){
-  const c=chats.find(x=>x.id===cur)||{},L=listaMarcas(cur),chatId=cur;if(!L.length)return;
-  const zero=L.filter(m=>!m.preco&&!ehEnvio(m));
-  if(zero.length&&!confirm("Estes itens estão sem valor e vão aparecer na imagem sem preço (o total não será mostrado):\n\n"+zero.map(m=>"- "+nomeOrc(m)).join("\n")+"\n\nOK para continuar?"))return;
-  erro("");aviso("Montando a imagem…");
-  let img;
-  try{img=await imagemDaLista(L,!!c.semEnvio)}catch(err){aviso("");erro("Não consegui montar a imagem: "+(err.message||err));return}
-  aviso("");fecharPrevia();
-  const ov=document.createElement("div");ov.id="previaLista";ov.setAttribute("role","dialog");ov.setAttribute("aria-modal","true");ov.setAttribute("aria-label","Pré-visualização da lista");
-  ov.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px";
-  const im=document.createElement("img");im.src=img;im.alt="Lista de itens para a cliente";im.style.cssText="max-width:100%;min-height:0;flex:1 1 auto;object-fit:contain;border-radius:8px;background:#fff";
-  const bar=document.createElement("div");bar.className="ch";bar.style.justifyContent="center";
-  const env=btn("📤 Enviar para a cliente",async()=>{
-    env.disabled=true;erro("");
-    const b=writeBatch(db);
-    b.set(doc(collection(db,"chats",chatId,"messages")),{de:"loja",texto:"",imagem:img,criado:serverTimestamp()});
-    b.set(doc(db,"chats",chatId),{ultima:"Você: 🖼 Lista de itens",atualizado:serverTimestamp(),naoLidas:0},{merge:true});
-    try{await b.commit();fecharPrevia();avisoRapido("✔ Lista enviada para a cliente.")}
-    catch(err){env.disabled=false;erro("Não consegui enviar a lista: "+(err.code||err.message))}
-  });
-  bar.append(env,btn("Cancelar",fecharPrevia,"sec"));
-  ov.append(im,bar);ov.tabIndex=-1;
-  ov.addEventListener("keydown",e=>{if(e.key==="Escape")fecharPrevia()});
-  document.body.appendChild(ov);env.focus();
-}
 // ---- etapas do pedido: 1) itens  2) envio  3) pronto (copiar) ----
 let concluiu=false,reabrir=false,envSel="",envPreco="";
 const zerarEtapas=()=>{concluiu=false;reabrir=false;envSel="";envPreco=""};
@@ -785,7 +686,7 @@ function desenharPedidos(){
   if(etapa==="pronto"&&Le.length)t.textContent+=" + envio "+fmtBRL(somaMarcas(Le))+" = "+fmtBRL(somaMarcas(L));
   top.appendChild(t);
   if(etapa==="itens"&&Li.length)top.append(btn("✅ Concluir itens e definir envio",()=>{concluiu=true;desenharPedidos()}));
-  if(Li.length)top.append(btn("💬 Enviar lista na conversa",compartilharLista,"sec"),btn("🖼 Enviar lista como imagem",listaComoImagem,"sec"));
+  if(Li.length)top.append(btn("💬 Enviar lista na conversa",compartilharLista,"sec"));
   if(etapa==="pronto")top.append(btn("💰 Copiar orçamento",copiarOrcamento),btn("📁 Copiar para atalhos",copiarParaAtalhos),btn("📋 Copiar resumo",copiarResumo));
   p.appendChild(top);
   if(!L.length){const v=document.createElement("div");v.className="vazio";v.textContent="Toque em “📌 Marcar” numa mensagem (no computador ele aparece ao passar o mouse) para destacar um item (catálogo ou logomarca) e anotar nome, tamanho e observações. O envio é definido numa etapa separada.";p.appendChild(v)}
