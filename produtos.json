@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T15:48:40",
+ "atualizado": "2026-11-29T22:44:24",
  "produtos": [
   {
    "titulo": "Dia Das Mães",
@@ -10,57 +10,1291 @@
    "itens": []
   },
   {
-   "titulo": "Carrinhos de Páscoa",
+   "titulo": "Cenoura",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/carrinhos_de_pascoa.html",
-   "imagem": "",
+   "url": "P%C3%A1scoa/cenoura.html",
+   "imagem": "_capas/produtos/pascoa-cenoura.jpg",
    "palavras": [],
    "itens": [
     {
-     "nome": "Carrinho de Páscoa (Mod.1) 7cm",
-     "modelo": "Carrinho de Páscoa (Mod.1)",
+     "nome": "Carreta de Cenouras (Mod.1) 7cm",
+     "modelo": "Carreta de Cenouras (Mod.1)",
      "tamanho": "7cm",
      "preco": 22.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 10cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 4cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 5cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 6cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 8cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.10) 6cm",
+     "modelo": "Cenoura (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.11) 8cm",
+     "modelo": "Cenoura (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.12) 8cm",
+     "modelo": "Cenoura (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.13) 5cm",
+     "modelo": "Cenoura (Mod.13)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.13) 6cm",
+     "modelo": "Cenoura (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.14) 6cm",
+     "modelo": "Cenoura (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.15) 9cm",
+     "modelo": "Cenoura (Mod.15)",
+     "tamanho": "9cm",
+     "preco": 29.0
+    },
+    {
+     "nome": "Cenoura (Mod.16) 6cm",
+     "modelo": "Cenoura (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.16) 8cm",
+     "modelo": "Cenoura (Mod.16)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.17) 6cm",
+     "modelo": "Cenoura (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.18) 6cm",
+     "modelo": "Cenoura (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.19) 5cm",
+     "modelo": "Cenoura (Mod.19)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.2) 8cm",
+     "modelo": "Cenoura (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 4cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 5cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 6cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 8cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 5cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 6cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 8cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.5) 6cm",
+     "modelo": "Cenoura (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.5) 8cm",
+     "modelo": "Cenoura (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 5cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 6cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 8cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.7) 8cm",
+     "modelo": "Cenoura (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.8) 10cm",
+     "modelo": "Cenoura (Mod.8)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Cenoura (Mod.8) 8cm",
+     "modelo": "Cenoura (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.9) 8cm",
+     "modelo": "Cenoura (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 23.0
+    },
+    {
+     "nome": "Cortador Múltiplo para Mini Carimbo de Cenoura (Mod.1) 4cm",
+     "modelo": "Cortador Múltiplo para Mini Carimbo de Cenoura (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 75.0
     }
    ]
   },
   {
-   "titulo": "Páscoa - Cenouras",
+   "titulo": "Coelhos",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Cenouras.html",
-   "imagem": "_capas/produtos/pascoa-cenouras.jpg",
-   "palavras": [],
-   "itens": []
-  },
-  {
-   "titulo": "Páscoa - Coelhos",
-   "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Coelhos.html",
+   "url": "P%C3%A1scoa/coelhos.html",
    "imagem": "_capas/produtos/pascoa-coelhos.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Casal de Coelhos (Mod.1) 8cm",
+     "modelo": "Casal de Coelhos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Casal de Coelhos (Mod.2) 6cm",
+     "modelo": "Casal de Coelhos (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Coelha (Mod.1) 8cm",
+     "modelo": "Coelha (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 4cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 6cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 7cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 8cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 5cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 6cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 8cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 5cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 6cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 8cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.12) 6cm",
+     "modelo": "Coelho (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.12) 8cm",
+     "modelo": "Coelho (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.13) 8cm",
+     "modelo": "Coelho (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.14) 8cm",
+     "modelo": "Coelho (Mod.14)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 5cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 6cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 8cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.16) 6cm",
+     "modelo": "Coelho (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.16) 8cm",
+     "modelo": "Coelho (Mod.16)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.17) 6cm",
+     "modelo": "Coelho (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.17) 8cm",
+     "modelo": "Coelho (Mod.17)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.18) 8cm",
+     "modelo": "Coelho (Mod.18)",
+     "tamanho": "8cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Coelho (Mod.19) 8cm",
+     "modelo": "Coelho (Mod.19)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 6cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 7cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 8cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.20) 6cm",
+     "modelo": "Coelho (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.20) 8cm",
+     "modelo": "Coelho (Mod.20)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.21) 8cm",
+     "modelo": "Coelho (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.22) 8cm",
+     "modelo": "Coelho (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.23) 6cm",
+     "modelo": "Coelho (Mod.23)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.23) 8cm",
+     "modelo": "Coelho (Mod.23)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 12cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 15cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "15cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 6cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 8cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.25) 8cm",
+     "modelo": "Coelho (Mod.25)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.26) 8cm",
+     "modelo": "Coelho (Mod.26)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.27) 8cm",
+     "modelo": "Coelho (Mod.27)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.28) 6cm",
+     "modelo": "Coelho (Mod.28)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.28) 8cm",
+     "modelo": "Coelho (Mod.28)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.29) 4cm",
+     "modelo": "Coelho (Mod.29)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.29) 8cm",
+     "modelo": "Coelho (Mod.29)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.3) 8cm",
+     "modelo": "Coelho (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.30) 8cm",
+     "modelo": "Coelho (Mod.30)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 6cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 7cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 8cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 5cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 6cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 8cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.33) 6cm",
+     "modelo": "Coelho (Mod.33)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.33) 8cm",
+     "modelo": "Coelho (Mod.33)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 10cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 7cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 8cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.35) 8cm",
+     "modelo": "Coelho (Mod.35)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.36) 10cm",
+     "modelo": "Coelho (Mod.36)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.36) 8cm",
+     "modelo": "Coelho (Mod.36)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.37) 7cm",
+     "modelo": "Coelho (Mod.37)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.37) 8cm",
+     "modelo": "Coelho (Mod.37)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 5cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 6cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 8cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.39) 8cm",
+     "modelo": "Coelho (Mod.39)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 6cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 7cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 8cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 6cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 7cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 8cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.41) 8cm",
+     "modelo": "Coelho (Mod.41)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 4cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 5cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 8cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.43) 8cm",
+     "modelo": "Coelho (Mod.43)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.44) 10cm",
+     "modelo": "Coelho (Mod.44)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.44) 8cm",
+     "modelo": "Coelho (Mod.44)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 10cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 6cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 7cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 8cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.46) 8cm",
+     "modelo": "Coelho (Mod.46)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.47) 8cm",
+     "modelo": "Coelho (Mod.47)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.48) 6cm",
+     "modelo": "Coelho (Mod.48)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.48) 8cm",
+     "modelo": "Coelho (Mod.48)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.49) 10cm",
+     "modelo": "Coelho (Mod.49)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.49) 8cm",
+     "modelo": "Coelho (Mod.49)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 6cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 7cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 8cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.50) 6cm",
+     "modelo": "Coelho (Mod.50)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.50) 8cm",
+     "modelo": "Coelho (Mod.50)",
+     "tamanho": "8cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coelho (Mod.51) 8cm",
+     "modelo": "Coelho (Mod.51)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.52) 6cm",
+     "modelo": "Coelho (Mod.52)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.52) 8cm",
+     "modelo": "Coelho (Mod.52)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.53) 5cm",
+     "modelo": "Coelho (Mod.53)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.54) 7cm",
+     "modelo": "Coelho (Mod.54)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.54) 8cm",
+     "modelo": "Coelho (Mod.54)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.55) 8cm",
+     "modelo": "Coelho (Mod.55)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 10cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 6cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 7cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 8cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.57) 10cm",
+     "modelo": "Coelho (Mod.57)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.57) 8cm",
+     "modelo": "Coelho (Mod.57)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 10cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 12cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 8cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.59) 10cm",
+     "modelo": "Coelho (Mod.59)",
+     "tamanho": "10cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 6cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 7cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 8cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.60) 5cm",
+     "modelo": "Coelho (Mod.60)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.61) 7cm",
+     "modelo": "Coelho (Mod.61)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.62) 6cm",
+     "modelo": "Coelho (Mod.62)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.62) 7cm",
+     "modelo": "Coelho (Mod.62)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.63) 7cm",
+     "modelo": "Coelho (Mod.63)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.64) 6cm",
+     "modelo": "Coelho (Mod.64)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.64) 8cm",
+     "modelo": "Coelho (Mod.64)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.65) 8cm",
+     "modelo": "Coelho (Mod.65)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.66) 5cm",
+     "modelo": "Coelho (Mod.66)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.66) 7cm",
+     "modelo": "Coelho (Mod.66)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.67) 8cm",
+     "modelo": "Coelho (Mod.67)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.68) 8cm",
+     "modelo": "Coelho (Mod.68)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.69) 8cm",
+     "modelo": "Coelho (Mod.69)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.7) 6cm",
+     "modelo": "Coelho (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.7) 8cm",
+     "modelo": "Coelho (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.70) 10cm",
+     "modelo": "Coelho (Mod.70)",
+     "tamanho": "10cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Coelho (Mod.71) 6cm",
+     "modelo": "Coelho (Mod.71)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.72) 5cm",
+     "modelo": "Coelho (Mod.72)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.72) 6cm",
+     "modelo": "Coelho (Mod.72)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.73) 7cm",
+     "modelo": "Coelho (Mod.73)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.74) 8cm",
+     "modelo": "Coelho (Mod.74)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.75) 6cm",
+     "modelo": "Coelho (Mod.75)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.76) 6cm",
+     "modelo": "Coelho (Mod.76)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.77) 6cm",
+     "modelo": "Coelho (Mod.77)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.78) 12cm",
+     "modelo": "Coelho (Mod.78)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.79) 12cm",
+     "modelo": "Coelho (Mod.79)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 5cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 6cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 8cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.80) 12cm",
+     "modelo": "Coelho (Mod.80)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.81) 12cm",
+     "modelo": "Coelho (Mod.81)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.82) 6cm",
+     "modelo": "Coelho (Mod.82)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.83) 7cm",
+     "modelo": "Coelho (Mod.83)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.84) 7cm",
+     "modelo": "Coelho (Mod.84)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.85) 7cm",
+     "modelo": "Coelho (Mod.85)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.86) 7cm",
+     "modelo": "Coelho (Mod.86)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.87) 7cm",
+     "modelo": "Coelho (Mod.87)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.88) 7cm",
+     "modelo": "Coelho (Mod.88)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.89) 15cm",
+     "modelo": "Coelho (Mod.89)",
+     "tamanho": "15cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Coelho (Mod.9) 6cm",
+     "modelo": "Coelho (Mod.9)",
+     "tamanho": "6cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.9) 8cm",
+     "modelo": "Coelho (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coelho (Mod.90) 6cm",
+     "modelo": "Coelho (Mod.90)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.92) 6cm",
+     "modelo": "Coelho (Mod.92)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho Carrinho (Mod.1) 8cm",
+     "modelo": "Coelho Carrinho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.1) 15cm",
+     "modelo": "Coelho Modular (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.2) 12cm",
+     "modelo": "Coelho Modular (Mod.2)",
+     "tamanho": "12cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.2) 15cm",
+     "modelo": "Coelho Modular (Mod.2)",
+     "tamanho": "15cm",
+     "preco": 36.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.3) 7cm",
+     "modelo": "Coelho Modular (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.4) 16cm",
+     "modelo": "Coelho Modular (Mod.4)",
+     "tamanho": "16cm",
+     "preco": 58.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.5) 6cm",
+     "modelo": "Coelho Modular (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 25.0
+    },
+    {
+     "nome": "Coelho na Motinha (Mod.1) 7cm",
+     "modelo": "Coelho na Motinha (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho no Palito (Mod.1) 9cm",
+     "modelo": "Coelho no Palito (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Kit Coelhos Fofos (Mod.1) 8cm",
+     "modelo": "Kit Coelhos Fofos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Jogos e Quadradinhos",
+   "titulo": "Jogo da Velha",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Jogos%20e%20Quadradinhos.html",
-   "imagem": "_capas/produtos/pascoa-jogos-e-quadradinhos.jpg",
+   "url": "P%C3%A1scoa/jogo_da_velha.html",
+   "imagem": "_capas/produtos/pascoa-jogo-da-velha.jpg",
    "palavras": [],
-   "itens": []
-  },
-  {
-   "titulo": "Páscoa - Kits",
-   "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Kits.html",
-   "imagem": "_capas/produtos/pascoa-kits.jpg",
-   "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Jogo da Velha (Mod.1) 13cm",
+     "modelo": "Jogo da Velha (Mod.1)",
+     "tamanho": "13cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.2) 12cm",
+     "modelo": "Jogo da Velha (Mod.2)",
+     "tamanho": "12cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.3) 12cm",
+     "modelo": "Jogo da Velha (Mod.3)",
+     "tamanho": "12cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.4) 15cm",
+     "modelo": "Jogo da Velha (Mod.4)",
+     "tamanho": "15cm",
+     "preco": 60.0
+    }
+   ]
   },
   {
    "titulo": "Kits de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/kits_de_pascoa.html",
-   "imagem": "",
+   "imagem": "_capas/produtos/pascoa-kits-de-pascoa.jpg",
    "palavras": [],
    "itens": [
     {
@@ -138,52 +1372,343 @@
    ]
   },
   {
-   "titulo": "Páscoa - Outros",
+   "titulo": "Ovo de Páscoa",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Outros.html",
-   "imagem": "_capas/produtos/pascoa-outros.jpg",
+   "url": "P%C3%A1scoa/ovo_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-ovo-de-pascoa.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 10cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 4cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 7cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.2) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.2) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 27.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.4) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.5) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Ovos",
+   "titulo": "Paletas",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Ovos.html",
-   "imagem": "_capas/produtos/pascoa-ovos.jpg",
+   "url": "P%C3%A1scoa/paletas.html",
+   "imagem": "_capas/produtos/pascoa-paletas.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Paletas de Páscoa (Mod.1) 8,5cm",
+     "modelo": "Paletas de Páscoa (Mod.1)",
+     "tamanho": "8,5cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Paletas de Páscoa (Mod.2) 9cm",
+     "modelo": "Paletas de Páscoa (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 70.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Paletas e Palitinhos",
+   "titulo": "Patinha de Coelho",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Paletas%20e%20Palitinhos.html",
-   "imagem": "_capas/produtos/pascoa-paletas-e-palitinhos.jpg",
+   "url": "P%C3%A1scoa/patinha_de_coelho.html",
+   "imagem": "_capas/produtos/pascoa-patinha-de-coelho.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Patinha de Coelho (Mod.1) 6cm",
+     "modelo": "Patinha de Coelho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Patinha de Coelho (Mod.1) 8cm",
+     "modelo": "Patinha de Coelho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Patinha de Coelho (Mod.2) 6cm",
+     "modelo": "Patinha de Coelho (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Pintinhos",
+   "titulo": "Pintinho da Páscoa",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Pintinhos.html",
-   "imagem": "_capas/produtos/pascoa-pintinhos.jpg",
+   "url": "P%C3%A1scoa/pintinho_da_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-pintinho-da-pascoa.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Pintinho da Páscoa (Mod.1) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.2) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.3) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.4) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Religioso",
+   "titulo": "Quadradinhos de Páscoa",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Religioso.html",
-   "imagem": "_capas/produtos/pascoa-religioso.jpg",
+   "url": "P%C3%A1scoa/quadradinhos_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-quadradinhos-de-pascoa.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Quadradinhos de Páscoa (Mod.1) 5cm",
+     "modelo": "Quadradinhos de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Quadradinhos de Páscoa (Mod.2) 6cm",
+     "modelo": "Quadradinhos de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    }
+   ]
   },
   {
-   "titulo": "Páscoa - Tags e Frases",
+   "titulo": "Religiosos",
    "tema": "Páscoa",
-   "url": "P%C3%A1scoa/Tags%20e%20Frases.html",
-   "imagem": "_capas/produtos/pascoa-tags-e-frases.jpg",
+   "url": "P%C3%A1scoa/religiosos.html",
+   "imagem": "_capas/produtos/pascoa-religiosos.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Cristo é a nossa Páscoa (Mod.1) 6,5cm",
+     "modelo": "Cristo é a nossa Páscoa (Mod.1)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Cristo é a nossa Páscoa (Mod.2) 7cm",
+     "modelo": "Cristo é a nossa Páscoa (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Ele Vive (Mod.1) 5cm",
+     "modelo": "Ele Vive (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Ele Vive (Mod.1) 6cm",
+     "modelo": "Ele Vive (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Kit Cristo Vive (Mod.1) 6cm",
+     "modelo": "Kit Cristo Vive (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 68.0
+    },
+    {
+     "nome": "Kit Religioso de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Religioso de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 90.0
+    }
+   ]
+  },
+  {
+   "titulo": "Tags - Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/tags_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-tags-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 10cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 7cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 8cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Que você tenha uma Feliz Páscoa (Mod.1) 7cm",
+     "modelo": "Que você tenha uma Feliz Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.1) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.1) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.2) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 5cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 7cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.4) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.5) 4cm",
+     "modelo": "Tag Feliz Páscoa (Mod.5)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.6) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.7) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.7) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.8) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.9) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
   },
   {
    "titulo": "Árvore de Natal",
