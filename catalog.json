@@ -73,6 +73,14 @@
       "subimgs": {
         "capivara.html": "Animais/_capas/capivara.png"
       }
+    },
+    {
+      "name": "Infantis, Dia das Crianças ou Jogos",
+      "folder": "Infantis, Dia das Crianças ou Jogos",
+      "cover": "_capas/capa-infantis-dia-das-criancas-ou-jogos.png",
+      "subimgs": {
+        "dinossauros.html": "Infantis, Dia das Crianças ou Jogos/_capas/dinossauros.png"
+      }
     }
   ]
 }

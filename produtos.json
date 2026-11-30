@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T22:44:24",
+ "atualizado": "2026-11-29T23:20:24",
  "produtos": [
   {
    "titulo": "Dia Das Mães",
@@ -2174,6 +2174,111 @@
    "imagem": "_capas/produtos/animais-capivara.jpg",
    "palavras": [],
    "itens": []
+  },
+  {
+   "titulo": "Dinossauros",
+   "tema": "Infantis, Dia das Crianças ou Jogos",
+   "url": "Infantis%2C%20Dia%20das%20Crian%C3%A7as%20ou%20Jogos/dinossauros.html",
+   "imagem": "_capas/produtos/infantis-dia-das-criancas-ou-jogos-dinossauros.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Dinossauro (Mod.2) 7cm",
+     "modelo": "Dinossauro (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Dinossauro (Mod.2) 8cm",
+     "modelo": "Dinossauro (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 6cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 7,5cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "7,5cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 7cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.2) 8cm",
+     "modelo": "Kit Dinossauros (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.3) 8cm",
+     "modelo": "Kit Dinossauros (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.4) 5cm",
+     "modelo": "Kit Dinossauros (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.5) 8cm",
+     "modelo": "Kit Dinossauros (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.6) 7cm",
+     "modelo": "Kit Dinossauros (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "modelo": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Kit Dinossauros - Esqueletos (Mod.8) 8cm",
+     "modelo": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Números Dinossauros (Mod.1) 6cm",
+     "modelo": "Números Dinossauros (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 150.0
+    },
+    {
+     "nome": "Pata de Dinossauro (Mod.1) 8cm",
+     "modelo": "Pata de Dinossauro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pterodáctilo 8cm",
+     "modelo": "Pterodáctilo",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tiranossauro 8cm",
+     "modelo": "Tiranossauro",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
   }
  ]
 }
