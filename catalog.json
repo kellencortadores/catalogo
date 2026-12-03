@@ -60,7 +60,9 @@
         "quebra_nozes.html": "Natal/_capas/quebra-nozes.png",
         "renas.html": "Natal/_capas/renas.png",
         "sagrada_familia.html": "Natal/_capas/sagrada-familia.png",
-        "tags_natal.html": "Natal/_capas/tags-natal.png"
+        "tags_natal.html": "Natal/_capas/tags-natal.png",
+        "pets_natalinos.html": "Natal/_capas/pets-natalinos.png",
+        "grinch.html": "Natal/_capas/grinch.png"
       },
       "titles": {
         "casinha_natal_3d.html": "Casinha Natal 3D"
@@ -80,6 +82,14 @@
       "cover": "_capas/capa-infantis-dia-das-criancas-ou-jogos.png",
       "subimgs": {
         "dinossauros.html": "Infantis, Dia das Crianças ou Jogos/_capas/dinossauros.png"
+      }
+    },
+    {
+      "name": "Chá de Bebê",
+      "folder": "Chá de Bebê",
+      "cover": "_capas/capa-cha-de-bebe.png",
+      "subimgs": {
+        "bebes.html": "Chá de Bebê/_capas/bebes.png"
       }
     }
   ]
