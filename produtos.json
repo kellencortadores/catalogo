@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:10:22",
+ "atualizado": "2026-12-04T16:30:25",
  "produtos": [
   {
    "titulo": "Dia Das Mães",
@@ -2032,12 +2032,79 @@
    ]
   },
   {
-   "titulo": "Bengala De Natal",
+   "titulo": "Bengala de Natal",
    "tema": "Natal",
    "url": "Natal/bengala_de_natal.html",
    "imagem": "_capas/produtos/natal-bengala-de-natal.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Bengala de Natal (Mod.1) 5cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 6cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 7cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 8cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 5cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 6cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 8cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.3) 8cm",
+     "modelo": "Bengala de Natal (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.4) 4cm",
+     "modelo": "Bengala de Natal (Mod.4)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.4) 5cm",
+     "modelo": "Bengala de Natal (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.5) 9cm",
+     "modelo": "Bengala de Natal (Mod.5)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    }
+   ]
   },
   {
    "titulo": "Boneco de Gengibre",
@@ -2601,6 +2668,75 @@
    "itens": []
   },
   {
+   "titulo": "Floco de Neve",
+   "tema": "Natal",
+   "url": "Natal/floco_de_neve.html",
+   "imagem": "_capas/produtos/natal-floco-de-neve.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Floco de Neve (Mod.1) 8cm",
+     "modelo": "Floco de Neve (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.2) 5cm",
+     "modelo": "Floco de Neve (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.2) 8cm",
+     "modelo": "Floco de Neve (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.3) 5cm",
+     "modelo": "Floco de Neve (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.3) 6cm",
+     "modelo": "Floco de Neve (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 5cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 6cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 8cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.5) 8cm",
+     "modelo": "Floco de Neve (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.6) 9cm",
+     "modelo": "Floco de Neve (Mod.6)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    }
+   ]
+  },
+  {
    "titulo": "Globo De Neve",
    "tema": "Natal",
    "url": "Natal/globo_de_neve.html",
@@ -2716,7 +2852,7 @@
      "nome": "Papai Noel (Mod.1) 9cm",
      "modelo": "Papai Noel (Mod.1)",
      "tamanho": "9cm",
-     "preco": null
+     "preco": 28.0
     },
     {
      "nome": "Papai Noel (Mod.10) 8cm",
@@ -2725,20 +2861,20 @@
      "preco": 24.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.2) 1",
-     "modelo": "2024.04.23 Papai Noel 1 (Mod.2)",
-     "tamanho": "",
-     "preco": null
+     "nome": "Papai Noel (Mod.2) 10cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 15.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.2) 2",
-     "modelo": "2024.04.23 Papai Noel 2 (Mod.2)",
-     "tamanho": "",
-     "preco": null
+     "nome": "Papai Noel (Mod.2) 6cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
     },
     {
-     "nome": "Papai Noel (Mod.11) 8cm",
-     "modelo": "Papai Noel (Mod.11)",
+     "nome": "Papai Noel (Mod.2) 8cm",
+     "modelo": "Papai Noel (Mod.2)",
      "tamanho": "8cm",
      "preco": 12.0
     },
@@ -2821,10 +2957,16 @@
      "preco": 28.0
     },
     {
-     "nome": "Papai Noel (Mod.18) 10cm",
+     "nome": "Papai Noel (Mod.18) 6cm",
      "modelo": "Papai Noel (Mod.18)",
-     "tamanho": "10cm",
-     "preco": 30.0
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.18) 8cm",
+     "modelo": "Papai Noel (Mod.18)",
+     "tamanho": "8cm",
+     "preco": 24.0
     },
     {
      "nome": "Papai Noel (Mod.19) 12cm",
@@ -2833,28 +2975,28 @@
      "preco": 15.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.2)",
-     "modelo": "2024.04.23 Papai Noel (Mod.2)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.2) 10cm",
      "modelo": "Papai Noel (Mod.2)",
      "tamanho": "10cm",
-     "preco": null
+     "preco": 30.0
     },
     {
      "nome": "Papai Noel (Mod.2) 6cm",
      "modelo": "Papai Noel (Mod.2)",
      "tamanho": "6cm",
-     "preco": null
+     "preco": 20.0
     },
     {
      "nome": "Papai Noel (Mod.2) 8cm",
      "modelo": "Papai Noel (Mod.2)",
      "tamanho": "8cm",
      "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.20) 6cm",
+     "modelo": "Papai Noel (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 10.0
     },
     {
      "nome": "Papai Noel (Mod.20) 8cm",
@@ -2962,7 +3104,7 @@
      "nome": "Papai Noel (Mod.28) 10cm",
      "modelo": "Papai Noel (Mod.28)",
      "tamanho": "10cm",
-     "preco": null
+     "preco": 15.0
     },
     {
      "nome": "Papai Noel (Mod.28) 8cm",
@@ -3196,7 +3338,7 @@
      "nome": "Papai Noel (Mod.50) 10cm",
      "modelo": "Papai Noel (Mod.50)",
      "tamanho": "10cm",
-     "preco": null
+     "preco": 30.0
     },
     {
      "nome": "Papai Noel (Mod.51)",
@@ -3232,7 +3374,7 @@
      "nome": "Papai Noel (Mod.6) 10cm",
      "modelo": "Papai Noel (Mod.6)",
      "tamanho": "10cm",
-     "preco": null
+     "preco": 30.0
     },
     {
      "nome": "Papai Noel (Mod.6) 8cm",
@@ -3328,7 +3470,7 @@
      "nome": "Papai Noel na Moto (Mod.1) 6cm",
      "modelo": "Papai Noel na Moto (Mod.1)",
      "tamanho": "6cm",
-     "preco": null
+     "preco": 20.0
     }
    ]
   },
