@@ -92,6 +92,15 @@
       "subimgs": {
         "bebes.html": "Chá de Bebê/_capas/bebes.png"
       }
+    },
+    {
+      "name": "Desenhos ou Filmes Animados",
+      "folder": "Desenhos ou Filmes Animados",
+      "cover": "_capas/capa-desenhos-ou-filmes-animados.jpg",
+      "subimgs": {
+        "harry_potter.html": "Desenhos ou Filmes Animados/_capas/harry-potter.png",
+        "minnie.html": "Desenhos ou Filmes Animados/_capas/minnie.png"
+      }
     }
   ]
 }

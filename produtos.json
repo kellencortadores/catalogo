@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T16:30:25",
+ "atualizado": "2026-12-06T16:50:19",
  "produtos": [
   {
    "titulo": "Dia Das Mães",
@@ -3771,6 +3771,126 @@
      "modelo": "Recém-Nascido Bebê na nuvem (Mod.1)",
      "tamanho": "8cm",
      "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Harry Potter",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/harry_potter.html",
+   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-harry-potter.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Harry Potter (Mod.1) 8cm",
+     "modelo": "Harry Potter (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Harry Potter 2",
+     "modelo": "Harry Potter 2 (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter",
+     "modelo": "Harry Potter (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 5cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 6cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "6cm",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 8cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 82.0
+    },
+    {
+     "nome": "Pomo de Ouro (Mod.1) 8cm",
+     "modelo": "Pomo de Ouro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": null
+    }
+   ]
+  },
+  {
+   "titulo": "Minnie",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/minnie.html",
+   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-minnie.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Lacinho Minnie (Mod.1) 6cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Lacinho Minnie (Mod.1) 8cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 6cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 8cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
     }
    ]
   }
