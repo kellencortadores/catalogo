@@ -1,0 +1,5 @@
+﻿Itens sem preço - Frases de Agradecimento
+Crie na pasta de cada item um arquivo R$00,00.txt (ex.: R$22,00.txt) e gere o HTML de novo.
+
+- Gratidão (Mod.1)
+    pasta: C:\Users\Acer\Desktop\1 - Kellen Cortadores\2 - Catálogo\1 - Biscoitos\Tags - Gerais\Frases de Agradecimento\Gratidão (Mod.1)

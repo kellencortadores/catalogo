@@ -1,0 +1,4902 @@
+{
+ "atualizado": "2026-12-19T10:49:08",
+ "produtos": [
+  {
+   "titulo": "Carrinhos de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/carrinhos_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-carrinhos-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Carrinho de Páscoa (Mod.1) 7cm",
+     "modelo": "Carrinho de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Carrinho de Páscoa (Mod.2) 7cm",
+     "modelo": "Carrinho de Páscoa (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
+  },
+  {
+   "titulo": "Casinha de Coelho",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/casinha_de_coelho.html",
+   "imagem": "_capas/produtos/pascoa-casinha-de-coelho.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Casinha de Coelho (Mod.1) 9cm",
+     "modelo": "Casinha de Coelho (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 40.0
+    }
+   ]
+  },
+  {
+   "titulo": "Casinha de Ovos",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/casinha_de_ovos.html",
+   "imagem": "_capas/produtos/pascoa-casinha-de-ovos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Casinha de Ovos (Mod.1) 12cm",
+     "modelo": "Casinha de Ovos (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 40.0
+    }
+   ]
+  },
+  {
+   "titulo": "Cenoura",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/cenoura.html",
+   "imagem": "_capas/produtos/pascoa-cenoura.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cenoura (Mod.1) 10cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 4cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 5cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 6cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.1) 8cm",
+     "modelo": "Cenoura (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.10) 6cm",
+     "modelo": "Cenoura (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.11) 8cm",
+     "modelo": "Cenoura (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.12) 8cm",
+     "modelo": "Cenoura (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.13) 5cm",
+     "modelo": "Cenoura (Mod.13)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.13) 6cm",
+     "modelo": "Cenoura (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.14) 6cm",
+     "modelo": "Cenoura (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.15) 9cm",
+     "modelo": "Cenoura (Mod.15)",
+     "tamanho": "9cm",
+     "preco": 29.0
+    },
+    {
+     "nome": "Cenoura (Mod.16) 6cm",
+     "modelo": "Cenoura (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.16) 8cm",
+     "modelo": "Cenoura (Mod.16)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.17) 6cm",
+     "modelo": "Cenoura (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.18) 6cm",
+     "modelo": "Cenoura (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.19) 5cm",
+     "modelo": "Cenoura (Mod.19)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.2) 8cm",
+     "modelo": "Cenoura (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.20) 6cm",
+     "modelo": "Cenoura (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 4cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 5cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 6cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.3) 8cm",
+     "modelo": "Cenoura (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 5cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 6cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.4) 8cm",
+     "modelo": "Cenoura (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.5) 6cm",
+     "modelo": "Cenoura (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cenoura (Mod.5) 8cm",
+     "modelo": "Cenoura (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 5cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 6cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Cenoura (Mod.6) 8cm",
+     "modelo": "Cenoura (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.7) 8cm",
+     "modelo": "Cenoura (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.8) 10cm",
+     "modelo": "Cenoura (Mod.8)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Cenoura (Mod.8) 8cm",
+     "modelo": "Cenoura (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Cenoura (Mod.9) 8cm",
+     "modelo": "Cenoura (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 23.0
+    },
+    {
+     "nome": "Cortador Múltiplo para Mini Carimbo de Cenoura (Mod.1) 4cm",
+     "modelo": "Cortador Múltiplo para Mini Carimbo de Cenoura (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 75.0
+    }
+   ]
+  },
+  {
+   "titulo": "Coelhos",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/coelhos.html",
+   "imagem": "_capas/produtos/pascoa-coelhos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Casal de Coelhos (Mod.1) 8cm",
+     "modelo": "Casal de Coelhos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Casal de Coelhos (Mod.2) 6cm",
+     "modelo": "Casal de Coelhos (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Coelha (Mod.1) 8cm",
+     "modelo": "Coelha (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 4cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 6cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 7cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.1) 8cm",
+     "modelo": "Coelho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 5cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 6cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.10) 8cm",
+     "modelo": "Coelho (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 5cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 6cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.11) 8cm",
+     "modelo": "Coelho (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.12) 6cm",
+     "modelo": "Coelho (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.12) 8cm",
+     "modelo": "Coelho (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.13) 8cm",
+     "modelo": "Coelho (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.14) 8cm",
+     "modelo": "Coelho (Mod.14)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 5cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 6cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.15) 8cm",
+     "modelo": "Coelho (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.16) 6cm",
+     "modelo": "Coelho (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.16) 8cm",
+     "modelo": "Coelho (Mod.16)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.17) 6cm",
+     "modelo": "Coelho (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.17) 8cm",
+     "modelo": "Coelho (Mod.17)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.18) 8cm",
+     "modelo": "Coelho (Mod.18)",
+     "tamanho": "8cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Coelho (Mod.19) 8cm",
+     "modelo": "Coelho (Mod.19)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 6cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 7cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.2) 8cm",
+     "modelo": "Coelho (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.20) 6cm",
+     "modelo": "Coelho (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.20) 8cm",
+     "modelo": "Coelho (Mod.20)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.21) 8cm",
+     "modelo": "Coelho (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.22) 8cm",
+     "modelo": "Coelho (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.23) 6cm",
+     "modelo": "Coelho (Mod.23)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.23) 8cm",
+     "modelo": "Coelho (Mod.23)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 6cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.24) 8cm",
+     "modelo": "Coelho (Mod.24)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.25) 8cm",
+     "modelo": "Coelho (Mod.25)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.26) 8cm",
+     "modelo": "Coelho (Mod.26)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.27) 8cm",
+     "modelo": "Coelho (Mod.27)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.28) 6cm",
+     "modelo": "Coelho (Mod.28)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.28) 8cm",
+     "modelo": "Coelho (Mod.28)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.29) 4cm",
+     "modelo": "Coelho (Mod.29)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.29) 8cm",
+     "modelo": "Coelho (Mod.29)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.3) 5cm",
+     "modelo": "Coelho (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coelho (Mod.3) 6cm",
+     "modelo": "Coelho (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.3) 8cm",
+     "modelo": "Coelho (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.30) 8cm",
+     "modelo": "Coelho (Mod.30)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 6cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 7cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.31) 8cm",
+     "modelo": "Coelho (Mod.31)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 5cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 6cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.32) 8cm",
+     "modelo": "Coelho (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.33) 6cm",
+     "modelo": "Coelho (Mod.33)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.33) 8cm",
+     "modelo": "Coelho (Mod.33)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 10cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 7cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.34) 8cm",
+     "modelo": "Coelho (Mod.34)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.35) 8cm",
+     "modelo": "Coelho (Mod.35)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.36) 10cm",
+     "modelo": "Coelho (Mod.36)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.36) 8cm",
+     "modelo": "Coelho (Mod.36)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.37) 7cm",
+     "modelo": "Coelho (Mod.37)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.37) 8cm",
+     "modelo": "Coelho (Mod.37)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 5cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 6cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.38) 8cm",
+     "modelo": "Coelho (Mod.38)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.39) 8cm",
+     "modelo": "Coelho (Mod.39)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 6cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 7cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.4) 8cm",
+     "modelo": "Coelho (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 6cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 7cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.40) 8cm",
+     "modelo": "Coelho (Mod.40)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.41) 8cm",
+     "modelo": "Coelho (Mod.41)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 4cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 5cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.42) 8cm",
+     "modelo": "Coelho (Mod.42)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.43) 8cm",
+     "modelo": "Coelho (Mod.43)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.44) 10cm",
+     "modelo": "Coelho (Mod.44)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.44) 8cm",
+     "modelo": "Coelho (Mod.44)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 10cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 6cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 7cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.45) 8cm",
+     "modelo": "Coelho (Mod.45)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.46) 8cm",
+     "modelo": "Coelho (Mod.46)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.47) 8cm",
+     "modelo": "Coelho (Mod.47)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.48) 6cm",
+     "modelo": "Coelho (Mod.48)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.48) 8cm",
+     "modelo": "Coelho (Mod.48)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.49) 10cm",
+     "modelo": "Coelho (Mod.49)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.49) 8cm",
+     "modelo": "Coelho (Mod.49)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 6cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 7cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.5) 8cm",
+     "modelo": "Coelho (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.50) 6cm",
+     "modelo": "Coelho (Mod.50)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.50) 8cm",
+     "modelo": "Coelho (Mod.50)",
+     "tamanho": "8cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coelho (Mod.51) 8cm",
+     "modelo": "Coelho (Mod.51)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.52) 6cm",
+     "modelo": "Coelho (Mod.52)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.52) 8cm",
+     "modelo": "Coelho (Mod.52)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.53) 5cm",
+     "modelo": "Coelho (Mod.53)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.54) 5cm",
+     "modelo": "Coelho (Mod.54)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.54) 7cm",
+     "modelo": "Coelho (Mod.54)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.54) 8cm",
+     "modelo": "Coelho (Mod.54)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.55) 8cm",
+     "modelo": "Coelho (Mod.55)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 10cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 6cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 7cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.56) 8cm",
+     "modelo": "Coelho (Mod.56)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.57) 10cm",
+     "modelo": "Coelho (Mod.57)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coelho (Mod.57) 8cm",
+     "modelo": "Coelho (Mod.57)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 10cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 12cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.58) 8cm",
+     "modelo": "Coelho (Mod.58)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.59) 10cm",
+     "modelo": "Coelho (Mod.59)",
+     "tamanho": "10cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 6cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 7cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.6) 8cm",
+     "modelo": "Coelho (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.60) 5cm",
+     "modelo": "Coelho (Mod.60)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.61) 7cm",
+     "modelo": "Coelho (Mod.61)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.62) 6cm",
+     "modelo": "Coelho (Mod.62)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.62) 7cm",
+     "modelo": "Coelho (Mod.62)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.63) 7cm",
+     "modelo": "Coelho (Mod.63)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.64) 6cm",
+     "modelo": "Coelho (Mod.64)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.64) 8cm",
+     "modelo": "Coelho (Mod.64)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.65) 8cm",
+     "modelo": "Coelho (Mod.65)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.66) 5cm",
+     "modelo": "Coelho (Mod.66)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.66) 7cm",
+     "modelo": "Coelho (Mod.66)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.67) 8cm",
+     "modelo": "Coelho (Mod.67)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.68) 8cm",
+     "modelo": "Coelho (Mod.68)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.69) 8cm",
+     "modelo": "Coelho (Mod.69)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.7) 6cm",
+     "modelo": "Coelho (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.7) 8cm",
+     "modelo": "Coelho (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.70) 10cm",
+     "modelo": "Coelho (Mod.70)",
+     "tamanho": "10cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Coelho (Mod.71) 6cm",
+     "modelo": "Coelho (Mod.71)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.72) 5cm",
+     "modelo": "Coelho (Mod.72)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho (Mod.72) 6cm",
+     "modelo": "Coelho (Mod.72)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.73) 7cm",
+     "modelo": "Coelho (Mod.73)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.74) 8cm",
+     "modelo": "Coelho (Mod.74)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho (Mod.75) 6cm",
+     "modelo": "Coelho (Mod.75)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.76) 6cm",
+     "modelo": "Coelho (Mod.76)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.77) 6cm",
+     "modelo": "Coelho (Mod.77)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.78) 12cm",
+     "modelo": "Coelho (Mod.78)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.79) 12cm",
+     "modelo": "Coelho (Mod.79)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 5cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 6cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coelho (Mod.8) 8cm",
+     "modelo": "Coelho (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho (Mod.80) 12cm",
+     "modelo": "Coelho (Mod.80)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.81) 12cm",
+     "modelo": "Coelho (Mod.81)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Coelho (Mod.82) 6cm",
+     "modelo": "Coelho (Mod.82)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.83) 7cm",
+     "modelo": "Coelho (Mod.83)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.84) 7cm",
+     "modelo": "Coelho (Mod.84)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.85) 7cm",
+     "modelo": "Coelho (Mod.85)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.86) 7cm",
+     "modelo": "Coelho (Mod.86)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.87) 7cm",
+     "modelo": "Coelho (Mod.87)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.88) 7cm",
+     "modelo": "Coelho (Mod.88)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho (Mod.89) 15cm",
+     "modelo": "Coelho (Mod.89)",
+     "tamanho": "15cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Coelho (Mod.9) 6cm",
+     "modelo": "Coelho (Mod.9)",
+     "tamanho": "6cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coelho (Mod.9) 8cm",
+     "modelo": "Coelho (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coelho (Mod.90) 6cm",
+     "modelo": "Coelho (Mod.90)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.91) 6cm",
+     "modelo": "Coelho (Mod.91)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.92) 6cm",
+     "modelo": "Coelho (Mod.92)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.93) 6cm",
+     "modelo": "Coelho (Mod.93)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho (Mod.94) 7cm",
+     "modelo": "Coelho (Mod.94)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho Carrinho (Mod.1) 8cm",
+     "modelo": "Coelho Carrinho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.1) 15cm",
+     "modelo": "Coelho Modular (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.2) 12cm",
+     "modelo": "Coelho Modular (Mod.2)",
+     "tamanho": "12cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.2) 15cm",
+     "modelo": "Coelho Modular (Mod.2)",
+     "tamanho": "15cm",
+     "preco": 36.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.3) 7cm",
+     "modelo": "Coelho Modular (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.4) 16cm",
+     "modelo": "Coelho Modular (Mod.4)",
+     "tamanho": "16cm",
+     "preco": 58.0
+    },
+    {
+     "nome": "Coelho Modular (Mod.5) 6cm",
+     "modelo": "Coelho Modular (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 25.0
+    },
+    {
+     "nome": "Coelho na Motinha (Mod.1) 7cm",
+     "modelo": "Coelho na Motinha (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho na Motinha (Mod.1) 8cm",
+     "modelo": "Coelho na Motinha (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Coelho no Palito (Mod.1) 9cm",
+     "modelo": "Coelho no Palito (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Kit Coelhos Fofos (Mod.1) 8cm",
+     "modelo": "Kit Coelhos Fofos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    }
+   ]
+  },
+  {
+   "titulo": "Gatinha e Cachorrinho de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/gatinha_e_cachorrinho_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-gatinha-e-cachorrinho-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Gatinha e Cachorrinho de Páscoa (Mod.1) 6cm",
+     "modelo": "Gatinha e Cachorrinho de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 38.0
+    }
+   ]
+  },
+  {
+   "titulo": "Jogo da Velha",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/jogo_da_velha.html",
+   "imagem": "_capas/produtos/pascoa-jogo-da-velha.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Jogo da Velha (Mod.1) 13cm",
+     "modelo": "Jogo da Velha (Mod.1)",
+     "tamanho": "13cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.2) 12cm",
+     "modelo": "Jogo da Velha (Mod.2)",
+     "tamanho": "12cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.3) 12cm",
+     "modelo": "Jogo da Velha (Mod.3)",
+     "tamanho": "12cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Jogo da Velha (Mod.4) 15cm",
+     "modelo": "Jogo da Velha (Mod.4)",
+     "tamanho": "15cm",
+     "preco": 60.0
+    }
+   ]
+  },
+  {
+   "titulo": "Kit - Mini de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/kit_mini_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-kit-mini-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit - Mini de Páscoa (Mod.1) 5cm",
+     "modelo": "Kit - Mini de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 62.0
+    },
+    {
+     "nome": "Kit - Mini de Páscoa (Mod.2) 6cm",
+     "modelo": "Kit - Mini de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": null
+    },
+    {
+     "nome": "Kit - Mini de Páscoa (Mod.3) 6cm",
+     "modelo": "Kit - Mini de Páscoa (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Kit - Mini de Páscoa (Mod.5) 3cm",
+     "modelo": "Kit - Mini de Páscoa (Mod.5)",
+     "tamanho": "3cm",
+     "preco": 38.0
+    }
+   ]
+  },
+  {
+   "titulo": "Kits de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/kits_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-kits-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Coelhos Fofos (Mod.1) 8cm",
+     "modelo": "Kit Coelhos Fofos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Kit Cristina de Páscoa (Mod.1) 10cm",
+     "modelo": "Kit Cristina de Páscoa (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 25.0
+    },
+    {
+     "nome": "Kit Equezia (Mod.1) 11cm",
+     "modelo": "Kit Equezia (Mod.1)",
+     "tamanho": "11cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Kit Gabriela de Páscoa (Mod.1) 6cm",
+     "modelo": "Kit Gabriela de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Gabriela de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Gabriela de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 63.0
+    },
+    {
+     "nome": "Kit Happy Easter de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Happy Easter de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Kit Joyce de Páscoa (Mod.1) 7cm",
+     "modelo": "Kit Joyce de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Kit Keila de Páscoa (Mod.1) 6cm",
+     "modelo": "Kit Keila de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Kit Melanie de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Melanie de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Kit Orelhudos (Mod.1) 9cm",
+     "modelo": "Kit Orelhudos (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Kit Patrícia de Páscoa (Mod.1) 8cm",
+     "modelo": "Kit Patrícia de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Kit Thatiane Dantas de Páscoa (Mod.1) 5,5cm",
+     "modelo": "Kit Thatiane Dantas de Páscoa (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 60.0
+    }
+   ]
+  },
+  {
+   "titulo": "Orelha de Coelho",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/orelha_de_coelho.html",
+   "imagem": "_capas/produtos/pascoa-orelha-de-coelho.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Orelha de Coelho (Mod.1) 5cm",
+     "modelo": "Orelha de Coelho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Ovo de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/ovo_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-ovo-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Casinha de Ovos (Mod.1) 12cm",
+     "modelo": "Casinha de Ovos (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 10cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 4cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 7cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.1) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.2) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.2) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 27.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3)",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3) 8cm",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.3)",
+     "modelo": "Ovo de Páscoa (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.4) 6cm",
+     "modelo": "Ovo de Páscoa (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Ovo de Páscoa (Mod.5) 5cm",
+     "modelo": "Ovo de Páscoa (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    }
+   ]
+  },
+  {
+   "titulo": "Paletas",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/paletas.html",
+   "imagem": "_capas/produtos/pascoa-paletas.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Paletas de Páscoa (Mod.1) 8,5cm",
+     "modelo": "Paletas de Páscoa (Mod.1)",
+     "tamanho": "8,5cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Paletas de Páscoa (Mod.2) 9cm",
+     "modelo": "Paletas de Páscoa (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 70.0
+    }
+   ]
+  },
+  {
+   "titulo": "Palitinhos",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/palitinhos.html",
+   "imagem": "_capas/produtos/pascoa-palitinhos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Palitinhos de Páscoa (Mod.1) 8cm",
+     "modelo": "Palitinhos de Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Palitinhos de Páscoa (Mod.2) 9cm",
+     "modelo": "Palitinhos de Páscoa (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 55.0
+    }
+   ]
+  },
+  {
+   "titulo": "Patinha de Coelho",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/patinha_de_coelho.html",
+   "imagem": "_capas/produtos/pascoa-patinha-de-coelho.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Patinha de Coelho (Mod.1) 6cm",
+     "modelo": "Patinha de Coelho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Patinha de Coelho (Mod.1) 7cm",
+     "modelo": "Patinha de Coelho (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Patinha de Coelho (Mod.1) 8cm",
+     "modelo": "Patinha de Coelho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Patinha de Coelho (Mod.2) 6cm",
+     "modelo": "Patinha de Coelho (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Patinha de Páscoa para Pintar",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/patinha_de_pascoa_para_pintar.html",
+   "imagem": "_capas/produtos/pascoa-patinha-de-pascoa-para-pintar.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Patinha de Páscoa para Pintar (Mod.1) 10cm",
+     "modelo": "Patinha de Páscoa para Pintar (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    }
+   ]
+  },
+  {
+   "titulo": "Pintinho da Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/pintinho_da_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-pintinho-da-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pintinho da Páscoa (Mod.1) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.2) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.3) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pintinho da Páscoa (Mod.4) 8cm",
+     "modelo": "Pintinho da Páscoa (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ]
+  },
+  {
+   "titulo": "Porta Guardanapo Coelho",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/porta_guardanapo_coelho.html",
+   "imagem": "_capas/produtos/pascoa-porta-guardanapo-coelho.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Porta Guardanapo Coelho (Mod.1) 9cm",
+     "modelo": "Porta Guardanapo Coelho (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Porta Guardanapo Coelho (Mod.2) 8cm",
+     "modelo": "Porta Guardanapo Coelho (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 19.0
+    },
+    {
+     "nome": "Porta Guardanapo Coelho (Mod.3) 9cm",
+     "modelo": "Porta Guardanapo Coelho (Mod.3)",
+     "tamanho": "9cm",
+     "preco": null
+    }
+   ]
+  },
+  {
+   "titulo": "Quadradinhos de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/quadradinhos_de_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-quadradinhos-de-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Quadradinhos de Páscoa (Mod.1) 5cm",
+     "modelo": "Quadradinhos de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Quadradinhos de Páscoa (Mod.2) 6cm",
+     "modelo": "Quadradinhos de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    }
+   ]
+  },
+  {
+   "titulo": "Religiosos",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/religiosos.html",
+   "imagem": "_capas/produtos/pascoa-religiosos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cristo é a nossa Páscoa (Mod.1) 6,5cm",
+     "modelo": "Cristo é a nossa Páscoa (Mod.1)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Cristo é a nossa Páscoa (Mod.2) 7cm",
+     "modelo": "Cristo é a nossa Páscoa (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Ele Vive (Mod.1) 5cm",
+     "modelo": "Ele Vive (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Ele Vive (Mod.1) 6cm",
+     "modelo": "Ele Vive (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Páscoa pra você (Mod.1) 7cm",
+     "modelo": "Feliz Páscoa pra você (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Cristo Vive (Mod.1) 6cm",
+     "modelo": "Kit Cristo Vive (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 68.0
+    },
+    {
+     "nome": "Kit Religioso de Páscoa (Mod.1) 6cm",
+     "modelo": "Kit Religioso de Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 54.0
+    }
+   ]
+  },
+  {
+   "titulo": "Tags - Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/tags_pascoa.html",
+   "imagem": "_capas/produtos/pascoa-tags-pascoa.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 10cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 7cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Parecia o Fim, mas era só o começo (Mod.1) 8cm",
+     "modelo": "Parecia o Fim, mas era só o começo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Que você tenha uma Feliz Páscoa (Mod.1) 7cm",
+     "modelo": "Que você tenha uma Feliz Páscoa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.1) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.1) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.2) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 5cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.3) 7cm",
+     "modelo": "Tag Feliz Páscoa (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.4) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.5) 4cm",
+     "modelo": "Tag Feliz Páscoa (Mod.5)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.6) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.7) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.7) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.8) 6cm",
+     "modelo": "Tag Feliz Páscoa (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tag Feliz Páscoa (Mod.9) 8cm",
+     "modelo": "Tag Feliz Páscoa (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Capivara",
+   "tema": "Animais",
+   "url": "Animais/capivara.html",
+   "imagem": "_capas/produtos/animais-capivara.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Esquilo",
+   "tema": "Animais",
+   "url": "Animais/esquilo.html",
+   "imagem": "",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Esquilo (Mod.1) 7cm",
+     "modelo": "Esquilo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Esquilo (Mod.2) (1)",
+     "modelo": "Esquilo 1 (Mod.2)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Esquilo (Mod.2) (2)",
+     "modelo": "Esquilo 2 (Mod.2)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Esquilo (Mod.2) 6cm",
+     "modelo": "Esquilo (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Esquilo (Mod.3) 7cm",
+     "modelo": "Esquilo (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    }
+   ]
+  },
+  {
+   "titulo": "Dinossauros",
+   "tema": "Infantis, Dia das Crianças ou Jogos",
+   "url": "Infantis%2C%20Dia%20das%20Crian%C3%A7as%20ou%20Jogos/dinossauros.html",
+   "imagem": "_capas/produtos/infantis-dia-das-criancas-ou-jogos-dinossauros.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Dinossauro (Mod.2) 7cm",
+     "modelo": "Dinossauro (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Dinossauro (Mod.2) 8cm",
+     "modelo": "Dinossauro (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 6cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 7,5cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "7,5cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.1) 7cm",
+     "modelo": "Kit Dinossauros (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.2) 8cm",
+     "modelo": "Kit Dinossauros (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.3) 8cm",
+     "modelo": "Kit Dinossauros (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.4) 5cm",
+     "modelo": "Kit Dinossauros (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.5) 8cm",
+     "modelo": "Kit Dinossauros (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Dinossauros (Mod.6) 7cm",
+     "modelo": "Kit Dinossauros (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "modelo": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Kit Dinossauros - Esqueletos (Mod.8) 8cm",
+     "modelo": "Kit Dinossauros - Esqueletos (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Números Dinossauros (Mod.1) 6cm",
+     "modelo": "Números Dinossauros (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 150.0
+    },
+    {
+     "nome": "Pata de Dinossauro (Mod.1) 8cm",
+     "modelo": "Pata de Dinossauro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Pterodáctilo 8cm",
+     "modelo": "Pterodáctilo",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Tiranossauro 8cm",
+     "modelo": "Tiranossauro",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Bebês",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/bebes.html",
+   "imagem": "_capas/produtos/cha-de-bebe-bebes.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bebê (Mod.1) 7cm",
+     "modelo": "Bebê (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Bebê (Mod.2) 6cm",
+     "modelo": "Bebê (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bebê (Mod.2) 8cm",
+     "modelo": "Bebê (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Bebê (Mod.3) 6cm",
+     "modelo": "Bebê (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bebê (Mod.4) 6cm",
+     "modelo": "Bebê (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Recém-Nascido (Bebê na nuvem) (Mod.1) 5cm",
+     "modelo": "Recém-Nascido Bebê na nuvem (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Recém-Nascido (Bebê na nuvem) (Mod.1) 6cm",
+     "modelo": "Recém-Nascido Bebê na nuvem (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Recém-Nascido (Bebê na nuvem) (Mod.1) 8cm",
+     "modelo": "Recém-Nascido Bebê na nuvem (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Harry Potter",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/harry_potter.html",
+   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-harry-potter.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Harry Potter (Mod.1) 8cm",
+     "modelo": "Harry Potter (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Harry Potter 2",
+     "modelo": "Harry Potter 2 (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter",
+     "modelo": "Harry Potter (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 5cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 6cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "6cm",
+     "preco": null
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 8cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 82.0
+    },
+    {
+     "nome": "Pomo de Ouro (Mod.1) 8cm",
+     "modelo": "Pomo de Ouro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": null
+    }
+   ]
+  },
+  {
+   "titulo": "Minnie",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/minnie.html",
+   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-minnie.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Lacinho Minnie (Mod.1) 6cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Lacinho Minnie (Mod.1) 8cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 6cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 8cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ]
+  },
+  {
+   "titulo": "Dia da Mulher e Dia das Mães",
+   "tema": "Dia da Mulher e Dia das Mães",
+   "url": "Dia%20da%20Mulher%20e%20Dia%20das%20M%C3%A3es/dia_da_mulher_e_dia_das_maes.html",
+   "imagem": "_capas/produtos/dia-da-mulher-e-dia-das-maes-dia-da-mulher-e-dia-das-maes.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Batom (Mod.1) 5cm",
+     "modelo": "Batom (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Batom e Esmalte (Mod.2)",
+     "modelo": "Batom e Esmalte (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Bolsa Feminina (Mod.1) 8cm",
+     "modelo": "Bolsa Feminina (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bolsa Feminina (Mod.2) 6cm",
+     "modelo": "Bolsa Feminina (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Buquê (Mod.1) 5cm",
+     "modelo": "Buquê (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Buquê (Mod.1) 6cm",
+     "modelo": "Buquê (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Caneca de Coração (Mod.1) 8cm",
+     "modelo": "Caneca de Coração (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Dia da Mulher (Mod.1) 7cm",
+     "modelo": "Dia da Mulher (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Diamante (Mod.1) 5cm",
+     "modelo": "Diamante (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Envelope Carta Mãe (Mod.1) 5cm",
+     "modelo": "Envelope Carta Mãe (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Envelope Carta Mãe (Mod.1) 6cm",
+     "modelo": "Envelope Carta Mãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Envelope com Corações (Mod.1) 6cm",
+     "modelo": "Envelope com Corações (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Esmalte (Mod.1) 6cm",
+     "modelo": "Esmalte (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Esmalte (Mod.1) 7cm",
+     "modelo": "Esmalte (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Esmalte (Mod.1) 8cm",
+     "modelo": "Esmalte (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Esmalte (Mod.2) 5cm",
+     "modelo": "Esmalte (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Esmalte (Mod.2) 6cm",
+     "modelo": "Esmalte (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Esmalte (Mod.3) 6cm",
+     "modelo": "Esmalte (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Esmalte (Mod.4) 4cm",
+     "modelo": "Esmalte (Mod.4)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Esmalte (Mod.4) 5cm",
+     "modelo": "Esmalte (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Esmalte de Natal (Mod.1) 5cm",
+     "modelo": "Esmalte de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Esmalte de Natal (Mod.1) 6cm",
+     "modelo": "Esmalte de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Eu sou mãe (Mod.1) 8cm",
+     "modelo": "Eu sou mãe (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.1) 5cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.1) 6cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.1) 7cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.2) 6cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.3) 5cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.3) 6cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.4) 5cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.4) 6cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mulheres (Mod.5) 6cm",
+     "modelo": "Feliz Dia das Mulheres (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.1) 5cm",
+     "modelo": "Feliz Dia das Mães (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.1) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.10) 7cm",
+     "modelo": "Feliz Dia das Mães (Mod.10)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.11) 5cm",
+     "modelo": "Feliz Dia das Mães (Mod.11)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.12) 7cm",
+     "modelo": "Feliz Dia das Mães (Mod.12)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.2) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.2) 9cm",
+     "modelo": "Feliz Dia das Mães (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.3) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.4) 5cm",
+     "modelo": "Feliz Dia das Mães (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.4) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.5) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.6) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.7) 6cm",
+     "modelo": "Feliz Dia das Mães (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.7) 7cm",
+     "modelo": "Feliz Dia das Mães (Mod.7)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.7) 9cm",
+     "modelo": "Feliz Dia das Mães (Mod.7)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.8) 9cm",
+     "modelo": "Feliz Dia das Mães (Mod.8)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Feliz Dia das Mães (Mod.9) 7cm",
+     "modelo": "Feliz Dia das Mães (Mod.9)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Frasco de Vidro (Mod.1) 6cm",
+     "modelo": "Frasco de Vidro (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Jóias (Mod.1) 5cm",
+     "modelo": "Jóias (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Kit Dia das Mães (Mod.1) 8cm",
+     "modelo": "Kit Dia das Mães (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 64.0
+    },
+    {
+     "nome": "Kit Dia das Mães (Mod.2) 6cm",
+     "modelo": "Kit Dia das Mães (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Kit Dia das Mães (Mod.3) 7cm",
+     "modelo": "Kit Dia das Mães (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Kit Dia das Mães (Mod.3) 8cm",
+     "modelo": "Kit Dia das Mães (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 48.0
+    },
+    {
+     "nome": "Mamãe Urso (Mod.1) 9cm",
+     "modelo": "Mamãe Urso (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Mulher com Chapéu (Mod.1) 7cm",
+     "modelo": "Mulher com Chapéu (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Mulheres de Fé (Mod.1) 6cm",
+     "modelo": "Mulheres de Fé (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe (Mod.1) 6cm",
+     "modelo": "Mãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe (Mod.1) 9cm",
+     "modelo": "Mãe (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Mãe (Mod.2) 6cm",
+     "modelo": "Mãe (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe (Mod.2) 7cm",
+     "modelo": "Mãe (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Mãe (Mod.3) 7cm",
+     "modelo": "Mãe (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Mãe - Letras (Mod.1) 6,2cm",
+     "modelo": "Mãe - Letras (Mod.1)",
+     "tamanho": "6,2cm",
+     "preco": 63.0
+    },
+    {
+     "nome": "Mãe - Letras (Mod.2) 6cm",
+     "modelo": "Mãe - Letras (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 25.0
+    },
+    {
+     "nome": "Mãe - Letras (Mod.3) 7cm",
+     "modelo": "Mãe - Letras (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mãe - Letras para Topper de Bolo (Mod.4) 10cm",
+     "modelo": "Mãe - Letras para Topper de Bolo (Mod.4)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mãe - Mulher (Mod.1) 10cm",
+     "modelo": "Mãe - Mulher (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mãe que edifica sua casa (Mod.1) 6cm",
+     "modelo": "Mãe que edifica sua casa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe te amo (Mod.1) 6cm",
+     "modelo": "Mãe te amo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe te amo (Mod.1) 7cm",
+     "modelo": "Mãe te amo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Mãe te amo (Mod.1) 8cm",
+     "modelo": "Mãe te amo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Mãe é amor (Mod.1) 6cm",
+     "modelo": "Mãe é amor (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mãe, teu amor é meu abrigo (Mod.1) 6cm",
+     "modelo": "Mãe, teu amor é meu abrigo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Número 8 (Mod.1) 6cm",
+     "modelo": "Número 8 (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Número 8 (Mod.1) 7cm",
+     "modelo": "Número 8 (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Número 8 (Mod.1) 8cm",
+     "modelo": "Número 8 (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Perfume para Mamãe (Mod.1) 6cm",
+     "modelo": "Perfume para Mamãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Perfume para Mamãe (Mod.5) 5cm",
+     "modelo": "Perfume para Mamãe (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Perfume para Mamãe (Mod.6) 8cm",
+     "modelo": "Perfume para Mamãe (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Presente para Mamãe (Mod.1) 6cm",
+     "modelo": "Presente para Mamãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rosto de Mulher (Mod.1) 4,5cm",
+     "modelo": "Rosto de Mulher (Mod.1)",
+     "tamanho": "4,5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rosto de Mulher (Mod.1) 6cm",
+     "modelo": "Rosto de Mulher (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Sapato de Salto Alto (Mod.1) 6cm",
+     "modelo": "Sapato de Salto Alto (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Sapato de Salto Alto (Mod.1) 8cm",
+     "modelo": "Sapato de Salto Alto (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Sapato de Salto Alto (Mod.2) 6cm",
+     "modelo": "Sapato de Salto Alto (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Sapato de Salto Alto (Mod.2) 8cm",
+     "modelo": "Sapato de Salto Alto (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Super Mãe (Mod.1) 6cm",
+     "modelo": "Super Mãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Vaso de Flores para Mãe (Mod.1) 5cm",
+     "modelo": "Vaso de Flores para Mãe (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Vaso de Flores para Mãe (Mod.1) 6cm",
+     "modelo": "Vaso de Flores para Mãe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Árvore de Natal",
+   "tema": "Natal",
+   "url": "Natal/arvore_de_natal.html",
+   "imagem": "_capas/produtos/natal-arvore-de-natal.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Árvore de Natal (Kit 4 em 1) (Mod.1) 15cm",
+     "modelo": "Árvore de Natal Kit 4 em 1 (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Árvore de Natal (Linzer) (Mod.1) 5,5cm",
+     "modelo": "Árvore de Natal Linzer (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 6cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 7cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.1) 8cm",
+     "modelo": "Árvore de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.10) 6cm",
+     "modelo": "Árvore de Natal (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.10) 7cm",
+     "modelo": "Árvore de Natal (Mod.10)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.11) 8cm",
+     "modelo": "Árvore de Natal (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.12) 5cm",
+     "modelo": "Árvore de Natal (Mod.12)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.12) 6cm",
+     "modelo": "Árvore de Natal (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.13) 6cm",
+     "modelo": "Árvore de Natal (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.13) 8cm",
+     "modelo": "Árvore de Natal (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 10cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 12cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "12cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 6cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 8cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.14) 9cm",
+     "modelo": "Árvore de Natal (Mod.14)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 5cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 6cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.15) 8cm",
+     "modelo": "Árvore de Natal (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.16) 6cm",
+     "modelo": "Árvore de Natal (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.16) 7cm",
+     "modelo": "Árvore de Natal (Mod.16)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.18) 4cm",
+     "modelo": "Árvore de Natal (Mod.18)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.18) 5cm",
+     "modelo": "Árvore de Natal (Mod.18)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.19) 6cm",
+     "modelo": "Árvore de Natal (Mod.19)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.2) 8cm",
+     "modelo": "Árvore de Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.20) 6cm",
+     "modelo": "Árvore de Natal (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.20) 7cm",
+     "modelo": "Árvore de Natal (Mod.20)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.21) 8cm",
+     "modelo": "Árvore de Natal (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.22) 8,5cm",
+     "modelo": "Árvore de Natal (Mod.22)",
+     "tamanho": "8,5cm",
+     "preco": 13.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.22) 8cm",
+     "modelo": "Árvore de Natal (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.23) 12cm",
+     "modelo": "Árvore de Natal (Mod.23)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.25) 8cm",
+     "modelo": "Árvore de Natal (Mod.25)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.26) 9cm",
+     "modelo": "Árvore de Natal (Mod.26)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.27) 12cm",
+     "modelo": "Árvore de Natal (Mod.27)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.27) 14cm",
+     "modelo": "Árvore de Natal (Mod.27)",
+     "tamanho": "14cm",
+     "preco": 19.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.28) 6cm",
+     "modelo": "Árvore de Natal (Mod.28)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.29) 6cm",
+     "modelo": "Árvore de Natal (Mod.29)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.3) 8cm",
+     "modelo": "Árvore de Natal (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.30) 6cm",
+     "modelo": "Árvore de Natal (Mod.30)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.31) 7,5cm",
+     "modelo": "Árvore de Natal (Mod.31)",
+     "tamanho": "7,5cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.31) 7cm",
+     "modelo": "Árvore de Natal (Mod.31)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.32) 8cm",
+     "modelo": "Árvore de Natal (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.33) 6,5cm",
+     "modelo": "Árvore de Natal (Mod.33)",
+     "tamanho": "6,5cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.34) 6cm",
+     "modelo": "Árvore de Natal (Mod.34)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.4) 6cm",
+     "modelo": "Árvore de Natal (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.4) 9cm",
+     "modelo": "Árvore de Natal (Mod.4)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.5) 8cm",
+     "modelo": "Árvore de Natal (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.6) 21cm",
+     "modelo": "Árvore de Natal (Mod.6)",
+     "tamanho": "21cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.7) 6cm",
+     "modelo": "Árvore de Natal (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.8) 8cm",
+     "modelo": "Árvore de Natal (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Árvore de Natal (Mod.9) 8cm",
+     "modelo": "Árvore de Natal (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ]
+  },
+  {
+   "titulo": "Bengala de Natal",
+   "tema": "Natal",
+   "url": "Natal/bengala_de_natal.html",
+   "imagem": "_capas/produtos/natal-bengala-de-natal.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bengala de Natal (Mod.1) 5cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 6cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 7cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.1) 8cm",
+     "modelo": "Bengala de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 5cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 6cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.2) 8cm",
+     "modelo": "Bengala de Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.3) 8cm",
+     "modelo": "Bengala de Natal (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.4) 4cm",
+     "modelo": "Bengala de Natal (Mod.4)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.4) 5cm",
+     "modelo": "Bengala de Natal (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Bengala de Natal (Mod.5) 9cm",
+     "modelo": "Bengala de Natal (Mod.5)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    }
+   ]
+  },
+  {
+   "titulo": "Boneco de Gengibre",
+   "tema": "Natal",
+   "url": "Natal/boneco_de_gengibre.html",
+   "imagem": "_capas/produtos/natal-boneco-de-gengibre.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Boneco de Gengibre (Mod.1) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.10) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.10)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.11) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.11)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.11) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.11)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.11) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.12) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.12)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.12) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.14) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.15) 12cm",
+     "modelo": "Boneco de Gengibre (Mod.15)",
+     "tamanho": "12cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.15) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.15) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.16) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.17) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.17)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.17) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.17)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.18) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.18) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.18)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.18) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.18)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.19) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.19)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.2) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.2) 12cm",
+     "modelo": "Boneco de Gengibre (Mod.2)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.2) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.2) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.20) 3cm",
+     "modelo": "Boneco de Gengibre (Mod.20)",
+     "tamanho": "3cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.20) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.20)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.20) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.13) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.13)",
+     "tamanho": "10cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.13) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.13)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.13) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.13) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.21) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.21)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.21) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.22) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.22)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.22) 7cm",
+     "modelo": "Boneco de Gengibre (Mod.22)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.23) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.23)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.24) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.24)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.24) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.24)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.25) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.25)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.25) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.25)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.26) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.26)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.27) 7cm",
+     "modelo": "Boneco de Gengibre (Mod.27)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.28) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.28)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.28) 7cm",
+     "modelo": "Boneco de Gengibre (Mod.28)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.29) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.29)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.29) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.29)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.3) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.30) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.30)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.31) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.31)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.31) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.31)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.32) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.32)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.33) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.33)",
+     "tamanho": "6cm",
+     "preco": 54.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.34) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.34)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.35) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.35)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.37) 11cm",
+     "modelo": "Boneco de Gengibre (Mod.37)",
+     "tamanho": "11cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.38) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.38)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.39) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.39)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.39) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.39)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.4) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.4)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.4) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.4) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.4)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.40) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.40)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.5) 4cm",
+     "modelo": "Boneco de Gengibre (Mod.5)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.5) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.5) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.6) 15cm",
+     "modelo": "Boneco de Gengibre (Mod.6)",
+     "tamanho": "15cm",
+     "preco": 75.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.6) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.6) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.7) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 10cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "10cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 12cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 13cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "13cm",
+     "preco": 36.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 6cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 7cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.8) 9cm",
+     "modelo": "Boneco de Gengibre (Mod.8)",
+     "tamanho": "9cm",
+     "preco": 26.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.9) 5cm",
+     "modelo": "Boneco de Gengibre (Mod.9)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Boneco de Gengibre (Mod.9) 8cm",
+     "modelo": "Boneco de Gengibre (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boneco de Gengibre - Bordade Xícara (Mod.1) 6cm",
+     "modelo": "Boneco de Gengibre - Bordade Xícara (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre - Bordade Xícara (Mod.2) 6cm",
+     "modelo": "Boneco de Gengibre - Bordade Xícara (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boneco de Gengibre - Bordade Xícara (Mod.2) 8cm",
+     "modelo": "Boneco de Gengibre - Bordade Xícara (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Boneco de Gengibre - Bordade Xícara (Mod.3) 6cm",
+     "modelo": "Boneco de Gengibre - Bordade Xícara (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Casal de Bonecos de Gengibre (Mod.32) 6cm",
+     "modelo": "Casal de Bonecos de Gengibre (Mod.32)",
+     "tamanho": "6cm",
+     "preco": 38.0
+    },
+    {
+     "nome": "Casal de Bonecos de Gengibre (Mod.32) 8cm",
+     "modelo": "Casal de Bonecos de Gengibre (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Casal de Bonecos de Gengibre (Mod.32) 9cm",
+     "modelo": "Casal de Bonecos de Gengibre (Mod.32)",
+     "tamanho": "9cm",
+     "preco": 56.0
+    },
+    {
+     "nome": "Casal de Bonecos de Gengibre (Mod.33) 6cm",
+     "modelo": "Casal de Bonecos de Gengibre (Mod.33)",
+     "tamanho": "6cm",
+     "preco": 36.0
+    },
+    {
+     "nome": "Casal de Gengibre (Mod.1) 5cm",
+     "modelo": "Casal de Gengibre (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Casal de Gengibre (Mod.1) 8cm",
+     "modelo": "Casal de Gengibre (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Casal de Gengibre (Mod.2) 6cm",
+     "modelo": "Casal de Gengibre (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Kit Bonecos de Gengibre (Mod.1) 8cm",
+     "modelo": "Kit Bonecos de Gengibre (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 50.0
+    }
+   ]
+  },
+  {
+   "titulo": "Boneco De Neve",
+   "tema": "Natal",
+   "url": "Natal/boneco_de_neve.html",
+   "imagem": "_capas/produtos/natal-boneco-de-neve.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Casinhas De Natal",
+   "tema": "Natal",
+   "url": "Natal/casinha_natal.html",
+   "imagem": "_capas/produtos/natal-casinha-natal.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Casinhas De Natal 3D",
+   "tema": "Natal",
+   "url": "Natal/casinha_natal_3d.html",
+   "imagem": "_capas/produtos/natal-casinha-natal-3d.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Estrela de Natal",
+   "tema": "Natal",
+   "url": "Natal/estrela_de_natal.html",
+   "imagem": "_capas/produtos/natal-estrela-de-natal.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Estrela Guia de Natal (Mod.1) 6cm",
+     "modelo": "Estrela Guia de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Estrela Guia de Natal (Mod.1) 8cm",
+     "modelo": "Estrela Guia de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.1)",
+     "modelo": "Estrela Natalina (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Estrela Natalina (Mod.1) 5cm",
+     "modelo": "Estrela Natalina (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.1) 6cm",
+     "modelo": "Estrela Natalina (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.1) 8cm",
+     "modelo": "Estrela Natalina (Mod.1)",
+     "tamanho": "8cm",
+     "preco": null
+    },
+    {
+     "nome": "Estrela Natalina (Mod.2) 5cm",
+     "modelo": "Estrela Natalina (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.3) 4cm",
+     "modelo": "Estrela Natalina (Mod.3)",
+     "tamanho": "4cm",
+     "preco": null
+    },
+    {
+     "nome": "Estrela Natalina (Mod.3) 5cm",
+     "modelo": "Estrela Natalina (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.3) 6cm",
+     "modelo": "Estrela Natalina (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Estrela Natalina (Mod.3) 8cm",
+     "modelo": "Estrela Natalina (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Mini Réguas de Natal - Estrela (Mod.1) 1,5cm",
+     "modelo": "Mini Réguas de Natal - Estrela (Mod.1)",
+     "tamanho": "1,5cm",
+     "preco": 7.0
+    },
+    {
+     "nome": "Kit Árvore de Estrelas - 15 peças (Mod.1) 12cm",
+     "modelo": "Kit Árvore de Estrelas - 15 peças (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 100.0
+    }
+   ]
+  },
+  {
+   "titulo": "Floco de Neve",
+   "tema": "Natal",
+   "url": "Natal/floco_de_neve.html",
+   "imagem": "_capas/produtos/natal-floco-de-neve.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Floco de Neve (Mod.1) 8cm",
+     "modelo": "Floco de Neve (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.2) 5cm",
+     "modelo": "Floco de Neve (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.2) 8cm",
+     "modelo": "Floco de Neve (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.3) 5cm",
+     "modelo": "Floco de Neve (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.3) 6cm",
+     "modelo": "Floco de Neve (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 5cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 6cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.4) 8cm",
+     "modelo": "Floco de Neve (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.5) 8cm",
+     "modelo": "Floco de Neve (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Floco de Neve (Mod.6) 9cm",
+     "modelo": "Floco de Neve (Mod.6)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    }
+   ]
+  },
+  {
+   "titulo": "Globo De Neve",
+   "tema": "Natal",
+   "url": "Natal/globo_de_neve.html",
+   "imagem": "_capas/produtos/natal-globo-de-neve.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Grinch",
+   "tema": "Natal",
+   "url": "Natal/grinch.html",
+   "imagem": "_capas/produtos/natal-grinch.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Grinch de Natal (Mod.1) 5cm",
+     "modelo": "Grinch de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Guirlanda",
+   "tema": "Natal",
+   "url": "Natal/guirlanda.html",
+   "imagem": "_capas/produtos/natal-guirlanda.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Kit Mini Natal",
+   "tema": "Natal",
+   "url": "Natal/kit_mini_natal.html",
+   "imagem": "_capas/produtos/natal-kit-mini-natal.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Mini Natal (Mod.1) 5cm",
+     "modelo": "Kit Mini Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.1) 6cm",
+     "modelo": "Kit Mini Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 72.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.10) 6cm",
+     "modelo": "Kit Mini Natal (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 95.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.11) 4cm",
+     "modelo": "Kit Mini Natal (Mod.11)",
+     "tamanho": "4cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.12) 4cm",
+     "modelo": "Kit Mini Natal (Mod.12)",
+     "tamanho": "4cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.13) 5,5cm",
+     "modelo": "Kit Mini Natal (Mod.13)",
+     "tamanho": "5,5cm",
+     "preco": 120.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.14) 6cm",
+     "modelo": "Kit Mini Natal (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.15) 5cm",
+     "modelo": "Kit Mini Natal (Mod.15)",
+     "tamanho": "5cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.16) 4cm",
+     "modelo": "Kit Mini Natal (Mod.16)",
+     "tamanho": "4cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.16) 5cm",
+     "modelo": "Kit Mini Natal (Mod.16)",
+     "tamanho": "5cm",
+     "preco": 48.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.16) 6cm",
+     "modelo": "Kit Mini Natal (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 54.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.17) 6cm",
+     "modelo": "Kit Mini Natal (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 120.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.18) 6cm",
+     "modelo": "Kit Mini Natal (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.19) 7cm",
+     "modelo": "Kit Mini Natal (Mod.19)",
+     "tamanho": "7cm",
+     "preco": null
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.2) 6cm",
+     "modelo": "Kit Mini Natal (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 56.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.2) 8cm",
+     "modelo": "Kit Mini Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.3) 4cm",
+     "modelo": "Kit Mini Natal (Mod.3)",
+     "tamanho": "4cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.4) 4cm",
+     "modelo": "Kit Mini Natal (Mod.4)",
+     "tamanho": "4cm",
+     "preco": 90.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.5) 6cm",
+     "modelo": "Kit Mini Natal (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.6) 5cm",
+     "modelo": "Kit Mini Natal (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 33.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.7) 4cm",
+     "modelo": "Kit Mini Natal (Mod.7)",
+     "tamanho": "4cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.8) 4,5cm",
+     "modelo": "Kit Mini Natal (Mod.8)",
+     "tamanho": "4,5cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Kit Mini Natal (Mod.9) 5cm",
+     "modelo": "Kit Mini Natal (Mod.9)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    }
+   ]
+  },
+  {
+   "titulo": "Mamãe Noel",
+   "tema": "Natal",
+   "url": "Natal/mamae_noel.html",
+   "imagem": "_capas/produtos/natal-mamae-noel.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Kit Montadinhos De Natal",
+   "tema": "Natal",
+   "url": "Natal/montadinhos_natal.html",
+   "imagem": "_capas/produtos/natal-montadinhos-natal.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Paletas De Natal",
+   "tema": "Natal",
+   "url": "Natal/paletas_natal.html",
+   "imagem": "_capas/produtos/natal-paletas-natal.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Papai Noel",
+   "tema": "Natal",
+   "url": "Natal/papai_noel.html",
+   "imagem": "_capas/produtos/natal-papai-noel.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Papai e Mamãe Noel (Mod.1) 8cm",
+     "modelo": "Papai e Mamãe Noel (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Papai e Mamãe Noel (Mod.1) 9cm",
+     "modelo": "Papai e Mamãe Noel (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 56.0
+    },
+    {
+     "nome": "Papai Noel (Mod.1)",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.1) 4cm",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Papai Noel (Mod.1) 5cm",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Papai Noel (Mod.1) 6cm",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.1) 8cm",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.1) 9cm",
+     "modelo": "Papai Noel (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Papai Noel (Mod.10) 8cm",
+     "modelo": "Papai Noel (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 10cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 6cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 8cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.12) 8cm",
+     "modelo": "Papai Noel (Mod.12)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.13) (1)",
+     "modelo": "2024.04.23 Papai Noel 1 (Mod.13)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.13) (2)",
+     "modelo": "2024.04.23 Papai Noel 2 (Mod.13)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.13) 6cm",
+     "modelo": "Papai Noel (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.13) 8cm",
+     "modelo": "Papai Noel (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.14) 6cm",
+     "modelo": "Papai Noel (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.15) 6cm",
+     "modelo": "Papai Noel (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.15) 8cm",
+     "modelo": "Papai Noel (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.16) 10cm",
+     "modelo": "Papai Noel (Mod.16)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Papai Noel (Mod.16) 8cm",
+     "modelo": "Papai Noel (Mod.16)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.17) 8cm",
+     "modelo": "Papai Noel (Mod.17)",
+     "tamanho": "8cm",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.17) 8cm",
+     "modelo": "Papai Noel (Mod.17)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.17) 9cm",
+     "modelo": "Papai Noel (Mod.17)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Papai Noel (Mod.18) 6cm",
+     "modelo": "Papai Noel (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.18) 8cm",
+     "modelo": "Papai Noel (Mod.18)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.19) 12cm",
+     "modelo": "Papai Noel (Mod.19)",
+     "tamanho": "12cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 10cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 6cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.2) 8cm",
+     "modelo": "Papai Noel (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.20) 6cm",
+     "modelo": "Papai Noel (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Papai Noel (Mod.20) 8cm",
+     "modelo": "Papai Noel (Mod.20)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.21) 8cm",
+     "modelo": "Papai Noel (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.22) - Base",
+     "modelo": "Papai Noel - Base (Mod.22)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.22) 5cm",
+     "modelo": "Papai Noel (Mod.22)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Papai Noel (Mod.22) 6cm",
+     "modelo": "Papai Noel (Mod.22)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.22) 7cm",
+     "modelo": "Papai Noel (Mod.22)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Papai Noel (Mod.22) 8cm",
+     "modelo": "Papai Noel (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.23) 6cm",
+     "modelo": "Papai Noel (Mod.23)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.23) 7cm",
+     "modelo": "Papai Noel (Mod.23)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Papai Noel (Mod.23) 8cm",
+     "modelo": "Papai Noel (Mod.23)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.24) 5cm",
+     "modelo": "Papai Noel (Mod.24)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.25) (3)",
+     "modelo": "2024.04.23 Papai Noel 3 (Mod.25)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.25) (4)",
+     "modelo": "2024.04.23 Papai Noel 4 (Mod.25)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.25) 18cm",
+     "modelo": "Papai Noel (Mod.25)",
+     "tamanho": "18cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Papai Noel (Mod.26) 10cm",
+     "modelo": "Papai Noel (Mod.26)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Papai Noel (Mod.27)",
+     "modelo": "Papai Noel (Mod.27)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.27) 8cm",
+     "modelo": "Papai Noel (Mod.27)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.28) 10cm",
+     "modelo": "Papai Noel (Mod.28)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Papai Noel (Mod.28) 8cm",
+     "modelo": "Papai Noel (Mod.28)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.29) 8cm",
+     "modelo": "Papai Noel (Mod.29)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.3) (2)",
+     "modelo": "2024.04.23 Papai Noel 2 (Mod.3)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.3) 8cm",
+     "modelo": "Papai Noel (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.30)",
+     "modelo": "2024.04.23 Papai Noel (Mod.30)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.30) 8cm",
+     "modelo": "Papai Noel (Mod.30)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.31) 6cm",
+     "modelo": "Papai Noel (Mod.31)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.32) (1)",
+     "modelo": "Papai Noel 1 (Mod.32)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.32) 8cm",
+     "modelo": "Papai Noel (Mod.32)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.33)",
+     "modelo": "Papai Noel (Mod.33)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.33) 8cm",
+     "modelo": "Papai Noel (Mod.33)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.34)",
+     "modelo": "Papai Noel (Mod.34)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.34) 6cm",
+     "modelo": "Papai Noel (Mod.34)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.35) 8cm",
+     "modelo": "Papai Noel (Mod.35)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.36) 8cm",
+     "modelo": "Papai Noel (Mod.36)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.37)",
+     "modelo": "Papai Noel (Mod.37)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.37) 8cm",
+     "modelo": "Papai Noel (Mod.37)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.38) 8cm",
+     "modelo": "Papai Noel (Mod.38)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.39) 10cm",
+     "modelo": "Papai Noel (Mod.39)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.4) (1)",
+     "modelo": "2024.04.23 Papai Noel 1 (Mod.4)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "2024.04.23 Papai Noel (Mod.4) (2)",
+     "modelo": "2024.04.23 Papai Noel 2 (Mod.4)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.4) 8cm",
+     "modelo": "Papai Noel (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Papai Noel (Mod.40)",
+     "modelo": "Papai Noel (Mod.40)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.40) 5cm",
+     "modelo": "Papai Noel (Mod.40)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Papai Noel (Mod.41) 6cm",
+     "modelo": "Papai Noel (Mod.41)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.42) 8cm",
+     "modelo": "Papai Noel (Mod.42)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.43) 8cm",
+     "modelo": "Papai Noel (Mod.43)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.43) 9cm",
+     "modelo": "Papai Noel (Mod.43)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Papai Noel (Mod.44) 6cm",
+     "modelo": "Papai Noel (Mod.44)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.45) 10cm",
+     "modelo": "Papai Noel (Mod.45)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.45) 8cm",
+     "modelo": "Papai Noel (Mod.45)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.46) 10cm",
+     "modelo": "Papai Noel (Mod.46)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.47) 8cm",
+     "modelo": "Papai Noel (Mod.47)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.48) 10cm",
+     "modelo": "Papai Noel (Mod.48)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.49) 6cm",
+     "modelo": "Papai Noel (Mod.49)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.49) 8cm",
+     "modelo": "Papai Noel (Mod.49)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.5) 6cm",
+     "modelo": "Papai Noel (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.5) 8cm",
+     "modelo": "Papai Noel (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.50) 10cm",
+     "modelo": "Papai Noel (Mod.50)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.51)",
+     "modelo": "Papai Noel (Mod.51)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.51) 5cm",
+     "modelo": "Papai Noel (Mod.51)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Papai Noel (Mod.6) (1)",
+     "modelo": "Papai Noel 1 (Mod.6)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.6) (2)",
+     "modelo": "Papai Noel 2 (Mod.6)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.6) (3)",
+     "modelo": "Papai Noel 3 (Mod.6)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.6) 10cm",
+     "modelo": "Papai Noel (Mod.6)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.6) 8cm",
+     "modelo": "Papai Noel (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel (Mod.7) (1)",
+     "modelo": "Papai Noel 1 (Mod.7)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.7) (2)",
+     "modelo": "Papai Noel 2 (Mod.7)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.7) (3)",
+     "modelo": "Papai Noel 3 (Mod.7)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.7) 13cm",
+     "modelo": "Papai Noel (Mod.7)",
+     "tamanho": "13cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Papai Noel (Mod.8) 5cm",
+     "modelo": "Papai Noel (Mod.8)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Papai Noel (Mod.8) 6cm",
+     "modelo": "Papai Noel (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.9) (1)",
+     "modelo": "Papai Noel 1 (Mod.9)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.9) (2)",
+     "modelo": "Papai Noel 2 (Mod.9)",
+     "tamanho": "",
+     "preco": null
+    },
+    {
+     "nome": "Papai Noel (Mod.9) 10cm",
+     "modelo": "Papai Noel (Mod.9)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Papai Noel (Mod.9) 12cm",
+     "modelo": "Papai Noel (Mod.9)",
+     "tamanho": "12cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Papai Noel (Mod.9) 6cm",
+     "modelo": "Papai Noel (Mod.9)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Papai Noel (Mod.9) 8cm",
+     "modelo": "Papai Noel (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Papai Noel Canudo (Mod.1) 9cm",
+     "modelo": "Papai Noel Canudo (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Papai Noel com Rena (Mod.1) 10cm",
+     "modelo": "Papai Noel com Rena (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Papai Noel na Moto (Mod.1) 6cm",
+     "modelo": "Papai Noel na Moto (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Pets Natalinos",
+   "tema": "Natal",
+   "url": "Natal/pets_natalinos.html",
+   "imagem": "_capas/produtos/natal-pets-natalinos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cachorro de Natal (Mod.2) 6,5cm",
+     "modelo": "Cachorro de Natal (Mod.2)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Gatinho de Natal (Mod.1) 8cm",
+     "modelo": "Gatinho de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Patinha de Natal (Mod.1) 5cm",
+     "modelo": "Patinha de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Patinha de Natal (Mod.1) 6cm",
+     "modelo": "Patinha de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Patinha de Natal (Mod.1) 8cm",
+     "modelo": "Patinha de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pets Natalinos (Mod.1) 6cm",
+     "modelo": "Pets Natalinos (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 74.0
+    },
+    {
+     "nome": "Pets Natalinos (Mod.2) 7cm",
+     "modelo": "Pets Natalinos (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
+  },
+  {
+   "titulo": "Presépio",
+   "tema": "Natal",
+   "url": "Natal/presepios.html",
+   "imagem": "_capas/produtos/natal-presepios.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Quebra-Nozes",
+   "tema": "Natal",
+   "url": "Natal/quebra_nozes.html",
+   "imagem": "_capas/produtos/natal-quebra-nozes.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Rena",
+   "tema": "Natal",
+   "url": "Natal/renas.html",
+   "imagem": "_capas/produtos/natal-renas.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Sagrada Família",
+   "tema": "Natal",
+   "url": "Natal/sagrada_familia.html",
+   "imagem": "_capas/produtos/natal-sagrada-familia.jpg",
+   "palavras": [],
+   "itens": []
+  },
+  {
+   "titulo": "Tags - Natal",
+   "tema": "Natal",
+   "url": "Natal/tags_natal.html",
+   "imagem": "_capas/produtos/natal-tags-natal.jpg",
+   "palavras": [],
+   "itens": []
+  }
+ ]
+}

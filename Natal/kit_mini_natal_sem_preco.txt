@@ -1,0 +1,5 @@
+﻿Itens sem preço - Kit Mini Natal
+Crie na pasta de cada item um arquivo R$00,00.txt (ex.: R$22,00.txt) e gere o HTML de novo.
+
+- Kit Mini Natal (Mod.19) 7cm
+    pasta: C:\Users\Acer\Desktop\1 - Kellen Cortadores\2 - Catálogo\1 - Biscoitos\Natal\Kit Mini Natal\Kit Mini Natal (Mod.19)\7cm

@@ -1,0 +1,112 @@
+{
+  "logo": "_capas/logo.png",
+  "themes": [
+    {
+      "name": "Páscoa",
+      "folder": "Páscoa",
+      "cover": "_capas/capa-pascoa.jpeg",
+      "subimgs": {
+        "Cenouras.html": "Páscoa/_capas/cenouras.png",
+        "Coelhos.html": "Páscoa/_capas/coelhos.png",
+        "Jogos e Quadradinhos.html": "Páscoa/_capas/jogos-e-quadradinhos.png",
+        "Kits.html": "Páscoa/_capas/kits.png",
+        "Outros.html": "Páscoa/_capas/outros.png",
+        "Ovos.html": "Páscoa/_capas/ovos.png",
+        "Paletas e Palitinhos.html": "Páscoa/_capas/paletas-e-palitinhos.png",
+        "Pintinhos.html": "Páscoa/_capas/pintinhos.png",
+        "Religioso.html": "Páscoa/_capas/religioso.png",
+        "Tags e Frases.html": "Páscoa/_capas/tags-e-frases.png",
+        "carrinhos_de_pascoa.html": "Páscoa/_capas/carrinhos-de-pascoa.png",
+        "kits_de_pascoa.html": "Páscoa/_capas/kits-de-pascoa.png",
+        "cenoura.html": "Páscoa/_capas/cenoura.png",
+        "coelhos.html": "Páscoa/_capas/coelhos.png",
+        "jogo_da_velha.html": "Páscoa/_capas/jogo-da-velha.png",
+        "ovo_de_pascoa.html": "Páscoa/_capas/ovo-de-pascoa.png",
+        "paletas.html": "Páscoa/_capas/paletas.png",
+        "patinha_de_coelho.html": "Páscoa/_capas/patinha-de-coelho.png",
+        "pintinho_da_pascoa.html": "Páscoa/_capas/pintinho-da-pascoa.png",
+        "quadradinhos_de_pascoa.html": "Páscoa/_capas/quadradinhos-de-pascoa.png",
+        "religiosos.html": "Páscoa/_capas/religiosos.png",
+        "tags_pascoa.html": "Páscoa/_capas/tags-pascoa.png",
+        "casinha_de_coelho.html": "Páscoa/_capas/casinha-de-coelho.png",
+        "casinha_de_ovos.html": "Páscoa/_capas/casinha-de-ovos.png",
+        "gatinha_e_cachorrinho_de_pascoa.html": "Páscoa/_capas/gatinha-e-cachorrinho-de-pascoa.png",
+        "kit_mini_de_pascoa.html": "Páscoa/_capas/kit-mini-de-pascoa.png",
+        "orelha_de_coelho.html": "Páscoa/_capas/orelha-de-coelho.png",
+        "palitinhos.html": "Páscoa/_capas/palitinhos.png",
+        "patinha_de_pascoa_para_pintar.html": "Páscoa/_capas/patinha-de-pascoa-para-pintar.png",
+        "porta_guardanapo_coelho.html": "Páscoa/_capas/porta-guardanapo-coelho.png"
+      }
+    },
+    {
+      "name": "Animais",
+      "folder": "Animais",
+      "cover": "_capas/capa-animais.jpeg",
+      "subimgs": {
+        "capivara.html": "Animais/_capas/capivara.png"
+      }
+    },
+    {
+      "name": "Infantis, Dia das Crianças ou Jogos",
+      "folder": "Infantis, Dia das Crianças ou Jogos",
+      "cover": "_capas/capa-infantis-dia-das-criancas-ou-jogos.jpeg",
+      "subimgs": {
+        "dinossauros.html": "Infantis, Dia das Crianças ou Jogos/_capas/dinossauros.png"
+      }
+    },
+    {
+      "name": "Chá de Bebê",
+      "folder": "Chá de Bebê",
+      "cover": "_capas/capa-cha-de-bebe.jpeg",
+      "subimgs": {
+        "bebes.html": "Chá de Bebê/_capas/bebes.png"
+      }
+    },
+    {
+      "name": "Desenhos ou Filmes Animados",
+      "folder": "Desenhos ou Filmes Animados",
+      "cover": "_capas/capa-desenhos-ou-filmes-animados.jpeg",
+      "subimgs": {
+        "harry_potter.html": "Desenhos ou Filmes Animados/_capas/harry-potter.png",
+        "minnie.html": "Desenhos ou Filmes Animados/_capas/minnie.png"
+      }
+    },
+    {
+      "name": "Dia da Mulher e Dia das Mães",
+      "folder": "Dia da Mulher e Dia das Mães",
+      "cover": "_capas/capa-dia-da-mulher-e-dia-das-maes.jpeg",
+      "subimgs": {
+        "dia_da_mulher_e_dia_das_maes.html": "Dia da Mulher e Dia das Mães/_capas/dia-da-mulher-e-dia-das-maes.png"
+      }
+    },
+    {
+      "name": "Natal",
+      "folder": "Natal",
+      "cover": "_capas/capa-natal.jpeg",
+      "subimgs": {
+        "arvore_de_natal.html": "Natal/_capas/arvore-de-natal.jpg",
+        "bengala_de_natal.html": "Natal/_capas/bengala-de-natal.jpg",
+        "boneco_de_gengibre.html": "Natal/_capas/boneco-de-gengibre.jpg",
+        "boneco_de_neve.html": "Natal/_capas/boneco-de-neve.jpg",
+        "casinha_natal.html": "Natal/_capas/casinha-natal.jpg",
+        "casinha_natal_3d.html": "Natal/_capas/casinha-natal-3d.jpg",
+        "estrela_de_natal.html": "Natal/_capas/estrela-de-natal.jpg",
+        "floco_de_neve.html": "Natal/_capas/floco-de-neve.jpg",
+        "globo_de_neve.html": "Natal/_capas/globo-de-neve.jpg",
+        "grinch.html": "Natal/_capas/grinch.jpg",
+        "guirlanda.html": "Natal/_capas/guirlanda.jpg",
+        "kit_mini_natal.html": "Natal/_capas/kit-mini-natal.jpg",
+        "mamae_noel.html": "Natal/_capas/mamae-noel.jpg",
+        "montadinhos_natal.html": "Natal/_capas/montadinhos-natal.jpg",
+        "paletas_natal.html": "Natal/_capas/paletas-natal.jpg",
+        "papai_noel.html": "Natal/_capas/papai-noel.jpg",
+        "pets_natalinos.html": "Natal/_capas/pets-natalinos.jpg",
+        "presepios.html": "Natal/_capas/presepios.jpg",
+        "quebra_nozes.html": "Natal/_capas/quebra-nozes.jpg",
+        "renas.html": "Natal/_capas/renas.jpg",
+        "sagrada_familia.html": "Natal/_capas/sagrada-familia.jpg",
+        "tags_natal.html": "Natal/_capas/tags-natal.jpg"
+      }
+    }
+  ]
+}

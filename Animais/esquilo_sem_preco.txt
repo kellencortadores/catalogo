@@ -1,0 +1,7 @@
+﻿Itens sem preço - Esquilo
+Crie na pasta de cada item um arquivo R$00,00.txt (ex.: R$22,00.txt) e gere o HTML de novo.
+
+- Esquilo 1 (Mod.2)
+    pasta: C:\Users\Acer\Desktop\1 - Kellen Cortadores\2 - Catálogo\1 - Biscoitos\Animais\Esquilo\Esquilo (Mod.2)
+- Esquilo 2 (Mod.2)
+    pasta: C:\Users\Acer\Desktop\1 - Kellen Cortadores\2 - Catálogo\1 - Biscoitos\Animais\Esquilo\Esquilo (Mod.2)
