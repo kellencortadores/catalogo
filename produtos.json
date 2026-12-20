@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:49:08",
+ "atualizado": "2026-12-19T21:26:48",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -2092,6 +2092,48 @@
    ]
   },
   {
+   "titulo": "Babadores",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/babadores.html",
+   "imagem": "_capas/produtos/cha-de-bebe-babadores.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Babador (Mod.1) 8cm",
+     "modelo": "Babador (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Babador (Mod.2) 6cm",
+     "modelo": "Babador (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Babies",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/babies.html",
+   "imagem": "_capas/produtos/cha-de-bebe-babies.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Baby (Mod.1) 8cm",
+     "modelo": "Baby (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Baby (Mod.2) 8cm",
+     "modelo": "Baby (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
    "titulo": "Bebês",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/bebes.html",
@@ -2109,12 +2151,6 @@
      "modelo": "Bebê (Mod.2)",
      "tamanho": "6cm",
      "preco": 20.0
-    },
-    {
-     "nome": "Bebê (Mod.2) 8cm",
-     "modelo": "Bebê (Mod.2)",
-     "tamanho": "8cm",
-     "preco": 24.0
     },
     {
      "nome": "Bebê (Mod.3) 6cm",
@@ -2145,6 +2181,507 @@
      "modelo": "Recém-Nascido Bebê na nuvem (Mod.1)",
      "tamanho": "8cm",
      "preco": 24.0
+    },
+    {
+     "nome": "Recém-Nascido (Bebê na nuvem) (Mod.2) 8cm",
+     "modelo": "Recém-Nascido Bebê na nuvem (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Recém-Nascido (Bebê na nuvem) (Mod.3) 8cm",
+     "modelo": "Recém-Nascido Bebê na nuvem (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Body",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/body.html",
+   "imagem": "_capas/produtos/cha-de-bebe-body.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Body (Mod.1) 7cm",
+     "modelo": "Body (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Body (Mod.1) 8cm",
+     "modelo": "Body (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Body (Mod.10) 6cm",
+     "modelo": "Body (Mod.10)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Body (Mod.2) 7cm",
+     "modelo": "Body (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Body (Mod.2) 8cm",
+     "modelo": "Body (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Body (Mod.3) 8cm",
+     "modelo": "Body (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Body (Mod.5) 6cm",
+     "modelo": "Body (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Body (Mod.5) 8cm",
+     "modelo": "Body (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Body (Mod.6) 5cm",
+     "modelo": "Body (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Body (Mod.6) 6cm",
+     "modelo": "Body (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Body (Mod.7) 5cm",
+     "modelo": "Body (Mod.7)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Body (Mod.8) 6cm",
+     "modelo": "Body (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Body (Mod.9) 5cm",
+     "modelo": "Body (Mod.9)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Carrinhos de bebê",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/carrinhos_de_bebe.html",
+   "imagem": "_capas/produtos/cha-de-bebe-carrinhos-de-bebe.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Carrinho de bebê (Mod.1) 8cm",
+     "modelo": "Carrinho de bebê (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Carrinho de bebê (Mod.2) 5cm",
+     "modelo": "Carrinho de bebê (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Carrinho de bebê (Mod.2) 6cm",
+     "modelo": "Carrinho de bebê (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Cavalo de Balanço",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/cavalo_de_balanco.html",
+   "imagem": "_capas/produtos/cha-de-bebe-cavalo-de-balanco.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cavalo de Balanço (Mod.1) 5cm",
+     "modelo": "Cavalo de Balanço (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cavalo de Balanço (Mod.1) 6cm",
+     "modelo": "Cavalo de Balanço (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Cavalo de Balanço (Mod.1) 8cm",
+     "modelo": "Cavalo de Balanço (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cavalo de Balanço (Mod.2) 7cm",
+     "modelo": "Cavalo de Balanço (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Cavalo de Balanço (Mod.2) 8cm",
+     "modelo": "Cavalo de Balanço (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Cegonhas",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/cegonhas.html",
+   "imagem": "_capas/produtos/cha-de-bebe-cegonhas.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cegonha (Mod.1) 7cm",
+     "modelo": "Cegonha (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
+  },
+  {
+   "titulo": "Chocalho",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/chocalho.html",
+   "imagem": "_capas/produtos/cha-de-bebe-chocalho.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Chocalho (Mod.1) 8cm",
+     "modelo": "Chocalho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Chocalho (Mod.2) 5cm",
+     "modelo": "Chocalho (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Chocalho (Mod.2) 8cm",
+     "modelo": "Chocalho (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Chupetas",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/chupetas.html",
+   "imagem": "_capas/produtos/cha-de-bebe-chupetas.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Chupeta (Mod.1) 6cm",
+     "modelo": "Chupeta (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Coração Chá Revelação",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/coracao_cha_revelacao.html",
+   "imagem": "_capas/produtos/cha-de-bebe-coracao-cha-revelacao.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Coração Chá Revelação (Mod.1) 7cm",
+     "modelo": "Coração Chá Revelação (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
+  },
+  {
+   "titulo": "Grávidas ou Gestantes",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/gravidas_ou_gestantes.html",
+   "imagem": "_capas/produtos/cha-de-bebe-gravidas-ou-gestantes.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Embrião (Mod.1) 5cm",
+     "modelo": "Embrião (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Embrião (Mod.1) 6cm",
+     "modelo": "Embrião (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Grávida ou Gestante (Mod.1) 7cm",
+     "modelo": "Grávida ou Gestante (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Grávida ou Gestante (Mod.2) 8cm",
+     "modelo": "Grávida ou Gestante (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Grávida ou Gestante (Mod.3) 5cm",
+     "modelo": "Grávida ou Gestante (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Grávida ou Gestante (Mod.3) 6cm",
+     "modelo": "Grávida ou Gestante (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Mamadeiras",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/mamadeiras.html",
+   "imagem": "_capas/produtos/cha-de-bebe-mamadeiras.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Mamadeira (Mod.1) 8cm",
+     "modelo": "Mamadeira (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Mamadeira (Mod.2) 5cm",
+     "modelo": "Mamadeira (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Mamadeira (Mod.2) 6cm",
+     "modelo": "Mamadeira (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mamadeira (Mod.3) 8cm",
+     "modelo": "Mamadeira (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Maternidade",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/maternidade.html",
+   "imagem": "_capas/produtos/cha-de-bebe-maternidade.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Mulher Amamentando (Mod.1) 8cm",
+     "modelo": "Mulher Amamentando (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 8cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.2) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.3) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.3) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.4) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.5) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.5) 8cm",
+     "modelo": "Pézinho de Maternidade (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Pézinho de Maternidade",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/pezinho_de_maternidade.html",
+   "imagem": "_capas/produtos/cha-de-bebe-pezinho-de-maternidade.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.1) 8cm",
+     "modelo": "Pézinho de Maternidade (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.2) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.3) 5cm",
+     "modelo": "Pézinho de Maternidade (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.3) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.4) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.5) 6cm",
+     "modelo": "Pézinho de Maternidade (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pézinho de Maternidade (Mod.5) 8cm",
+     "modelo": "Pézinho de Maternidade (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Tags",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/tags.html",
+   "imagem": "_capas/produtos/cha-de-bebe-tags.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Estou a caminho (Mod.1) 5cm",
+     "modelo": "Estou a caminho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Oh Baby (Mod.1) 5cm",
+     "modelo": "Oh Baby (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Preparem o colinho (Mod.1) 6cm",
+     "modelo": "Preparem o colinho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Preparem o colinho, pois estou à caminho (Mod.1) 6cm",
+     "modelo": "Preparem o colinho, pois estou à caminho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Preparem o colinho, pois estou à caminho (Mod.1) 8cm",
+     "modelo": "Preparem o colinho, pois estou à caminho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ]
+  },
+  {
+   "titulo": "Ultrassom",
+   "tema": "Chá de Bebê",
+   "url": "Ch%C3%A1%20de%20Beb%C3%AA/ultrassom.html",
+   "imagem": "_capas/produtos/cha-de-bebe-ultrassom.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Ultrassom (Mod.1) 6cm",
+     "modelo": "Ultrassom (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
     }
    ]
   },

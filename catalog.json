@@ -59,7 +59,22 @@
       "folder": "Chá de Bebê",
       "cover": "_capas/capa-cha-de-bebe.jpeg",
       "subimgs": {
-        "bebes.html": "Chá de Bebê/_capas/bebes.png"
+        "bebes.html": "Chá de Bebê/_capas/bebes.png",
+        "babadores.html": "Chá de Bebê/_capas/babadores.png",
+        "babies.html": "Chá de Bebê/_capas/babies.png",
+        "body.html": "Chá de Bebê/_capas/body.png",
+        "carrinhos_de_bebe.html": "Chá de Bebê/_capas/carrinhos-de-bebe.png",
+        "cavalo_de_balanco.html": "Chá de Bebê/_capas/cavalo-de-balanco.png",
+        "cegonhas.html": "Chá de Bebê/_capas/cegonhas.png",
+        "chocalho.html": "Chá de Bebê/_capas/chocalho.png",
+        "chupetas.html": "Chá de Bebê/_capas/chupetas.png",
+        "coracao_cha_revelacao.html": "Chá de Bebê/_capas/coracao-cha-revelacao.png",
+        "gravidas_ou_gestantes.html": "Chá de Bebê/_capas/gravidas-ou-gestantes.png",
+        "mamadeiras.html": "Chá de Bebê/_capas/mamadeiras.png",
+        "maternidade.html": "Chá de Bebê/_capas/maternidade.png",
+        "pezinho_de_maternidade.html": "Chá de Bebê/_capas/pezinho-de-maternidade.png",
+        "tags.html": "Chá de Bebê/_capas/tags.png",
+        "ultrassom.html": "Chá de Bebê/_capas/ultrassom.png"
       }
     },
     {
