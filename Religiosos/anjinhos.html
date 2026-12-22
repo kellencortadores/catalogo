@@ -256,7 +256,7 @@ window.addEventListener("load", function () {
   atualizar();
 });
 </script>
-</head>
+<!--OG-PREVIA--><meta property="og:type" content="website"><meta property="og:title" content="Anjinhos - Catálogo Kellen Cortadores"><meta property="og:description" content="Modelos de cortadores de Anjinhos. Toque para ver!"><meta property="og:url" content="https://kellencortadores.github.io/catalogo/Religiosos/anjinhos.html"><meta property="og:image" content="https://kellencortadores.github.io/catalogo/Religiosos/anjinhos-compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/OG-PREVIA--></head>
 <body>
 <h1>Anjinhos</h1>
 
@@ -546,5 +546,22 @@ Se não conseguir, toque em <b>"Pedir este pelo WhatsApp"</b> embaixo do modelo 
 <button id="zoom-fechar" onclick="fecharZoom()">Fechar</button>
 </div>
 </div>
-</body>
+<!--VOLTAR-MAIN--><div style="position:fixed;top:10px;left:10px;z-index:99999;display:flex;gap:6px;font-family:Segoe UI,Arial,sans-serif"><a href="../index-main.html" style="background:#3b6fb6;color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:30px;box-shadow:0 2px 8px rgba(0,0,0,.3)">🏠 Temas</a><a href="index-religiosos.html" style="background:#c9a227;color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:30px;box-shadow:0 2px 8px rgba(0,0,0,.3)">↩ Religiosos</a></div><!--/VOLTAR-MAIN--><!--PEDIDO-CHAT--><script>
+(function () {
+  if (typeof sel === "undefined" || typeof TEMA === "undefined") return;
+  window.enviar = function () {
+    if (!sel.length) return;
+    var campo = document.getElementById("cliente");
+    var nome = campo ? campo.value.trim() : "";
+    try { localStorage.setItem("cliente_nome", nome); } catch (e) {}
+    var msg = "\uD83D\uDED2 Pedido do catálogo\n" +
+      (nome ? "Cliente: " + nome + "\n" : "") +
+      "Tema: " + TEMA + "\n" +
+      sel.map(function (n, i) { return (i + 1) + ". " + n; }).join("\n");
+    window.location.href = "https://wa.me/5512988548845?text=" + encodeURIComponent(msg);
+  };
+  var botao = document.getElementById("btn-enviar");
+  if (botao) botao.textContent = "Enviar pedido no WhatsApp";
+})();
+</script><!--/PEDIDO-CHAT--></body>
 </html>

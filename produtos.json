@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T21:26:48",
+ "atualizado": "2026-12-22T11:37:19",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -5434,6 +5434,564 @@
    "imagem": "_capas/produtos/natal-tags-natal.jpg",
    "palavras": [],
    "itens": []
+  },
+  {
+   "titulo": "Anjinhas",
+   "tema": "Religiosos",
+   "url": "Religiosos/anjinhas.html",
+   "imagem": "_capas/produtos/religiosos-anjinhas.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Anjinha (Mod.1) 6cm",
+     "modelo": "Anjinha (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjinha (Mod.2) 6cm",
+     "modelo": "Anjinha (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjinha (Mod.3) 10cm",
+     "modelo": "Anjinha (Mod.3)",
+     "tamanho": "10cm",
+     "preco": null
+    }
+   ]
+  },
+  {
+   "titulo": "Anjinhos",
+   "tema": "Religiosos",
+   "url": "Religiosos/anjinhos.html",
+   "imagem": "_capas/produtos/religiosos-anjinhos.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Anjo (Mod.1) 8cm",
+     "modelo": "Anjo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Anjo (Mod.11) 6cm",
+     "modelo": "Anjo (Mod.11)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.12) 6cm",
+     "modelo": "Anjo (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Anjo (Mod.13) 6cm",
+     "modelo": "Anjo (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.2) 6cm",
+     "modelo": "Anjo (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.2) 7cm",
+     "modelo": "Anjo (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Anjo (Mod.2) 8cm",
+     "modelo": "Anjo (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Anjo (Mod.3) 6cm",
+     "modelo": "Anjo (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.4) 6cm",
+     "modelo": "Anjo (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.6) 7cm",
+     "modelo": "Anjo (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Anjo (Mod.6) 8cm",
+     "modelo": "Anjo (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Anjo (Mod.7) 6cm",
+     "modelo": "Anjo (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo (Mod.8) 8cm",
+     "modelo": "Anjo (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Anjo (Mod.9) 8cm",
+     "modelo": "Anjo (Mod.9)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Anjo (Mod.9) 9cm",
+     "modelo": "Anjo (Mod.9)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Asa de Anjo (Mod.1) 6cm",
+     "modelo": "Asa de Anjo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Asa de Anjo (Mod.1) 8cm",
+     "modelo": "Asa de Anjo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Asa de Anjo (Mod.2) 6cm",
+     "modelo": "Asa de Anjo (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Batizado",
+   "tema": "Religiosos",
+   "url": "Religiosos/batizado.html",
+   "imagem": "_capas/produtos/religiosos-batizado.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Aceita ser meu Dindo (Mod.1) 6cm",
+     "modelo": "Aceita ser meu Dindo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Aceita ser minha Dinda (Mod.1) 6cm",
+     "modelo": "Aceita ser minha Dinda (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Aceita ser nossa madrinha e nosso padrinho (Mod.2) 9cm",
+     "modelo": "Aceita ser nossa madrinha e nosso padrinho (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 39.0
+    },
+    {
+     "nome": "Aceitam ser nossos padrinhos (Mod.1) 6cm",
+     "modelo": "Aceitam ser nossos padrinhos (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Aceitam ser nossos padrinhos (Mod.2) 7cm",
+     "modelo": "Aceitam ser nossos padrinhos (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Agradeço sua presença no meu batizado (Mod.1) 8cm",
+     "modelo": "Agradeço sua presença no meu batizado (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Agradeço sua presença no meu batizado (Mod.2) 7cm",
+     "modelo": "Agradeço sua presença no meu batizado (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Anjo Batizado (Mod.1) 6cm",
+     "modelo": "Anjo Batizado (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Anjo Batizado (Mod.1) 8cm",
+     "modelo": "Anjo Batizado (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Anjo Batizado (Mod.2) 9cm",
+     "modelo": "Anjo Batizado (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.1) 4cm",
+     "modelo": "Kit Batizado (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.1) 5cm",
+     "modelo": "Kit Batizado (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.1) 6cm",
+     "modelo": "Kit Batizado (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.1) 8cm",
+     "modelo": "Kit Batizado (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 83.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.2) 6cm",
+     "modelo": "Kit Batizado (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Kit Batizado (Mod.3) 7cm",
+     "modelo": "Kit Batizado (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Menino (Batismo) (Mod.1) 8cm",
+     "modelo": "Menino Batismo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Minha Primeira Eucaristia (Mod.1) 7cm",
+     "modelo": "Minha Primeira Eucaristia (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Terço (Dezena) (Mod.1) 8cm",
+     "modelo": "Terço Dezena (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Vela (Mod.1) 6cm",
+     "modelo": "Vela (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Nossa Senhora",
+   "tema": "Religiosos",
+   "url": "Religiosos/nossa_senhora.html",
+   "imagem": "_capas/produtos/religiosos-nossa-senhora.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Mãe Aparecida, rogai por nós (Mod.1) 6cm",
+     "modelo": "Mãe Aparecida, rogai por nós (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.1) 10cm",
+     "modelo": "Nossa Senhora (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.1) 8cm",
+     "modelo": "Nossa Senhora (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.10) 7cm",
+     "modelo": "Nossa Senhora (Mod.10)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.10) 8cm",
+     "modelo": "Nossa Senhora (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.11) 5cm",
+     "modelo": "Nossa Senhora (Mod.11)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.12) 10cm",
+     "modelo": "Nossa Senhora (Mod.12)",
+     "tamanho": "10cm",
+     "preco": 33.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.13) 8cm",
+     "modelo": "Nossa Senhora (Mod.13)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.2) 5cm",
+     "modelo": "Nossa Senhora (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.3) 10cm",
+     "modelo": "Nossa Senhora (Mod.3)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.3) 6cm",
+     "modelo": "Nossa Senhora (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.3) 8cm",
+     "modelo": "Nossa Senhora (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.4) 5cm",
+     "modelo": "Nossa Senhora (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.4) 6cm",
+     "modelo": "Nossa Senhora (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.4) 7cm",
+     "modelo": "Nossa Senhora (Mod.4)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.4) 8cm",
+     "modelo": "Nossa Senhora (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.5) 10cm",
+     "modelo": "Nossa Senhora (Mod.5)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.5) 5cm",
+     "modelo": "Nossa Senhora (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.5) 6cm",
+     "modelo": "Nossa Senhora (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.5) 7cm",
+     "modelo": "Nossa Senhora (Mod.5)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.5) 8cm",
+     "modelo": "Nossa Senhora (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.6) 10cm",
+     "modelo": "Nossa Senhora (Mod.6)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.6) 6cm",
+     "modelo": "Nossa Senhora (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.6) 8cm",
+     "modelo": "Nossa Senhora (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.7) 5cm",
+     "modelo": "Nossa Senhora (Mod.7)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.8) 5cm",
+     "modelo": "Nossa Senhora (Mod.8)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.8) 6cm",
+     "modelo": "Nossa Senhora (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.8) 7cm",
+     "modelo": "Nossa Senhora (Mod.8)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.8) 8cm",
+     "modelo": "Nossa Senhora (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.9) 5cm",
+     "modelo": "Nossa Senhora (Mod.9)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Nossa Senhora (Mod.9) 6cm",
+     "modelo": "Nossa Senhora (Mod.9)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Nossa Senhora das Dores (Mod.1) 9cm",
+     "modelo": "Nossa Senhora das Dores (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora das Graças (Mod.1) 10cm",
+     "modelo": "Nossa Senhora das Graças (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Nossa Senhora das Graças (Mod.1) 9cm",
+     "modelo": "Nossa Senhora das Graças (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora das Graças (Mod.2) 9cm",
+     "modelo": "Nossa Senhora das Graças (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora de Fátima (Mod.1) 9cm",
+     "modelo": "Nossa Senhora de Fátima (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora de Guadalupe (Mod.1) 15cm",
+     "modelo": "Nossa Senhora de Guadalupe (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Nossa Senhora de La Salette (Mod.1) 9cm",
+     "modelo": "Nossa Senhora de La Salette (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora de Lourdes (Mod.1) 9cm",
+     "modelo": "Nossa Senhora de Lourdes (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Nossa Senhora de Schoenstatt (Mod.1) 8cm",
+     "modelo": "Nossa Senhora de Schoenstatt (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Nossa Senhora do Carmo (Mod.1) 11cm",
+     "modelo": "Nossa Senhora do Carmo (Mod.1)",
+     "tamanho": "11cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Nossa Senhora do Carmo (Mod.1) 12cm",
+     "modelo": "Nossa Senhora do Carmo (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Nossa Senhora Imac. Conceição (Mod.1) 11cm",
+     "modelo": "Nossa Senhora Imac. Conceição (Mod.1)",
+     "tamanho": "11cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Nossa Senhora Imac. Conceição (Mod.2) 15cm",
+     "modelo": "Nossa Senhora Imac. Conceição (Mod.2)",
+     "tamanho": "15cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Nossa Senhora Pingente (Mod.1) 8cm",
+     "modelo": "Nossa Senhora Pingente (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Medalha Milagrosa de Nossa Senhora das Graças (Mod.1) 9cm",
+     "modelo": "Medalha Milagrosa de Nossa Senhora das Graças (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 32.0
+    }
+   ]
   }
  ]
 }

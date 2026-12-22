@@ -21,7 +21,7 @@ button:disabled{opacity:.5}
 .mini{background:var(--inp);border:1px solid var(--bd);border-radius:10px;padding:8px 11px;font-size:14px}
 .res{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--bd);padding:10px 0}
 .res:last-of-type{border:0}
-.res img{width:52px;height:52px;object-fit:cover;border-radius:10px;background:var(--inp);flex:none}
+.res img{width:76px;height:76px;object-fit:contain;border-radius:10px;background:#fff;flex:none;cursor:pointer}
 .res .d{flex:1;min-width:0;font-size:15px}
 .res small{display:block;color:var(--mu);font-size:12px}
 .res b{color:var(--ac)}
@@ -158,16 +158,19 @@ function buscar(){
   achados.sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR',{numeric:true}));
   achados.slice(0,limite).forEach(i=>{
     const r=el('div','res'),im=el('img'),d=el('div','d',i.nome),s=el('small','',i.p.titulo+' · ');
-    im.loading='lazy';im.alt='';if(i.p.imagem)im.src=base+i.p.imagem;
+    im.loading='lazy';im.alt='Ampliar foto de '+i.nome;im.tabIndex=0;
+    // mostra a foto do modelo; se não achar, fica a imagem geral do produto
+    fotoDe(i).then(src=>im.src=src).catch(()=>{if(i.p.imagem)im.src=base+i.p.imagem});
+    im.onclick=()=>verFoto(i);
+    im.onkeydown=e=>{if(e.key==='Enter')verFoto(i)};
     s.appendChild(el('b','',i.preco==null?'sem preço':brl(i.preco)));d.appendChild(s);
-    const f=el('button','mini','📷'),m=el('button','mini mais','+');
-    f.setAttribute('aria-label','Ver foto');m.setAttribute('aria-label','Adicionar ao orçamento');
-    f.onclick=()=>verFoto(i);
+    const m=el('button','mini mais','+');
+    m.setAttribute('aria-label','Adicionar ao orçamento');
     m.onclick=()=>{
       itens.push({n:i.nome,v:i.preco==null?'':fmtv(i.preco)});render();upd();
       m.textContent='✓';setTimeout(()=>m.textContent='+',900);
     };
-    r.append(im,d,f,m);box.appendChild(r);
+    r.append(im,d,m);box.appendChild(r);
   });
   if(achados.length>limite){
     const b=el('button','add','Mostrar mais ('+(achados.length-limite)+')');
@@ -178,19 +181,29 @@ function buscar(){
 // ---------- foto ----------
 const paginas={};
 let atual=null,arquivo=null;
+// baixa cada página do catálogo uma única vez, mesmo com vários itens pedindo juntos
+function pagina(u){
+  if(!paginas[u]){
+    paginas[u]=fetch(base+u).then(async r=>{
+      if(!r.ok)throw 0;
+      return new DOMParser().parseFromString(await r.text(),'text/html');
+    }).catch(e=>{delete paginas[u];throw e});
+  }
+  return paginas[u];
+}
+async function fotoDe(i){
+  const doc=await pagina(i.p.url);
+  const card=[...doc.querySelectorAll('.card[data-nome]')].find(c=>c.dataset.nome===i.nome);
+  return new URL(card.querySelector('img').getAttribute('src'),base+i.p.url).href;
+}
 async function verFoto(i){
   atual=i;arquivo=null;
   $('#dnome').textContent=i.nome+(i.preco==null?'':' · '+brl(i.preco));
   $('#dimg').removeAttribute('src');$('#dfoto').disabled=true;$('#dfoto').textContent='Carregando foto…';
   $('#dlg').showModal();
   try{
-    const u=i.p.url;
-    if(!paginas[u]){
-      const r=await fetch(base+u);if(!r.ok)throw 0;
-      paginas[u]=new DOMParser().parseFromString(await r.text(),'text/html');
-    }
-    const card=[...paginas[u].querySelectorAll('.card[data-nome]')].find(c=>c.dataset.nome===i.nome);
-    const src=new URL(card.querySelector('img').getAttribute('src'),base+u).href;
+    const src=await fotoDe(i);
+    if(atual!==i)return;
     const img=new Image();img.crossOrigin='anonymous';img.src=src;await img.decode();
     // converte para JPG, que o WhatsApp aceita como foto
     const c=el('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;

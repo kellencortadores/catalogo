@@ -122,6 +122,17 @@
         "sagrada_familia.html": "Natal/_capas/sagrada-familia.jpg",
         "tags_natal.html": "Natal/_capas/tags-natal.jpg"
       }
+    },
+    {
+      "name": "Religiosos",
+      "folder": "Religiosos",
+      "cover": "_capas/capa-religiosos.jpeg",
+      "subimgs": {
+        "anjinhas.html": "Religiosos/_capas/anjinhas.jpeg",
+        "anjinhos.html": "Religiosos/_capas/anjinhos.jpeg",
+        "batizado.html": "Religiosos/_capas/batizado.png",
+        "nossa_senhora.html": "Religiosos/_capas/nossa-senhora.png"
+      }
     }
   ]
 }
