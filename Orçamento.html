@@ -124,6 +124,7 @@ let lista=[],itens=[],frete={t:'',v:''},limite=20,base=SITE;
 function usar(d,offline){
   lista=[];
   for(const p of d.produtos)for(const i of p.itens){
+    if(i.preco==null)continue; // item sem preço não aparece
     lista.push({...i,p,tn:norm(i.tamanho).replace(/\s/g,'').replace(',','.'),
       h:norm([i.nome,p.titulo,p.tema,...(p.palavras||[])].join(' '))});
   }

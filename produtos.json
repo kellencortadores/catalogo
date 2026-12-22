@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:37:19",
+ "atualizado": "2026-12-22T12:47:30",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -1392,12 +1392,6 @@
      "preco": 62.0
     },
     {
-     "nome": "Kit - Mini de Páscoa (Mod.2) 6cm",
-     "modelo": "Kit - Mini de Páscoa (Mod.2)",
-     "tamanho": "6cm",
-     "preco": null
-    },
-    {
      "nome": "Kit - Mini de Páscoa (Mod.3) 6cm",
      "modelo": "Kit - Mini de Páscoa (Mod.3)",
      "tamanho": "6cm",
@@ -1747,12 +1741,6 @@
      "modelo": "Porta Guardanapo Coelho (Mod.2)",
      "tamanho": "8cm",
      "preco": 19.0
-    },
-    {
-     "nome": "Porta Guardanapo Coelho (Mod.3) 9cm",
-     "modelo": "Porta Guardanapo Coelho (Mod.3)",
-     "tamanho": "9cm",
-     "preco": null
     }
    ]
   },
@@ -1959,18 +1947,6 @@
      "modelo": "Esquilo (Mod.1)",
      "tamanho": "7cm",
      "preco": 22.0
-    },
-    {
-     "nome": "Esquilo (Mod.2) (1)",
-     "modelo": "Esquilo 1 (Mod.2)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Esquilo (Mod.2) (2)",
-     "modelo": "Esquilo 2 (Mod.2)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Esquilo (Mod.2) 6cm",
@@ -2699,40 +2675,16 @@
      "preco": 24.0
     },
     {
-     "nome": "Harry Potter 2",
-     "modelo": "Harry Potter 2 (Mod.1)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Harry Potter",
-     "modelo": "Harry Potter (Mod.1)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Harry Potter - Kit (Mod.1) 5cm",
      "modelo": "Harry Potter - Kit (Mod.1)",
      "tamanho": "5cm",
      "preco": 60.0
     },
     {
-     "nome": "Harry Potter - Kit (Mod.1) 6cm",
-     "modelo": "Harry Potter - Kit (Mod.1)",
-     "tamanho": "6cm",
-     "preco": null
-    },
-    {
      "nome": "Harry Potter - Kit (Mod.1) 8cm",
      "modelo": "Harry Potter - Kit (Mod.1)",
      "tamanho": "8cm",
      "preco": 82.0
-    },
-    {
-     "nome": "Pomo de Ouro (Mod.1) 8cm",
-     "modelo": "Pomo de Ouro (Mod.1)",
-     "tamanho": "8cm",
-     "preco": null
     }
    ]
   },
@@ -4331,12 +4283,6 @@
      "preco": 12.0
     },
     {
-     "nome": "Estrela Natalina (Mod.1)",
-     "modelo": "Estrela Natalina (Mod.1)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Estrela Natalina (Mod.1) 5cm",
      "modelo": "Estrela Natalina (Mod.1)",
      "tamanho": "5cm",
@@ -4349,22 +4295,10 @@
      "preco": 20.0
     },
     {
-     "nome": "Estrela Natalina (Mod.1) 8cm",
-     "modelo": "Estrela Natalina (Mod.1)",
-     "tamanho": "8cm",
-     "preco": null
-    },
-    {
      "nome": "Estrela Natalina (Mod.2) 5cm",
      "modelo": "Estrela Natalina (Mod.2)",
      "tamanho": "5cm",
      "preco": 18.0
-    },
-    {
-     "nome": "Estrela Natalina (Mod.3) 4cm",
-     "modelo": "Estrela Natalina (Mod.3)",
-     "tamanho": "4cm",
-     "preco": null
     },
     {
      "nome": "Estrela Natalina (Mod.3) 5cm",
@@ -4584,12 +4518,6 @@
      "preco": 80.0
     },
     {
-     "nome": "Kit Mini Natal (Mod.19) 7cm",
-     "modelo": "Kit Mini Natal (Mod.19)",
-     "tamanho": "7cm",
-     "preco": null
-    },
-    {
      "nome": "Kit Mini Natal (Mod.2) 6cm",
      "modelo": "Kit Mini Natal (Mod.2)",
      "tamanho": "6cm",
@@ -4689,12 +4617,6 @@
      "preco": 56.0
     },
     {
-     "nome": "Papai Noel (Mod.1)",
-     "modelo": "Papai Noel (Mod.1)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.1) 4cm",
      "modelo": "Papai Noel (Mod.1)",
      "tamanho": "4cm",
@@ -4755,18 +4677,6 @@
      "preco": 12.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.13) (1)",
-     "modelo": "2024.04.23 Papai Noel 1 (Mod.13)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "2024.04.23 Papai Noel (Mod.13) (2)",
-     "modelo": "2024.04.23 Papai Noel 2 (Mod.13)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.13) 6cm",
      "modelo": "Papai Noel (Mod.13)",
      "tamanho": "6cm",
@@ -4807,12 +4717,6 @@
      "modelo": "Papai Noel (Mod.16)",
      "tamanho": "8cm",
      "preco": 12.0
-    },
-    {
-     "nome": "Papai Noel (Mod.17) 8cm",
-     "modelo": "Papai Noel (Mod.17)",
-     "tamanho": "8cm",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.17) 8cm",
@@ -4881,12 +4785,6 @@
      "preco": 24.0
     },
     {
-     "nome": "Papai Noel (Mod.22) - Base",
-     "modelo": "Papai Noel - Base (Mod.22)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.22) 5cm",
      "modelo": "Papai Noel (Mod.22)",
      "tamanho": "5cm",
@@ -4935,18 +4833,6 @@
      "preco": 18.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.25) (3)",
-     "modelo": "2024.04.23 Papai Noel 3 (Mod.25)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "2024.04.23 Papai Noel (Mod.25) (4)",
-     "modelo": "2024.04.23 Papai Noel 4 (Mod.25)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.25) 18cm",
      "modelo": "Papai Noel (Mod.25)",
      "tamanho": "18cm",
@@ -4957,12 +4843,6 @@
      "modelo": "Papai Noel (Mod.26)",
      "tamanho": "10cm",
      "preco": 32.0
-    },
-    {
-     "nome": "Papai Noel (Mod.27)",
-     "modelo": "Papai Noel (Mod.27)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.27) 8cm",
@@ -4989,22 +4869,10 @@
      "preco": 24.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.3) (2)",
-     "modelo": "2024.04.23 Papai Noel 2 (Mod.3)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.3) 8cm",
      "modelo": "Papai Noel (Mod.3)",
      "tamanho": "8cm",
      "preco": 12.0
-    },
-    {
-     "nome": "2024.04.23 Papai Noel (Mod.30)",
-     "modelo": "2024.04.23 Papai Noel (Mod.30)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.30) 8cm",
@@ -5019,34 +4887,16 @@
      "preco": 20.0
     },
     {
-     "nome": "Papai Noel (Mod.32) (1)",
-     "modelo": "Papai Noel 1 (Mod.32)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.32) 8cm",
      "modelo": "Papai Noel (Mod.32)",
      "tamanho": "8cm",
      "preco": 12.0
     },
     {
-     "nome": "Papai Noel (Mod.33)",
-     "modelo": "Papai Noel (Mod.33)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.33) 8cm",
      "modelo": "Papai Noel (Mod.33)",
      "tamanho": "8cm",
      "preco": 24.0
-    },
-    {
-     "nome": "Papai Noel (Mod.34)",
-     "modelo": "Papai Noel (Mod.34)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.34) 6cm",
@@ -5067,12 +4917,6 @@
      "preco": 24.0
     },
     {
-     "nome": "Papai Noel (Mod.37)",
-     "modelo": "Papai Noel (Mod.37)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.37) 8cm",
      "modelo": "Papai Noel (Mod.37)",
      "tamanho": "8cm",
@@ -5091,28 +4935,10 @@
      "preco": 30.0
     },
     {
-     "nome": "2024.04.23 Papai Noel (Mod.4) (1)",
-     "modelo": "2024.04.23 Papai Noel 1 (Mod.4)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "2024.04.23 Papai Noel (Mod.4) (2)",
-     "modelo": "2024.04.23 Papai Noel 2 (Mod.4)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.4) 8cm",
      "modelo": "Papai Noel (Mod.4)",
      "tamanho": "8cm",
      "preco": 12.0
-    },
-    {
-     "nome": "Papai Noel (Mod.40)",
-     "modelo": "Papai Noel (Mod.40)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.40) 5cm",
@@ -5211,34 +5037,10 @@
      "preco": 30.0
     },
     {
-     "nome": "Papai Noel (Mod.51)",
-     "modelo": "Papai Noel (Mod.51)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
      "nome": "Papai Noel (Mod.51) 5cm",
      "modelo": "Papai Noel (Mod.51)",
      "tamanho": "5cm",
      "preco": 18.0
-    },
-    {
-     "nome": "Papai Noel (Mod.6) (1)",
-     "modelo": "Papai Noel 1 (Mod.6)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Papai Noel (Mod.6) (2)",
-     "modelo": "Papai Noel 2 (Mod.6)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Papai Noel (Mod.6) (3)",
-     "modelo": "Papai Noel 3 (Mod.6)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.6) 10cm",
@@ -5251,24 +5053,6 @@
      "modelo": "Papai Noel (Mod.6)",
      "tamanho": "8cm",
      "preco": 24.0
-    },
-    {
-     "nome": "Papai Noel (Mod.7) (1)",
-     "modelo": "Papai Noel 1 (Mod.7)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Papai Noel (Mod.7) (2)",
-     "modelo": "Papai Noel 2 (Mod.7)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Papai Noel (Mod.7) (3)",
-     "modelo": "Papai Noel 3 (Mod.7)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.7) 13cm",
@@ -5287,18 +5071,6 @@
      "modelo": "Papai Noel (Mod.8)",
      "tamanho": "6cm",
      "preco": 20.0
-    },
-    {
-     "nome": "Papai Noel (Mod.9) (1)",
-     "modelo": "Papai Noel 1 (Mod.9)",
-     "tamanho": "",
-     "preco": null
-    },
-    {
-     "nome": "Papai Noel (Mod.9) (2)",
-     "modelo": "Papai Noel 2 (Mod.9)",
-     "tamanho": "",
-     "preco": null
     },
     {
      "nome": "Papai Noel (Mod.9) 10cm",
@@ -5453,12 +5225,6 @@
      "modelo": "Anjinha (Mod.2)",
      "tamanho": "6cm",
      "preco": 20.0
-    },
-    {
-     "nome": "Anjinha (Mod.3) 10cm",
-     "modelo": "Anjinha (Mod.3)",
-     "tamanho": "10cm",
-     "preco": null
     }
    ]
   },

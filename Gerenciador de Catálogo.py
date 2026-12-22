@@ -117,6 +117,8 @@ def itens_da_pagina(path):
             item["preco"] = float(a["preco"]) if a.get("preco") else None
         except ValueError:
             item["preco"] = None
+        if item["preco"] is None:  # sem preço (ex.: foto solta) não vai para o produtos.json
+            continue
         out.append(item)
     return out
 
