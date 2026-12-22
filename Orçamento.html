@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f1c19">
+<title>Orçamento Rápido</title>
+<style>
+:root{--bg:#1f1c19;--card:#2a2623;--inp:#35302c;--bd:#4a423b;--tx:#f3ece4;--mu:#a09486;--ac:#e08a4f;--rd:#d9534f;--zap:#1f9d55}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--tx);font-family:system-ui,sans-serif;padding:16px 16px 110px}
+h1{font-size:22px;text-align:center;margin:4px 0 4px}
+.st{font-size:13px;color:var(--mu);display:flex;justify-content:center;align-items:center;gap:8px;margin-bottom:14px;text-align:center}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:14px;margin-bottom:14px}
+label,h2{font-size:14px;color:var(--mu);margin:0 0 6px;display:block;font-weight:600;letter-spacing:.5px}
+input{width:100%;background:var(--inp);border:1px solid var(--bd);border-radius:12px;color:var(--tx);font-size:17px;padding:12px}
+input:focus{outline:2px solid var(--ac)}
+button{font-family:inherit;color:var(--tx);cursor:pointer}
+button:disabled{opacity:.5}
+.mini{background:var(--inp);border:1px solid var(--bd);border-radius:10px;padding:8px 11px;font-size:14px}
+.res{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--bd);padding:10px 0}
+.res:last-of-type{border:0}
+.res img{width:52px;height:52px;object-fit:cover;border-radius:10px;background:var(--inp);flex:none}
+.res .d{flex:1;min-width:0;font-size:15px}
+.res small{display:block;color:var(--mu);font-size:12px}
+.res b{color:var(--ac)}
+.res .mini{flex:none;min-width:44px;min-height:44px}
+.res .mais{background:var(--ac);border-color:var(--ac);color:#fff;font-size:20px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.row .n{flex-basis:100%}.row .v{flex:1;width:0}
+.x{background:none;border:1px solid var(--bd);color:var(--rd);border-radius:12px;font-size:20px;width:46px;height:46px;flex:none}
+.add{width:100%;background:none;border:1px dashed var(--ac);color:var(--ac);border-radius:12px;padding:12px;font-size:16px;font-weight:700}
+.tot{display:flex;justify-content:space-between;font-size:22px;font-weight:700}
+pre{background:var(--inp);border:1px solid var(--bd);border-radius:12px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:14px;margin:0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:12px 16px;background:var(--bg);border-top:1px solid var(--bd)}
+.bar button{border-radius:14px;font-size:16px;font-weight:700;padding:15px 14px;border:1px solid var(--bd);background:var(--card)}
+.bar #zap{flex:1;max-width:320px;background:var(--zap);border:0;color:#fff}
+.fr{display:flex;gap:8px;margin-bottom:12px}
+.fr button{flex:1;background:var(--inp);border:1px solid var(--bd);border-radius:12px;padding:13px 4px;font-size:16px;font-weight:700}
+.fr button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+dialog{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:18px;padding:14px;width:min(92vw,420px)}
+dialog::backdrop{background:#000c}
+dialog img{width:100%;max-height:55vh;object-fit:contain;border-radius:12px;background:#fff}
+dialog .bts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+dialog .bts button{padding:13px;font-size:16px}
+</style>
+</head>
+<body>
+<h1>🧾 Orçamento Rápido</h1>
+<div class="st"><span id="info">Carregando o catálogo…</span><button class="mini" id="upd">↻</button></div>
+
+<div class="card">
+  <label for="q">Consultar produto</label>
+  <input id="q" type="search" autocomplete="off" placeholder="Ex.: cenoura 6cm">
+  <div id="res"></div>
+</div>
+
+<div class="card">
+  <label for="cli">Nome da cliente (opcional)</label>
+  <input id="cli" autocomplete="off" placeholder="Nome da cliente">
+</div>
+
+<div class="card">
+  <h2>ITENS</h2>
+  <div id="itens"></div>
+  <button class="add" id="add">+ Item fora do catálogo</button>
+</div>
+
+<div class="card">
+  <h2>FRETE</h2>
+  <div class="fr" id="fr">
+    <button type="button" data-t="FRETE">FRETE</button>
+    <button type="button" data-t="PAC">PAC</button>
+    <button type="button" data-t="SEDEX">SEDEX</button>
+  </div>
+  <label for="fv">Valor do frete</label>
+  <input id="fv" inputmode="decimal" placeholder="0,00" disabled>
+</div>
+
+<div class="card"><div class="tot"><span>Total</span><span id="tot">R$ 0,00</span></div></div>
+
+<div class="card">
+  <h2>PRÉVIA (TEXTO PARA WHATSAPP)</h2>
+  <pre id="prev"></pre>
+</div>
+
+<dialog id="dlg">
+  <h2 id="dnome"></h2>
+  <img id="dimg" alt="">
+  <div class="bts">
+    <button class="mini" id="dfoto">📤 Enviar foto e preço</button>
+    <button class="mini" id="dlink">🔗 Enviar link da página</button>
+    <button class="mini" id="dfechar">Fechar</button>
+  </div>
+</dialog>
+
+<div class="bar">
+  <button id="clr">Limpar</button>
+  <button id="cp">Copiar</button>
+  <button id="zap">Enviar no WhatsApp</button>
+</div>
+
+<script>
+// Endereços de onde os dados são lidos (o segundo é reserva, direto do repositório)
+const BASES=['https://kellencortadores.github.io/catalogo/','https://raw.githubusercontent.com/kellencortadores/catalogo/main/'];
+const SITE=BASES[0];
+const $=s=>document.querySelector(s);
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const fmtv=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const brl=n=>'R$ '+fmtv(n);
+const num=s=>{
+  s=String(s||'').replace(/[^\d.,]/g,'');
+  if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');
+  else if(!/^\d+\.\d{1,2}$/.test(s))s=s.replace(/\./g,'');
+  const n=parseFloat(s);return isNaN(n)?0:n};
+const guarda=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const le=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+
+let lista=[],itens=[],frete={t:'',v:''},limite=20,base=SITE;
+
+// ---------- catálogo ----------
+function usar(d,offline){
+  lista=[];
+  for(const p of d.produtos)for(const i of p.itens){
+    lista.push({...i,p,tn:norm(i.tamanho).replace(/\s/g,'').replace(',','.'),
+      h:norm([i.nome,p.titulo,p.tema,...(p.palavras||[])].join(' '))});
+  }
+  const q=new Date(d.atualizado);
+  $('#info').textContent=lista.length+' itens · catálogo de '+q.toLocaleDateString('pt-BR')+' '+q.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+(offline?' · cópia salva':'');
+  buscar();
+}
+async function carregar(){
+  $('#upd').disabled=true;
+  const salvo=le('orc_cat');
+  if(salvo&&!lista.length)usar(salvo,true);
+  for(const b of BASES){
+    try{
+      const r=await fetch(b+'produtos.json?t='+Date.now(),{cache:'no-store'});
+      if(!r.ok)continue;
+      const d=JSON.parse((await r.text()).replace(/^\uFEFF/,''));
+      base=b;usar(d,false);guarda('orc_cat',d);
+      $('#upd').disabled=false;return;
+    }catch(e){}
+  }
+  if(salvo)usar(salvo,true);else $('#info').textContent='Sem conexão com o catálogo. Toque em ↻';
+  $('#upd').disabled=false;
+}
+
+// ---------- consulta ----------
+function buscar(){
+  const box=$('#res');box.innerHTML='';
+  const termos=norm($('#q').value).replace(/(\d)\s+cm\b/g,'$1cm').split(/\s+/).filter(Boolean);
+  if(!termos.length)return;
+  const achados=lista.filter(i=>termos.every(w=>/^\d+([.,]\d+)?cm$/.test(w)?i.tn===w.replace(',','.'):i.h.includes(w)));
+  if(!achados.length){box.appendChild(el('div','res','Nada encontrado no catálogo.'));return}
+  achados.sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR',{numeric:true}));
+  achados.slice(0,limite).forEach(i=>{
+    const r=el('div','res'),im=el('img'),d=el('div','d',i.nome),s=el('small','',i.p.titulo+' · ');
+    im.loading='lazy';im.alt='';if(i.p.imagem)im.src=base+i.p.imagem;
+    s.appendChild(el('b','',i.preco==null?'sem preço':brl(i.preco)));d.appendChild(s);
+    const f=el('button','mini','📷'),m=el('button','mini mais','+');
+    f.setAttribute('aria-label','Ver foto');m.setAttribute('aria-label','Adicionar ao orçamento');
+    f.onclick=()=>verFoto(i);
+    m.onclick=()=>{
+      itens.push({n:i.nome,v:i.preco==null?'':fmtv(i.preco)});render();upd();
+      m.textContent='✓';setTimeout(()=>m.textContent='+',900);
+    };
+    r.append(im,d,f,m);box.appendChild(r);
+  });
+  if(achados.length>limite){
+    const b=el('button','add','Mostrar mais ('+(achados.length-limite)+')');
+    b.onclick=()=>{limite+=20;buscar()};box.appendChild(b);
+  }
+}
+
+// ---------- foto ----------
+const paginas={};
+let atual=null,arquivo=null;
+async function verFoto(i){
+  atual=i;arquivo=null;
+  $('#dnome').textContent=i.nome+(i.preco==null?'':' · '+brl(i.preco));
+  $('#dimg').removeAttribute('src');$('#dfoto').disabled=true;$('#dfoto').textContent='Carregando foto…';
+  $('#dlg').showModal();
+  try{
+    const u=i.p.url;
+    if(!paginas[u]){
+      const r=await fetch(base+u);if(!r.ok)throw 0;
+      paginas[u]=new DOMParser().parseFromString(await r.text(),'text/html');
+    }
+    const card=[...paginas[u].querySelectorAll('.card[data-nome]')].find(c=>c.dataset.nome===i.nome);
+    const src=new URL(card.querySelector('img').getAttribute('src'),base+u).href;
+    const img=new Image();img.crossOrigin='anonymous';img.src=src;await img.decode();
+    // converte para JPG, que o WhatsApp aceita como foto
+    const c=el('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0);
+    const blob=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.92));
+    if(atual!==i)return;
+    arquivo=new File([blob],norm(i.nome).replace(/[^a-z0-9]+/g,'-')+'.jpg',{type:'image/jpeg'});
+    $('#dimg').src=src;$('#dfoto').disabled=false;$('#dfoto').textContent='📤 Enviar foto e preço';
+  }catch(e){if(atual===i)$('#dfoto').textContent='Não consegui carregar a foto'}
+}
+const abrirZap=t=>window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');
+$('#dfoto').onclick=async()=>{
+  const t=atual.nome+(atual.preco==null?'':' — '+brl(atual.preco));
+  if(navigator.canShare&&navigator.canShare({files:[arquivo]})){
+    try{await navigator.share({files:[arquivo],text:t})}catch(e){}
+  }else{ // computador: baixa a foto para anexar
+    const a=el('a');a.href=URL.createObjectURL(arquivo);a.download=arquivo.name;a.click();
+  }
+};
+$('#dlink').onclick=()=>abrirZap(atual.p.titulo+'\n'+SITE+atual.p.url);
+$('#dfechar').onclick=()=>$('#dlg').close();
+
+// ---------- orçamento ----------
+function render(){
+  const box=$('#itens');box.innerHTML='';
+  if(!itens.length)box.appendChild(el('div','st','Consulte um produto e toque em +'));
+  itens.forEach((it,k)=>{
+    const row=el('div','row'),ni=el('input','n'),vi=el('input','v'),x=el('button','x','✕');
+    ni.value=it.n;ni.placeholder='Nome do item';vi.value=it.v;vi.placeholder='0,00';vi.inputMode='decimal';
+    x.setAttribute('aria-label','Remover');
+    ni.oninput=()=>{it.n=ni.value;upd()};vi.oninput=()=>{it.v=vi.value;upd()};
+    x.onclick=()=>{itens.splice(k,1);render();upd()};
+    row.append(ni,vi,x);box.appendChild(row);
+  });
+}
+const total=()=>itens.reduce((s,i)=>s+num(i.v),0)+(frete.t?num(frete.v):0);
+function texto(){
+  const nome=$('#cli').value.trim(),linha='------------------------\n';
+  let t=(nome?'Cliente: *'+nome+'*\n':'')+linha;
+  itens.filter(i=>i.n.trim()||num(i.v)).forEach((i,k)=>{t+=(k+1)+' - '+i.n.trim()+' — '+brl(num(i.v))+'\n'});
+  if(frete.t)t+=frete.t+' — '+brl(num(frete.v))+'\n';
+  return t+linha+'*Total: '+brl(total())+'*';
+}
+function upd(){
+  $('#tot').textContent=brl(total());$('#prev').textContent=texto();
+  guarda('orc_draft',{c:$('#cli').value,i:itens,f:frete});
+}
+function pintaFrete(){
+  document.querySelectorAll('#fr button').forEach(b=>b.classList.toggle('on',b.dataset.t===frete.t));
+  $('#fv').disabled=!frete.t;$('#fv').value=frete.v;
+}
+document.querySelectorAll('#fr button').forEach(b=>b.onclick=()=>{
+  frete.t=(frete.t===b.dataset.t)?'':b.dataset.t;
+  if(!frete.t)frete.v='';
+  pintaFrete();upd();if(frete.t)$('#fv').focus();
+});
+$('#fv').oninput=()=>{frete.v=$('#fv').value;upd()};
+$('#cli').oninput=upd;
+$('#q').oninput=()=>{limite=20;buscar()};
+$('#upd').onclick=carregar;
+$('#add').onclick=()=>{itens.push({n:'',v:''});render();upd();const l=document.querySelectorAll('#itens .n');l[l.length-1].focus()};
+$('#clr').onclick=()=>{if(confirm('Limpar o orçamento?')){$('#cli').value='';$('#q').value='';itens=[];frete={t:'',v:''};pintaFrete();render();buscar();upd()}};
+$('#cp').onclick=async()=>{
+  const t=texto();
+  try{await navigator.clipboard.writeText(t)}
+  catch(e){const a=el('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+  $('#cp').textContent='✓';setTimeout(()=>$('#cp').textContent='Copiar',1500);
+};
+$('#zap').onclick=()=>abrirZap(texto());
+
+const d=le('orc_draft');
+if(d){$('#cli').value=d.c||'';itens=(d.i||[]).filter(i=>i.n||i.v);if(d.f)frete=d.f}
+pintaFrete();render();upd();carregar();
+</script>
+</body>
+</html>
