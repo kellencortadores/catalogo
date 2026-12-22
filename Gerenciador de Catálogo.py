@@ -96,6 +96,10 @@ RE_CARD = re.compile(r'<div class="card"[^>]*>', re.I)
 RE_ATTR = re.compile(r'data-(nome|modelo|tamanho|preco)="([^"]*)"')
 
 
+# mesma regra do HTML_por_Tema.py: "(Imagem1)", "(Imagem 2)"... é só foto de referência
+RE_REFERENCIA = re.compile(r"\(\s*imagem\s*\d*\s*\)", re.IGNORECASE)
+
+
 def itens_da_pagina(path):
     """Modelo, tamanho e preço de cada card da página (gravados pelo HTML_por_Tema.py).
     Páginas antigas, sem esses dados, devolvem lista vazia."""
@@ -106,7 +110,7 @@ def itens_da_pagina(path):
     out = []
     for m in RE_CARD.finditer(txt):
         a = {k: html_lib.unescape(v) for k, v in RE_ATTR.findall(m.group(0))}
-        if "modelo" not in a:
+        if "modelo" not in a or RE_REFERENCIA.search(a.get("nome", "")):
             continue
         item = {"nome": a.get("nome", ""), "modelo": a["modelo"], "tamanho": a.get("tamanho", "")}
         try:
