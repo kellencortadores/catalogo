@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-22T12:47:30",
+ "atualizado": "2026-12-22T21:38:57",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/carrinhos_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-carrinhos-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/carrinhos-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -26,7 +26,7 @@
    "titulo": "Casinha de Coelho",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/casinha_de_coelho.html",
-   "imagem": "_capas/produtos/pascoa-casinha-de-coelho.jpg",
+   "imagem": "P%C3%A1scoa/previa/casinha-de-coelho-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -41,7 +41,7 @@
    "titulo": "Casinha de Ovos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/casinha_de_ovos.html",
-   "imagem": "_capas/produtos/pascoa-casinha-de-ovos.jpg",
+   "imagem": "P%C3%A1scoa/previa/casinha-de-ovos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -56,7 +56,7 @@
    "titulo": "Cenoura",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/cenoura.html",
-   "imagem": "_capas/produtos/pascoa-cenoura.jpg",
+   "imagem": "P%C3%A1scoa/previa/cenoura-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -281,7 +281,7 @@
    "titulo": "Coelhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/coelhos.html",
-   "imagem": "_capas/produtos/pascoa-coelhos.jpg",
+   "imagem": "P%C3%A1scoa/previa/coelhos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1334,7 +1334,7 @@
    "titulo": "Gatinha e Cachorrinho de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/gatinha_e_cachorrinho_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-gatinha-e-cachorrinho-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/gatinha-e-cachorrinho-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1349,7 +1349,7 @@
    "titulo": "Jogo da Velha",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/jogo_da_velha.html",
-   "imagem": "_capas/produtos/pascoa-jogo-da-velha.jpg",
+   "imagem": "P%C3%A1scoa/previa/jogo-da-velha-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1382,7 +1382,7 @@
    "titulo": "Kit - Mini de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/kit_mini_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-kit-mini-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/kit-mini-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1409,7 +1409,7 @@
    "titulo": "Kits de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/kits_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-kits-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/kits-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1490,7 +1490,7 @@
    "titulo": "Orelha de Coelho",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/orelha_de_coelho.html",
-   "imagem": "_capas/produtos/pascoa-orelha-de-coelho.jpg",
+   "imagem": "P%C3%A1scoa/previa/orelha-de-coelho-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1505,7 +1505,7 @@
    "titulo": "Ovo de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/ovo_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-ovo-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/ovo-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1604,7 +1604,7 @@
    "titulo": "Paletas",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/paletas.html",
-   "imagem": "_capas/produtos/pascoa-paletas.jpg",
+   "imagem": "P%C3%A1scoa/previa/paletas-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1625,7 +1625,7 @@
    "titulo": "Palitinhos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/palitinhos.html",
-   "imagem": "_capas/produtos/pascoa-palitinhos.jpg",
+   "imagem": "P%C3%A1scoa/previa/palitinhos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1646,7 +1646,7 @@
    "titulo": "Patinha de Coelho",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/patinha_de_coelho.html",
-   "imagem": "_capas/produtos/pascoa-patinha-de-coelho.jpg",
+   "imagem": "P%C3%A1scoa/previa/patinha-de-coelho-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1679,7 +1679,7 @@
    "titulo": "Patinha de Páscoa para Pintar",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/patinha_de_pascoa_para_pintar.html",
-   "imagem": "_capas/produtos/pascoa-patinha-de-pascoa-para-pintar.jpg",
+   "imagem": "P%C3%A1scoa/previa/patinha-de-pascoa-para-pintar-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1694,7 +1694,7 @@
    "titulo": "Pintinho da Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/pintinho_da_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-pintinho-da-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/pintinho-da-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1727,7 +1727,7 @@
    "titulo": "Porta Guardanapo Coelho",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/porta_guardanapo_coelho.html",
-   "imagem": "_capas/produtos/pascoa-porta-guardanapo-coelho.jpg",
+   "imagem": "P%C3%A1scoa/previa/porta-guardanapo-coelho-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1748,7 +1748,7 @@
    "titulo": "Quadradinhos de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/quadradinhos_de_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-quadradinhos-de-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/quadradinhos-de-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1769,7 +1769,7 @@
    "titulo": "Religiosos",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/religiosos.html",
-   "imagem": "_capas/produtos/pascoa-religiosos.jpg",
+   "imagem": "P%C3%A1scoa/previa/religiosos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1820,7 +1820,7 @@
    "titulo": "Tags - Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/tags_pascoa.html",
-   "imagem": "_capas/produtos/pascoa-tags-pascoa.jpg",
+   "imagem": "P%C3%A1scoa/previa/tags-pascoa-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -1931,7 +1931,7 @@
    "titulo": "Capivara",
    "tema": "Animais",
    "url": "Animais/capivara.html",
-   "imagem": "_capas/produtos/animais-capivara.jpg",
+   "imagem": "Animais/previa/capivara-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -1966,7 +1966,7 @@
    "titulo": "Dinossauros",
    "tema": "Infantis, Dia das Crianças ou Jogos",
    "url": "Infantis%2C%20Dia%20das%20Crian%C3%A7as%20ou%20Jogos/dinossauros.html",
-   "imagem": "_capas/produtos/infantis-dia-das-criancas-ou-jogos-dinossauros.jpg",
+   "imagem": "Infantis%2C%20Dia%20das%20Crian%C3%A7as%20ou%20Jogos/previa/dinossauros-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2071,7 +2071,7 @@
    "titulo": "Babadores",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/babadores.html",
-   "imagem": "_capas/produtos/cha-de-bebe-babadores.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/babadores-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2092,7 +2092,7 @@
    "titulo": "Babies",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/babies.html",
-   "imagem": "_capas/produtos/cha-de-bebe-babies.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/babies-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2113,7 +2113,7 @@
    "titulo": "Bebês",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/bebes.html",
-   "imagem": "_capas/produtos/cha-de-bebe-bebes.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/bebes-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2176,7 +2176,7 @@
    "titulo": "Body",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/body.html",
-   "imagem": "_capas/produtos/cha-de-bebe-body.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/body-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2263,7 +2263,7 @@
    "titulo": "Carrinhos de bebê",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/carrinhos_de_bebe.html",
-   "imagem": "_capas/produtos/cha-de-bebe-carrinhos-de-bebe.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/carrinhos-de-bebe-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2290,7 +2290,7 @@
    "titulo": "Cavalo de Balanço",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/cavalo_de_balanco.html",
-   "imagem": "_capas/produtos/cha-de-bebe-cavalo-de-balanco.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/cavalo-de-balanco-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2329,7 +2329,7 @@
    "titulo": "Cegonhas",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/cegonhas.html",
-   "imagem": "_capas/produtos/cha-de-bebe-cegonhas.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/cegonhas-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2344,7 +2344,7 @@
    "titulo": "Chocalho",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/chocalho.html",
-   "imagem": "_capas/produtos/cha-de-bebe-chocalho.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/chocalho-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2371,7 +2371,7 @@
    "titulo": "Chupetas",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/chupetas.html",
-   "imagem": "_capas/produtos/cha-de-bebe-chupetas.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/chupetas-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2386,7 +2386,7 @@
    "titulo": "Coração Chá Revelação",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/coracao_cha_revelacao.html",
-   "imagem": "_capas/produtos/cha-de-bebe-coracao-cha-revelacao.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/coracao-cha-revelacao-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2401,7 +2401,7 @@
    "titulo": "Grávidas ou Gestantes",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/gravidas_ou_gestantes.html",
-   "imagem": "_capas/produtos/cha-de-bebe-gravidas-ou-gestantes.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/gravidas-ou-gestantes-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2446,7 +2446,7 @@
    "titulo": "Mamadeiras",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/mamadeiras.html",
-   "imagem": "_capas/produtos/cha-de-bebe-mamadeiras.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/mamadeiras-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2479,7 +2479,7 @@
    "titulo": "Maternidade",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/maternidade.html",
-   "imagem": "_capas/produtos/cha-de-bebe-maternidade.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/maternidade-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2548,7 +2548,7 @@
    "titulo": "Pézinho de Maternidade",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/pezinho_de_maternidade.html",
-   "imagem": "_capas/produtos/cha-de-bebe-pezinho-de-maternidade.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/pezinho-de-maternidade-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2611,7 +2611,7 @@
    "titulo": "Tags",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/tags.html",
-   "imagem": "_capas/produtos/cha-de-bebe-tags.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/tags-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2650,7 +2650,7 @@
    "titulo": "Ultrassom",
    "tema": "Chá de Bebê",
    "url": "Ch%C3%A1%20de%20Beb%C3%AA/ultrassom.html",
-   "imagem": "_capas/produtos/cha-de-bebe-ultrassom.jpg",
+   "imagem": "Ch%C3%A1%20de%20Beb%C3%AA/previa/ultrassom-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2665,7 +2665,7 @@
    "titulo": "Harry Potter",
    "tema": "Desenhos ou Filmes Animados",
    "url": "Desenhos%20ou%20Filmes%20Animados/harry_potter.html",
-   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-harry-potter.jpg",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/harry-potter-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2692,7 +2692,7 @@
    "titulo": "Minnie",
    "tema": "Desenhos ou Filmes Animados",
    "url": "Desenhos%20ou%20Filmes%20Animados/minnie.html",
-   "imagem": "_capas/produtos/desenhos-ou-filmes-animados-minnie.jpg",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/minnie-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -2761,7 +2761,7 @@
    "titulo": "Dia da Mulher e Dia das Mães",
    "tema": "Dia da Mulher e Dia das Mães",
    "url": "Dia%20da%20Mulher%20e%20Dia%20das%20M%C3%A3es/dia_da_mulher_e_dia_das_maes.html",
-   "imagem": "_capas/produtos/dia-da-mulher-e-dia-das-maes-dia-da-mulher-e-dia-das-maes.jpg",
+   "imagem": "Dia%20da%20Mulher%20e%20Dia%20das%20M%C3%A3es/previa/dia-da-mulher-e-dia-das-maes-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -3310,9 +3310,21 @@
    "titulo": "Árvore de Natal",
    "tema": "Natal",
    "url": "Natal/arvore_de_natal.html",
-   "imagem": "_capas/produtos/natal-arvore-de-natal.jpg",
+   "imagem": "Natal/previa/arvore-de-natal-mini.jpg",
    "palavras": [],
    "itens": [
+    {
+     "nome": "Mini Réguas de Natal - Árvore (Mod.1) 1,5cm",
+     "modelo": "Mini Réguas de Natal - Árvore (Mod.1)",
+     "tamanho": "1,5cm",
+     "preco": 7.0
+    },
+    {
+     "nome": "Kit Árvore de Estrelas - 15 peças (Mod.1) 12cm",
+     "modelo": "Kit Árvore de Estrelas - 15 peças (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 100.0
+    },
     {
      "nome": "Árvore de Natal (Kit 4 em 1) (Mod.1) 15cm",
      "modelo": "Árvore de Natal Kit 4 em 1 (Mod.1)",
@@ -3488,12 +3500,6 @@
      "preco": 24.0
     },
     {
-     "nome": "Árvore de Natal (Mod.22) 8,5cm",
-     "modelo": "Árvore de Natal (Mod.22)",
-     "tamanho": "8,5cm",
-     "preco": 13.0
-    },
-    {
      "nome": "Árvore de Natal (Mod.22) 8cm",
      "modelo": "Árvore de Natal (Mod.22)",
      "tamanho": "8cm",
@@ -3512,22 +3518,16 @@
      "preco": 12.0
     },
     {
-     "nome": "Árvore de Natal (Mod.26) 9cm",
-     "modelo": "Árvore de Natal (Mod.26)",
-     "tamanho": "9cm",
-     "preco": 14.0
-    },
-    {
      "nome": "Árvore de Natal (Mod.27) 12cm",
      "modelo": "Árvore de Natal (Mod.27)",
      "tamanho": "12cm",
-     "preco": 17.0
+     "preco": 15.0
     },
     {
      "nome": "Árvore de Natal (Mod.27) 14cm",
      "modelo": "Árvore de Natal (Mod.27)",
      "tamanho": "14cm",
-     "preco": 19.0
+     "preco": 17.0
     },
     {
      "nome": "Árvore de Natal (Mod.28) 6cm",
@@ -3584,6 +3584,12 @@
      "preco": 20.0
     },
     {
+     "nome": "Árvore de Natal (Mod.35) 8cm",
+     "modelo": "Árvore de Natal (Mod.35)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
      "nome": "Árvore de Natal (Mod.4) 6cm",
      "modelo": "Árvore de Natal (Mod.4)",
      "tamanho": "6cm",
@@ -3631,7 +3637,7 @@
    "titulo": "Bengala de Natal",
    "tema": "Natal",
    "url": "Natal/bengala_de_natal.html",
-   "imagem": "_capas/produtos/natal-bengala-de-natal.jpg",
+   "imagem": "Natal/previa/bengala-de-natal-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -3706,7 +3712,7 @@
    "titulo": "Boneco de Gengibre",
    "tema": "Natal",
    "url": "Natal/boneco_de_gengibre.html",
-   "imagem": "_capas/produtos/natal-boneco-de-gengibre.jpg",
+   "imagem": "Natal/previa/boneco-de-gengibre-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -4243,7 +4249,7 @@
    "titulo": "Boneco De Neve",
    "tema": "Natal",
    "url": "Natal/boneco_de_neve.html",
-   "imagem": "_capas/produtos/natal-boneco-de-neve.jpg",
+   "imagem": "Natal/previa/boneco-de-neve-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4251,7 +4257,7 @@
    "titulo": "Casinhas De Natal",
    "tema": "Natal",
    "url": "Natal/casinha_natal.html",
-   "imagem": "_capas/produtos/natal-casinha-natal.jpg",
+   "imagem": "Natal/previa/casinha-natal-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4259,7 +4265,7 @@
    "titulo": "Casinhas De Natal 3D",
    "tema": "Natal",
    "url": "Natal/casinha_natal_3d.html",
-   "imagem": "_capas/produtos/natal-casinha-natal-3d.jpg",
+   "imagem": "Natal/previa/casinha-natal-3d-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4267,7 +4273,7 @@
    "titulo": "Estrela de Natal",
    "tema": "Natal",
    "url": "Natal/estrela_de_natal.html",
-   "imagem": "_capas/produtos/natal-estrela-de-natal.jpg",
+   "imagem": "Natal/previa/estrela-de-natal-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -4336,7 +4342,7 @@
    "titulo": "Floco de Neve",
    "tema": "Natal",
    "url": "Natal/floco_de_neve.html",
-   "imagem": "_capas/produtos/natal-floco-de-neve.jpg",
+   "imagem": "Natal/previa/floco-de-neve-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -4405,7 +4411,7 @@
    "titulo": "Globo De Neve",
    "tema": "Natal",
    "url": "Natal/globo_de_neve.html",
-   "imagem": "_capas/produtos/natal-globo-de-neve.jpg",
+   "imagem": "Natal/previa/globo-de-neve-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4413,7 +4419,7 @@
    "titulo": "Grinch",
    "tema": "Natal",
    "url": "Natal/grinch.html",
-   "imagem": "_capas/produtos/natal-grinch.jpg",
+   "imagem": "Natal/previa/grinch-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -4428,7 +4434,7 @@
    "titulo": "Guirlanda",
    "tema": "Natal",
    "url": "Natal/guirlanda.html",
-   "imagem": "_capas/produtos/natal-guirlanda.jpg",
+   "imagem": "Natal/previa/guirlanda-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4436,7 +4442,7 @@
    "titulo": "Kit Mini Natal",
    "tema": "Natal",
    "url": "Natal/kit_mini_natal.html",
-   "imagem": "_capas/produtos/natal-kit-mini-natal.jpg",
+   "imagem": "Natal/previa/kit-mini-natal-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -4577,7 +4583,7 @@
    "titulo": "Mamãe Noel",
    "tema": "Natal",
    "url": "Natal/mamae_noel.html",
-   "imagem": "_capas/produtos/natal-mamae-noel.jpg",
+   "imagem": "Natal/previa/mamae-noel-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4585,7 +4591,7 @@
    "titulo": "Kit Montadinhos De Natal",
    "tema": "Natal",
    "url": "Natal/montadinhos_natal.html",
-   "imagem": "_capas/produtos/natal-montadinhos-natal.jpg",
+   "imagem": "Natal/previa/montadinhos-natal-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4593,7 +4599,7 @@
    "titulo": "Paletas De Natal",
    "tema": "Natal",
    "url": "Natal/paletas_natal.html",
-   "imagem": "_capas/produtos/natal-paletas-natal.jpg",
+   "imagem": "Natal/previa/paletas-natal-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -4601,7 +4607,7 @@
    "titulo": "Papai Noel",
    "tema": "Natal",
    "url": "Natal/papai_noel.html",
-   "imagem": "_capas/produtos/natal-papai-noel.jpg",
+   "imagem": "Natal/previa/papai-noel-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -5120,7 +5126,7 @@
    "titulo": "Pets Natalinos",
    "tema": "Natal",
    "url": "Natal/pets_natalinos.html",
-   "imagem": "_capas/produtos/natal-pets-natalinos.jpg",
+   "imagem": "Natal/previa/pets-natalinos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -5171,7 +5177,7 @@
    "titulo": "Presépio",
    "tema": "Natal",
    "url": "Natal/presepios.html",
-   "imagem": "_capas/produtos/natal-presepios.jpg",
+   "imagem": "Natal/previa/presepios-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -5179,23 +5185,270 @@
    "titulo": "Quebra-Nozes",
    "tema": "Natal",
    "url": "Natal/quebra_nozes.html",
-   "imagem": "_capas/produtos/natal-quebra-nozes.jpg",
+   "imagem": "Natal/previa/quebra-nozes-mini.jpg",
    "palavras": [],
    "itens": []
   },
   {
    "titulo": "Rena",
    "tema": "Natal",
-   "url": "Natal/renas.html",
-   "imagem": "_capas/produtos/natal-renas.jpg",
+   "url": "Natal/rena.html",
+   "imagem": "Natal/previa/rena-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [
+    {
+     "nome": "Papai Noel com Rena (Mod.1) 10cm",
+     "modelo": "Papai Noel com Rena (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Rena (Mod.1) 5cm",
+     "modelo": "Rena (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.1) 6cm",
+     "modelo": "Rena (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.1) 7cm",
+     "modelo": "Rena (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Rena (Mod.1) 8cm",
+     "modelo": "Rena (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.1) 9cm",
+     "modelo": "Rena (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Rena (Mod.10) 8cm",
+     "modelo": "Rena (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.11) 5cm",
+     "modelo": "Rena (Mod.11)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.11) 6cm",
+     "modelo": "Rena (Mod.11)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.11) 8cm",
+     "modelo": "Rena (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.12) 9cm",
+     "modelo": "Rena (Mod.12)",
+     "tamanho": "9cm",
+     "preco": 29.0
+    },
+    {
+     "nome": "Rena (Mod.13) 5cm",
+     "modelo": "Rena (Mod.13)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.13) 6cm",
+     "modelo": "Rena (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.14) 6cm",
+     "modelo": "Rena (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.15) 8cm",
+     "modelo": "Rena (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.15) 9cm",
+     "modelo": "Rena (Mod.15)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Rena (Mod.16) 10cm",
+     "modelo": "Rena (Mod.16)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Rena (Mod.17) 4cm",
+     "modelo": "Rena (Mod.17)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Rena (Mod.17) 6cm",
+     "modelo": "Rena (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.18) 6cm",
+     "modelo": "Rena (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.19) 10cm",
+     "modelo": "Rena (Mod.19)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Rena (Mod.2) 10cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Rena (Mod.2) 5cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.2) 6cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.2) 7cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Rena (Mod.2) 8cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.2) 9cm",
+     "modelo": "Rena (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Rena (Mod.20) 6cm",
+     "modelo": "Rena (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.20) 8cm",
+     "modelo": "Rena (Mod.20)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Rena (Mod.21) 5cm",
+     "modelo": "Rena (Mod.21)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.22) 5cm",
+     "modelo": "Rena (Mod.22)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rena (Mod.22) 6cm",
+     "modelo": "Rena (Mod.22)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.3) 8cm",
+     "modelo": "Rena (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Rena (Mod.4) 6cm",
+     "modelo": "Rena (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.4) 8cm",
+     "modelo": "Rena (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Rena (Mod.5) 8cm",
+     "modelo": "Rena (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Rena (Mod.6) 8cm",
+     "modelo": "Rena (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Rena (Mod.7) 6cm",
+     "modelo": "Rena (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.8) 6cm",
+     "modelo": "Rena (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Rena (Mod.9) 10cm",
+     "modelo": "Rena (Mod.9)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Rena (Mod.9) 7cm",
+     "modelo": "Rena (Mod.9)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
   },
   {
    "titulo": "Sagrada Família",
    "tema": "Natal",
    "url": "Natal/sagrada_familia.html",
-   "imagem": "_capas/produtos/natal-sagrada-familia.jpg",
+   "imagem": "Natal/previa/sagrada-familia-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -5203,7 +5456,7 @@
    "titulo": "Tags - Natal",
    "tema": "Natal",
    "url": "Natal/tags_natal.html",
-   "imagem": "_capas/produtos/natal-tags-natal.jpg",
+   "imagem": "Natal/previa/tags-natal-mini.jpg",
    "palavras": [],
    "itens": []
   },
@@ -5211,7 +5464,7 @@
    "titulo": "Anjinhas",
    "tema": "Religiosos",
    "url": "Religiosos/anjinhas.html",
-   "imagem": "_capas/produtos/religiosos-anjinhas.jpg",
+   "imagem": "Religiosos/previa/anjinhas-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -5232,7 +5485,7 @@
    "titulo": "Anjinhos",
    "tema": "Religiosos",
    "url": "Religiosos/anjinhos.html",
-   "imagem": "_capas/produtos/religiosos-anjinhos.jpg",
+   "imagem": "Religiosos/previa/anjinhos-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -5349,7 +5602,7 @@
    "titulo": "Batizado",
    "tema": "Religiosos",
    "url": "Religiosos/batizado.html",
-   "imagem": "_capas/produtos/religiosos-batizado.jpg",
+   "imagem": "Religiosos/previa/batizado-mini.jpg",
    "palavras": [],
    "itens": [
     {
@@ -5478,7 +5731,7 @@
    "titulo": "Nossa Senhora",
    "tema": "Religiosos",
    "url": "Religiosos/nossa_senhora.html",
-   "imagem": "_capas/produtos/religiosos-nossa-senhora.jpg",
+   "imagem": "Religiosos/previa/nossa-senhora-mini.jpg",
    "palavras": [],
    "itens": [
     {

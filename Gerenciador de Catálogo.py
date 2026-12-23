@@ -40,7 +40,8 @@ CATALOG_FILE = "catalog.json"
 PRODUTOS_FILE = "produtos.json"   # lido pelo chat/painel (busca de produtos)
 MAIN_NAME = "index-main.html"
 INDEX_PATTERN = "index-{slug}.html"   # troque para "index.html" se preferir
-ASSETS = "_capas"
+ASSETS = "_capas"      # SUAS fotos (logo e capas escolhidas)
+PREVIA = "previa"      # imagens geradas pelo programa (não mexer); sem "_" para o GitHub publicar
 # Endereço público do catálogo (com / no final). Serve para a prévia no WhatsApp.
 # Se deixar vazio, as páginas saem sem a prévia com imagem.
 SITE_URL = "https://kellencortadores.github.io/catalogo/"
@@ -172,6 +173,7 @@ def make_share_image(src, dest_dir, bg_hex, banner=False, name=None):
     são completadas esticando a borda da própria imagem."""
     import io
     dest_dir = Path(dest_dir)
+    dest_dir.mkdir(parents=True, exist_ok=True)
     try:
         from PIL import Image
         with Image.open(io.BytesIO(src) if isinstance(src, bytes) else src) as im:
@@ -742,18 +744,18 @@ class Catalog:
         """Gera compartilhar.jpg em `folder` e devolve os dados da prévia (ou None)."""
         if not SITE_URL:
             return None
-        img = make_share_image(src, folder, bg, banner)
+        img = make_share_image(src, Path(folder) / PREVIA, bg, banner)
         base = SITE_URL if SITE_URL.endswith("/") else SITE_URL + "/"
         return {"title": title, "desc": desc, "url": base + rel_url,
                 "image": base + url(self.root, img) if img else ""}
 
     def og_for_sub(self, t, page, pal):
-        """Prévia da subpágina: imagem própria (<nome>-compartilhar.jpg) ao lado do HTML."""
+        """Prévia da subpágina: previa/<nome>-compartilhar.jpg na pasta do tema."""
         if not SITE_URL:
             return None
         title = self.sub_title(t, page)
         src = self.sub_cover(t, page) or self.logo_src()
-        img = make_share_image(src, page.parent, pal["bg"], False, name=page.stem + "-compartilhar")
+        img = make_share_image(src, page.parent / PREVIA, pal["bg"], False, name=page.stem + "-compartilhar")
         base = SITE_URL if SITE_URL.endswith("/") else SITE_URL + "/"
         return {"title": f"{title} - Catálogo Kellen Cortadores",
                 "desc": f"Modelos de cortadores de {title}. Toque para ver!",
@@ -843,15 +845,15 @@ class Catalog:
 
     def export_produtos(self):
         """produtos.json na raiz: um item por subpágina (lido pelo chat e pelo painel)."""
-        pasta = self.root / ASSETS / "produtos"
-        pasta.mkdir(parents=True, exist_ok=True)
         itens = []
         for t in self.data["themes"]:
             for p in scan_subpages(self.theme_folder(t)):
                 capa = self.sub_cover(t, p)
                 img = ""
                 if capa:
-                    d = make_thumb(capa, pasta / (slugify(t["name"]) + "-" + slugify(p.stem) + ".jpg"))
+                    pasta = p.parent / PREVIA
+                    pasta.mkdir(parents=True, exist_ok=True)
+                    d = make_thumb(capa, pasta / (slugify(p.stem) + "-mini.jpg"))
                     img = url(self.root, d) if d else ""
                 extras = t.get("keywords", {}).get(p.name, "")
                 itens.append({"titulo": self.sub_title(t, p), "tema": t["name"],
@@ -862,6 +864,45 @@ class Catalog:
             json.dumps({"atualizado": datetime.now().isoformat(timespec="seconds"), "produtos": itens},
                        ensure_ascii=False, indent=1), encoding="utf-8")
         return len(itens)
+
+    # ---- sobras (duplicadas antigas)
+    def sobras(self):
+        """Prévias/miniaturas nos lugares antigos e fotos de _capas que ninguém usa."""
+        def antiga(f):
+            n = f.stem.lower()
+            return (f.is_file() and f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif")
+                    and n != "banner-compartilhar"
+                    and (n == "compartilhar" or n.endswith("-compartilhar")))
+
+        achadas = [f for f in self.root.iterdir() if antiga(f)]
+        velha = self.root / ASSETS / "produtos"
+        if velha.is_dir():
+            achadas += [f for f in velha.iterdir() if f.is_file()]
+        for t in self.data["themes"]:
+            folder = self.theme_folder(t)
+            if not folder.is_dir() or folder.resolve() == self.root.resolve():
+                continue
+            achadas += [f for f in folder.iterdir() if antiga(f)]
+            capas = folder / ASSETS
+            if capas.is_dir():
+                usadas = {Path(v).name.lower() for x in self.data["themes"]
+                          for v in list(x.get("subimgs", {}).values()) + [x.get("cover", "")] if v}
+                usadas.add(Path(self.data.get("logo") or "x").name.lower())
+                textos = " ".join(read_text(h)[0] for h in folder.glob("*.htm*"))
+                textos = textos.replace("%20", " ").lower()
+                achadas += [f for f in capas.iterdir() if f.is_file()
+                            and f.name.lower() not in usadas
+                            and ASSETS + "/" + f.name.lower() not in textos]
+        return achadas
+
+    def mover_sobras(self, arquivos):
+        """Move para fora do catálogo (nada é apagado de vez)."""
+        destino = self.root.parent / ("Sobras_catalogo_" + datetime.now().strftime("%Y-%m-%d_%H%M%S"))
+        for f in arquivos:
+            novo = destino / f.relative_to(self.root)
+            novo.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), str(novo))
+        return destino
 
     # ---- ZIP para o GitHub: só o que mudou desde a última publicação confirmada
     def baseline_path(self):
@@ -1029,7 +1070,8 @@ class App(tk.Tk):
         self.lb.bind("<<ListboxSelect>>", lambda e: self.refresh_subs())
         for txt, cmd in [("➕ Criar tema", self.create_theme),
                          ("✏ Editar tema", self.edit_theme),
-                         ("🗑 Remover da lista", self.remove_theme)]:
+                         ("🗑 Remover da lista", self.remove_theme),
+                         ("🧹 Limpar duplicadas", self.limpar_sobras)]:
             ttk.Button(left, text=txt, command=cmd).pack(fill="x", padx=6, pady=2)
 
         right = ttk.LabelFrame(body, text="Subtemas da pasta (duplo clique = escolher imagem do card)")
@@ -1204,7 +1246,11 @@ class App(tk.Tk):
         f = filedialog.askopenfilename(initialdir=self.cat.theme_folder(t),
                                        filetypes=IMG_TYPES, title="Imagem do card do subtema")
         if f:
-            dest = copy_asset(f, self.cat.theme_folder(t) / ASSETS, slugify(Path(sel[0]).stem))
+            capas = self.cat.theme_folder(t) / ASSETS
+            if Path(f).resolve().parent == capas.resolve():
+                dest = capas / Path(f).name      # já está na pasta certa: só usa, sem copiar
+            else:
+                dest = copy_asset(f, capas, slugify(Path(sel[0]).stem))
             t.setdefault("subimgs", {})[sel[0]] = self.cat.rel(dest)
             self.cat.save()
             self.refresh_subs()
@@ -1230,6 +1276,29 @@ class App(tk.Tk):
             self.refresh_subs()
 
     # ---- exportar / abrir
+    def limpar_sobras(self):
+        if not self.need_cat():
+            return
+        try:
+            # primeiro gera tudo, para as páginas já apontarem para a pasta nova
+            for t in self.cat.data["themes"]:
+                self.cat.export_theme(t, True)
+            self.cat.export_main()
+            self.cat.export_produtos()
+            lista = self.cat.sobras()
+            if not lista:
+                messagebox.showinfo("Duplicadas", "Não há sobras.")
+                return
+            nomes = "\n".join("• " + self.cat.rel(f) for f in lista[:15])
+            if len(lista) > 15:
+                nomes += f"\n… e mais {len(lista) - 15}"
+            if messagebox.askyesno("Duplicadas", f"Tirar {len(lista)} arquivos do catálogo?\n\n{nomes}"
+                                   "\n\nEles vão para uma pasta de Sobras, não são apagados."):
+                destino = self.cat.mover_sobras(lista)
+                messagebox.showinfo("Duplicadas", f"Movidos para:\n{destino}")
+        except Exception as e:
+            messagebox.showerror("Erro na limpeza", str(e))
+
     def export(self, all_):
         if not self.need_cat():
             return
