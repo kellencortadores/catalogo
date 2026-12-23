@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T22:12:34",
+ "atualizado": "2026-12-22T23:09:03",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -1406,6 +1406,27 @@
    ]
   },
   {
+   "titulo": "Kit Quadradinhos de Páscoa",
+   "tema": "Páscoa",
+   "url": "P%C3%A1scoa/kit_quadradinhos_de_pascoa.html",
+   "imagem": "P%C3%A1scoa/previa/kit-quadradinhos-de-pascoa-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Quadradinhos de Páscoa (Mod.1) 5cm",
+     "modelo": "Kit Quadradinhos de Páscoa (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Quadradinhos de Páscoa (Mod.2) 6cm",
+     "modelo": "Quadradinhos de Páscoa (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    }
+   ]
+  },
+  {
    "titulo": "Kits de Páscoa",
    "tema": "Páscoa",
    "url": "P%C3%A1scoa/kits_de_pascoa.html",
@@ -1741,27 +1762,6 @@
      "modelo": "Porta Guardanapo Coelho (Mod.2)",
      "tamanho": "8cm",
      "preco": 19.0
-    }
-   ]
-  },
-  {
-   "titulo": "Quadradinhos de Páscoa",
-   "tema": "Páscoa",
-   "url": "P%C3%A1scoa/quadradinhos_de_pascoa.html",
-   "imagem": "P%C3%A1scoa/previa/quadradinhos-de-pascoa-mini.jpg",
-   "palavras": [],
-   "itens": [
-    {
-     "nome": "Quadradinhos de Páscoa (Mod.1) 5cm",
-     "modelo": "Quadradinhos de Páscoa (Mod.1)",
-     "tamanho": "5cm",
-     "preco": 45.0
-    },
-    {
-     "nome": "Quadradinhos de Páscoa (Mod.2) 6cm",
-     "modelo": "Quadradinhos de Páscoa (Mod.2)",
-     "tamanho": "6cm",
-     "preco": 70.0
     }
    ]
   },
