@@ -1,0 +1,4 @@
+# Catalogo publico: so HTML de divulgacao sobe.
+# MD de controle e bastidor local, nunca sobe.
+*.md
+.obsidian/
