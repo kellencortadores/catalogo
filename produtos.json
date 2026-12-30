@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T20:59:02",
+ "atualizado": "2026-12-30T00:56:43",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -20,6 +20,10 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Carrinho de Páscoa (Mod.1) 7cm",
+    "Carrinho de Páscoa (Mod.2) 7cm"
    ]
   },
   {
@@ -35,6 +39,9 @@
      "tamanho": "9cm",
      "preco": 40.0
     }
+   ],
+   "modelos": [
+    "Casinha de Coelho (Mod.1) 9cm"
    ]
   },
   {
@@ -50,6 +57,9 @@
      "tamanho": "12cm",
      "preco": 40.0
     }
+   ],
+   "modelos": [
+    "Casinha de Ovos (Mod.1) 12cm"
    ]
   },
   {
@@ -275,6 +285,44 @@
      "tamanho": "4cm",
      "preco": 75.0
     }
+   ],
+   "modelos": [
+    "Cenoura (Mod.1) 10cm",
+    "Cenoura (Mod.1) 4cm",
+    "Cenoura (Mod.1) 5cm",
+    "Cenoura (Mod.1) 6cm",
+    "Cenoura (Mod.1) 8cm",
+    "Cenoura (Mod.10) 6cm",
+    "Cenoura (Mod.11) 8cm",
+    "Cenoura (Mod.12) 8cm",
+    "Cenoura (Mod.13) 5cm",
+    "Cenoura (Mod.13) 6cm",
+    "Cenoura (Mod.14) 6cm",
+    "Cenoura (Mod.15) 9cm",
+    "Cenoura (Mod.16) 6cm",
+    "Cenoura (Mod.16) 8cm",
+    "Cenoura (Mod.17) 6cm",
+    "Cenoura (Mod.18) 6cm",
+    "Cenoura (Mod.19) 5cm",
+    "Cenoura (Mod.2) 8cm",
+    "Cenoura (Mod.20) 6cm",
+    "Cenoura (Mod.3) 4cm",
+    "Cenoura (Mod.3) 5cm",
+    "Cenoura (Mod.3) 6cm",
+    "Cenoura (Mod.3) 8cm",
+    "Cenoura (Mod.4) 5cm",
+    "Cenoura (Mod.4) 6cm",
+    "Cenoura (Mod.4) 8cm",
+    "Cenoura (Mod.5) 6cm",
+    "Cenoura (Mod.5) 8cm",
+    "Cenoura (Mod.6) 5cm",
+    "Cenoura (Mod.6) 6cm",
+    "Cenoura (Mod.6) 8cm",
+    "Cenoura (Mod.7) 8cm",
+    "Cenoura (Mod.8) 10cm",
+    "Cenoura (Mod.8) 8cm",
+    "Cenoura (Mod.9) 8cm",
+    "Cortador Múltiplo para Mini Carimbo de Cenoura (Mod.1) 4cm"
    ]
   },
   {
@@ -1328,6 +1376,182 @@
      "tamanho": "8cm",
      "preco": 80.0
     }
+   ],
+   "modelos": [
+    "Casal de Coelhos (Mod.1) 8cm",
+    "Casal de Coelhos (Mod.2) 6cm",
+    "Coelha (Mod.1) 8cm",
+    "Coelho (Mod.1) 4cm",
+    "Coelho (Mod.1) 6cm",
+    "Coelho (Mod.1) 7cm",
+    "Coelho (Mod.1) 8cm",
+    "Coelho (Mod.10) 5cm",
+    "Coelho (Mod.10) 6cm",
+    "Coelho (Mod.10) 8cm",
+    "Coelho (Mod.11) 5cm",
+    "Coelho (Mod.11) 6cm",
+    "Coelho (Mod.11) 8cm",
+    "Coelho (Mod.12) 6cm",
+    "Coelho (Mod.12) 8cm",
+    "Coelho (Mod.13) 8cm",
+    "Coelho (Mod.14) 8cm",
+    "Coelho (Mod.15) 5cm",
+    "Coelho (Mod.15) 6cm",
+    "Coelho (Mod.15) 8cm",
+    "Coelho (Mod.16) 6cm",
+    "Coelho (Mod.16) 8cm",
+    "Coelho (Mod.17) 6cm",
+    "Coelho (Mod.17) 8cm",
+    "Coelho (Mod.18) 8cm",
+    "Coelho (Mod.19) 8cm",
+    "Coelho (Mod.2) 6cm",
+    "Coelho (Mod.2) 7cm",
+    "Coelho (Mod.2) 8cm",
+    "Coelho (Mod.20) 6cm",
+    "Coelho (Mod.20) 8cm",
+    "Coelho (Mod.21) 8cm",
+    "Coelho (Mod.22) 8cm",
+    "Coelho (Mod.23) 6cm",
+    "Coelho (Mod.23) 8cm",
+    "Coelho (Mod.24) 6cm",
+    "Coelho (Mod.24) 8cm",
+    "Coelho (Mod.25) 8cm",
+    "Coelho (Mod.26) 8cm",
+    "Coelho (Mod.27) 8cm",
+    "Coelho (Mod.28) 6cm",
+    "Coelho (Mod.28) 8cm",
+    "Coelho (Mod.29) 4cm",
+    "Coelho (Mod.29) 8cm",
+    "Coelho (Mod.3) 5cm",
+    "Coelho (Mod.3) 6cm",
+    "Coelho (Mod.3) 8cm",
+    "Coelho (Mod.30) 8cm",
+    "Coelho (Mod.31) 6cm",
+    "Coelho (Mod.31) 7cm",
+    "Coelho (Mod.31) 8cm",
+    "Coelho (Mod.32) 5cm",
+    "Coelho (Mod.32) 6cm",
+    "Coelho (Mod.32) 8cm",
+    "Coelho (Mod.33) 6cm",
+    "Coelho (Mod.33) 8cm",
+    "Coelho (Mod.34) 10cm",
+    "Coelho (Mod.34) 7cm",
+    "Coelho (Mod.34) 8cm",
+    "Coelho (Mod.35) 8cm",
+    "Coelho (Mod.36) 10cm",
+    "Coelho (Mod.36) 8cm",
+    "Coelho (Mod.37) 7cm",
+    "Coelho (Mod.37) 8cm",
+    "Coelho (Mod.38) 5cm",
+    "Coelho (Mod.38) 6cm",
+    "Coelho (Mod.38) 8cm",
+    "Coelho (Mod.39) 8cm",
+    "Coelho (Mod.4) 6cm",
+    "Coelho (Mod.4) 7cm",
+    "Coelho (Mod.4) 8cm",
+    "Coelho (Mod.40) 6cm",
+    "Coelho (Mod.40) 7cm",
+    "Coelho (Mod.40) 8cm",
+    "Coelho (Mod.41) 8cm",
+    "Coelho (Mod.42) 4cm",
+    "Coelho (Mod.42) 5cm",
+    "Coelho (Mod.42) 8cm",
+    "Coelho (Mod.43) 8cm",
+    "Coelho (Mod.44) 10cm",
+    "Coelho (Mod.44) 8cm",
+    "Coelho (Mod.45) 10cm",
+    "Coelho (Mod.45) 6cm",
+    "Coelho (Mod.45) 7cm",
+    "Coelho (Mod.45) 8cm",
+    "Coelho (Mod.46) 8cm",
+    "Coelho (Mod.47) 8cm",
+    "Coelho (Mod.48) 6cm",
+    "Coelho (Mod.48) 8cm",
+    "Coelho (Mod.49) 10cm",
+    "Coelho (Mod.49) 8cm",
+    "Coelho (Mod.5) 6cm",
+    "Coelho (Mod.5) 7cm",
+    "Coelho (Mod.5) 8cm",
+    "Coelho (Mod.50) 6cm",
+    "Coelho (Mod.50) 8cm",
+    "Coelho (Mod.51) 8cm",
+    "Coelho (Mod.52) 6cm",
+    "Coelho (Mod.52) 8cm",
+    "Coelho (Mod.53) 5cm",
+    "Coelho (Mod.54) 5cm",
+    "Coelho (Mod.54) 7cm",
+    "Coelho (Mod.54) 8cm",
+    "Coelho (Mod.55) 8cm",
+    "Coelho (Mod.56) 10cm",
+    "Coelho (Mod.56) 6cm",
+    "Coelho (Mod.56) 7cm",
+    "Coelho (Mod.56) 8cm",
+    "Coelho (Mod.57) 10cm",
+    "Coelho (Mod.57) 8cm",
+    "Coelho (Mod.58) 10cm",
+    "Coelho (Mod.58) 12cm",
+    "Coelho (Mod.58) 8cm",
+    "Coelho (Mod.59) 10cm",
+    "Coelho (Mod.6) 6cm",
+    "Coelho (Mod.6) 7cm",
+    "Coelho (Mod.6) 8cm",
+    "Coelho (Mod.60) 5cm",
+    "Coelho (Mod.61) 7cm",
+    "Coelho (Mod.62) 6cm",
+    "Coelho (Mod.62) 7cm",
+    "Coelho (Mod.63) 7cm",
+    "Coelho (Mod.64) 6cm",
+    "Coelho (Mod.64) 8cm",
+    "Coelho (Mod.65) 8cm",
+    "Coelho (Mod.66) 5cm",
+    "Coelho (Mod.66) 7cm",
+    "Coelho (Mod.67) 8cm",
+    "Coelho (Mod.68) 8cm",
+    "Coelho (Mod.69) 8cm",
+    "Coelho (Mod.7) 6cm",
+    "Coelho (Mod.7) 8cm",
+    "Coelho (Mod.70) 10cm",
+    "Coelho (Mod.71) 6cm",
+    "Coelho (Mod.72) 5cm",
+    "Coelho (Mod.72) 6cm",
+    "Coelho (Mod.73) 7cm",
+    "Coelho (Mod.74) 8cm",
+    "Coelho (Mod.75) 6cm",
+    "Coelho (Mod.76) 6cm",
+    "Coelho (Mod.77) 6cm",
+    "Coelho (Mod.78) 12cm",
+    "Coelho (Mod.79) 12cm",
+    "Coelho (Mod.8) 5cm",
+    "Coelho (Mod.8) 6cm",
+    "Coelho (Mod.8) 8cm",
+    "Coelho (Mod.80) 12cm",
+    "Coelho (Mod.81) 12cm",
+    "Coelho (Mod.82) 6cm",
+    "Coelho (Mod.83) 7cm",
+    "Coelho (Mod.84) 7cm",
+    "Coelho (Mod.85) 7cm",
+    "Coelho (Mod.86) 7cm",
+    "Coelho (Mod.87) 7cm",
+    "Coelho (Mod.88) 7cm",
+    "Coelho (Mod.89) 15cm",
+    "Coelho (Mod.9) 6cm",
+    "Coelho (Mod.9) 8cm",
+    "Coelho (Mod.90) 6cm",
+    "Coelho (Mod.91) 6cm",
+    "Coelho (Mod.92) 6cm",
+    "Coelho (Mod.93) 6cm",
+    "Coelho (Mod.94) 7cm",
+    "Coelho Carrinho (Mod.1) 8cm",
+    "Coelho Modular (Mod.1) 15cm",
+    "Coelho Modular (Mod.2) 12cm",
+    "Coelho Modular (Mod.2) 15cm",
+    "Coelho Modular (Mod.3) 7cm",
+    "Coelho Modular (Mod.4) 16cm",
+    "Coelho Modular (Mod.5) 6cm",
+    "Coelho na Motinha (Mod.1) 7cm",
+    "Coelho na Motinha (Mod.1) 8cm",
+    "Coelho no Palito (Mod.1) 9cm",
+    "Kit Coelhos Fofos (Mod.1) 8cm"
    ]
   },
   {
@@ -1343,6 +1567,9 @@
      "tamanho": "6cm",
      "preco": 38.0
     }
+   ],
+   "modelos": [
+    "Gatinha e Cachorrinho de Páscoa (Mod.1) 6cm"
    ]
   },
   {
@@ -1376,6 +1603,12 @@
      "tamanho": "15cm",
      "preco": 60.0
     }
+   ],
+   "modelos": [
+    "Jogo da Velha (Mod.1) 13cm",
+    "Jogo da Velha (Mod.2) 12cm",
+    "Jogo da Velha (Mod.3) 12cm",
+    "Jogo da Velha (Mod.4) 15cm"
    ]
   },
   {
@@ -1403,6 +1636,12 @@
      "tamanho": "3cm",
      "preco": 38.0
     }
+   ],
+   "modelos": [
+    "Kit - Mini de Páscoa (Mod.1) 5cm",
+    "Kit - Mini de Páscoa (Mod.2) 6cm",
+    "Kit - Mini de Páscoa (Mod.3) 6cm",
+    "Kit - Mini de Páscoa (Mod.5) 3cm"
    ]
   },
   {
@@ -1424,6 +1663,10 @@
      "tamanho": "6cm",
      "preco": 70.0
     }
+   ],
+   "modelos": [
+    "Kit Quadradinhos de Páscoa (Mod.1) 5cm",
+    "Quadradinhos de Páscoa (Mod.2) 6cm"
    ]
   },
   {
@@ -1505,6 +1748,20 @@
      "tamanho": "5,5cm",
      "preco": 60.0
     }
+   ],
+   "modelos": [
+    "Kit Coelhos Fofos (Mod.1) 8cm",
+    "Kit Cristina de Páscoa (Mod.1) 10cm",
+    "Kit Equezia (Mod.1) 11cm",
+    "Kit Gabriela de Páscoa (Mod.1) 6cm",
+    "Kit Gabriela de Páscoa (Mod.1) 8cm",
+    "Kit Happy Easter de Páscoa (Mod.1) 8cm",
+    "Kit Joyce de Páscoa (Mod.1) 7cm",
+    "Kit Keila de Páscoa (Mod.1) 6cm",
+    "Kit Melanie de Páscoa (Mod.1) 8cm",
+    "Kit Orelhudos (Mod.1) 9cm",
+    "Kit Patrícia de Páscoa (Mod.1) 8cm",
+    "Kit Thatiane Dantas de Páscoa (Mod.1) 5,5cm"
    ]
   },
   {
@@ -1520,6 +1777,9 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Orelha de Coelho (Mod.1) 5cm"
    ]
   },
   {
@@ -1619,6 +1879,22 @@
      "tamanho": "5cm",
      "preco": 30.0
     }
+   ],
+   "modelos": [
+    "Casinha de Ovos (Mod.1) 12cm",
+    "Ovo de Páscoa (Mod.1) 10cm",
+    "Ovo de Páscoa (Mod.1) 4cm",
+    "Ovo de Páscoa (Mod.1) 5cm",
+    "Ovo de Páscoa (Mod.1) 6cm",
+    "Ovo de Páscoa (Mod.1) 7cm",
+    "Ovo de Páscoa (Mod.1) 8cm",
+    "Ovo de Páscoa (Mod.2) 6cm",
+    "Ovo de Páscoa (Mod.2) 8cm",
+    "Ovo de Páscoa (Mod.3) 5cm",
+    "Ovo de Páscoa (Mod.3)",
+    "Ovo de Páscoa (Mod.3) 8cm",
+    "Ovo de Páscoa (Mod.4) 6cm",
+    "Ovo de Páscoa (Mod.5) 5cm"
    ]
   },
   {
@@ -1640,6 +1916,10 @@
      "tamanho": "9cm",
      "preco": 70.0
     }
+   ],
+   "modelos": [
+    "Paletas de Páscoa (Mod.1) 8,5cm",
+    "Paletas de Páscoa (Mod.2) 9cm"
    ]
   },
   {
@@ -1661,6 +1941,10 @@
      "tamanho": "9cm",
      "preco": 55.0
     }
+   ],
+   "modelos": [
+    "Palitinhos de Páscoa (Mod.1) 8cm",
+    "Palitinhos de Páscoa (Mod.2) 9cm"
    ]
   },
   {
@@ -1694,6 +1978,12 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Patinha de Coelho (Mod.1) 6cm",
+    "Patinha de Coelho (Mod.1) 7cm",
+    "Patinha de Coelho (Mod.1) 8cm",
+    "Patinha de Coelho (Mod.2) 6cm"
    ]
   },
   {
@@ -1709,6 +1999,9 @@
      "tamanho": "10cm",
      "preco": 15.0
     }
+   ],
+   "modelos": [
+    "Patinha de Páscoa para Pintar (Mod.1) 10cm"
    ]
   },
   {
@@ -1742,6 +2035,12 @@
      "tamanho": "8cm",
      "preco": 12.0
     }
+   ],
+   "modelos": [
+    "Pintinho da Páscoa (Mod.1) 8cm",
+    "Pintinho da Páscoa (Mod.2) 8cm",
+    "Pintinho da Páscoa (Mod.3) 8cm",
+    "Pintinho da Páscoa (Mod.4) 8cm"
    ]
   },
   {
@@ -1763,6 +2062,11 @@
      "tamanho": "8cm",
      "preco": 19.0
     }
+   ],
+   "modelos": [
+    "Porta Guardanapo Coelho (Mod.1) 9cm",
+    "Porta Guardanapo Coelho (Mod.2) 8cm",
+    "Porta Guardanapo Coelho (Mod.3) 9cm"
    ]
   },
   {
@@ -1814,6 +2118,15 @@
      "tamanho": "6cm",
      "preco": 54.0
     }
+   ],
+   "modelos": [
+    "Cristo é a nossa Páscoa (Mod.1) 6,5cm",
+    "Cristo é a nossa Páscoa (Mod.2) 7cm",
+    "Ele Vive (Mod.1) 5cm",
+    "Ele Vive (Mod.1) 6cm",
+    "Feliz Páscoa pra você (Mod.1) 7cm",
+    "Kit Cristo Vive (Mod.1) 6cm",
+    "Kit Religioso de Páscoa (Mod.1) 6cm"
    ]
   },
   {
@@ -1925,6 +2238,25 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Parecia o Fim, mas era só o começo (Mod.1) 10cm",
+    "Parecia o Fim, mas era só o começo (Mod.1) 7cm",
+    "Parecia o Fim, mas era só o começo (Mod.1) 8cm",
+    "Que você tenha uma Feliz Páscoa (Mod.1) 7cm",
+    "Tag Feliz Páscoa (Mod.1) 6cm",
+    "Tag Feliz Páscoa (Mod.1) 8cm",
+    "Tag Feliz Páscoa (Mod.2) 6cm",
+    "Tag Feliz Páscoa (Mod.3) 5cm",
+    "Tag Feliz Páscoa (Mod.3) 6cm",
+    "Tag Feliz Páscoa (Mod.3) 7cm",
+    "Tag Feliz Páscoa (Mod.4) 6cm",
+    "Tag Feliz Páscoa (Mod.5) 4cm",
+    "Tag Feliz Páscoa (Mod.6) 6cm",
+    "Tag Feliz Páscoa (Mod.7) 6cm",
+    "Tag Feliz Páscoa (Mod.7) 8cm",
+    "Tag Feliz Páscoa (Mod.8) 6cm",
+    "Tag Feliz Páscoa (Mod.9) 8cm"
    ]
   },
   {
@@ -1933,7 +2265,23 @@
    "url": "Animais/capivara.html",
    "imagem": "Animais/previa/capivara-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Capivara Comum",
+    "Capivara (Mod.1) 7cm",
+    "Capivara (Mod.1) 8cm",
+    "Capivara (Mod.2)",
+    "Capivara (Mod.2) 6cm",
+    "Capivara (Mod.2) 7cm",
+    "Capivara (Mod.3) 6cm",
+    "Capivara (Mod.3) 7cm",
+    "Capivara (Mod.4) 8cm",
+    "Capivara Natalina (Mod.1) 7cm",
+    "Capivara Natalina (Mod.2)",
+    "Capivara Natalina (Mod.2) 7cm",
+    "Capivara Natalina (Mod.2) 9cm",
+    "Capivara com Café (Mod.1) 5cm"
+   ]
   },
   {
    "titulo": "Esquilo",
@@ -1960,6 +2308,13 @@
      "tamanho": "7cm",
      "preco": 11.0
     }
+   ],
+   "modelos": [
+    "Esquilo (Mod.1) 7cm",
+    "Esquilo (Mod.2) (1)",
+    "Esquilo (Mod.2) (2)",
+    "Esquilo (Mod.2) 6cm",
+    "Esquilo (Mod.3) 7cm"
    ]
   },
   {
@@ -2065,6 +2420,24 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Dinossauro (Mod.2) 7cm",
+    "Dinossauro (Mod.2) 8cm",
+    "Kit Dinossauros (Mod.1) 6cm",
+    "Kit Dinossauros (Mod.1) 7,5cm",
+    "Kit Dinossauros (Mod.1) 7cm",
+    "Kit Dinossauros (Mod.2) 8cm",
+    "Kit Dinossauros (Mod.3) 8cm",
+    "Kit Dinossauros (Mod.4) 5cm",
+    "Kit Dinossauros (Mod.5) 8cm",
+    "Kit Dinossauros (Mod.6) 7cm",
+    "Kit Dinossauros - Esqueletos (Mod.8)",
+    "Kit Dinossauros - Esqueletos (Mod.8) 8cm",
+    "Números Dinossauros (Mod.1) 6cm",
+    "Pata de Dinossauro (Mod.1) 8cm",
+    "Pterodáctilo 8cm",
+    "Tiranossauro 8cm"
    ]
   },
   {
@@ -2086,6 +2459,10 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Babador (Mod.1) 8cm",
+    "Babador (Mod.2) 6cm"
    ]
   },
   {
@@ -2107,6 +2484,10 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Baby (Mod.1) 8cm",
+    "Baby (Mod.2) 8cm"
    ]
   },
   {
@@ -2170,6 +2551,17 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Bebê (Mod.1) 7cm",
+    "Bebê (Mod.2) 6cm",
+    "Bebê (Mod.3) 6cm",
+    "Bebê (Mod.4) 6cm",
+    "Recém-Nascido (Bebê na nuvem) (Mod.1) 5cm",
+    "Recém-Nascido (Bebê na nuvem) (Mod.1) 6cm",
+    "Recém-Nascido (Bebê na nuvem) (Mod.1) 8cm",
+    "Recém-Nascido (Bebê na nuvem) (Mod.2) 8cm",
+    "Recém-Nascido (Bebê na nuvem) (Mod.3) 8cm"
    ]
   },
   {
@@ -2257,6 +2649,21 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Body (Mod.1) 7cm",
+    "Body (Mod.1) 8cm",
+    "Body (Mod.10) 6cm",
+    "Body (Mod.2) 7cm",
+    "Body (Mod.2) 8cm",
+    "Body (Mod.3) 8cm",
+    "Body (Mod.5) 6cm",
+    "Body (Mod.5) 8cm",
+    "Body (Mod.6) 5cm",
+    "Body (Mod.6) 6cm",
+    "Body (Mod.7) 5cm",
+    "Body (Mod.8) 6cm",
+    "Body (Mod.9) 5cm"
    ]
   },
   {
@@ -2284,6 +2691,11 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Carrinho de bebê (Mod.1) 8cm",
+    "Carrinho de bebê (Mod.2) 5cm",
+    "Carrinho de bebê (Mod.2) 6cm"
    ]
   },
   {
@@ -2323,6 +2735,13 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Cavalo de Balanço (Mod.1) 5cm",
+    "Cavalo de Balanço (Mod.1) 6cm",
+    "Cavalo de Balanço (Mod.1) 8cm",
+    "Cavalo de Balanço (Mod.2) 7cm",
+    "Cavalo de Balanço (Mod.2) 8cm"
    ]
   },
   {
@@ -2338,6 +2757,9 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Cegonha (Mod.1) 7cm"
    ]
   },
   {
@@ -2365,6 +2787,11 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Chocalho (Mod.1) 8cm",
+    "Chocalho (Mod.2) 5cm",
+    "Chocalho (Mod.2) 8cm"
    ]
   },
   {
@@ -2380,6 +2807,9 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Chupeta (Mod.1) 6cm"
    ]
   },
   {
@@ -2395,6 +2825,9 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Coração Chá Revelação (Mod.1) 7cm"
    ]
   },
   {
@@ -2440,6 +2873,14 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Embrião (Mod.1) 5cm",
+    "Embrião (Mod.1) 6cm",
+    "Grávida ou Gestante (Mod.1) 7cm",
+    "Grávida ou Gestante (Mod.2) 8cm",
+    "Grávida ou Gestante (Mod.3) 5cm",
+    "Grávida ou Gestante (Mod.3) 6cm"
    ]
   },
   {
@@ -2473,6 +2914,12 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Mamadeira (Mod.1) 8cm",
+    "Mamadeira (Mod.2) 5cm",
+    "Mamadeira (Mod.2) 6cm",
+    "Mamadeira (Mod.3) 8cm"
    ]
   },
   {
@@ -2542,6 +2989,18 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Mulher Amamentando (Mod.1) 8cm",
+    "Pézinho de Maternidade (Mod.1) 5cm",
+    "Pézinho de Maternidade (Mod.1) 6cm",
+    "Pézinho de Maternidade (Mod.1) 8cm",
+    "Pézinho de Maternidade (Mod.2) 5cm",
+    "Pézinho de Maternidade (Mod.3) 5cm",
+    "Pézinho de Maternidade (Mod.3) 6cm",
+    "Pézinho de Maternidade (Mod.4) 6cm",
+    "Pézinho de Maternidade (Mod.5) 6cm",
+    "Pézinho de Maternidade (Mod.5) 8cm"
    ]
   },
   {
@@ -2605,6 +3064,17 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Pézinho de Maternidade (Mod.1) 5cm",
+    "Pézinho de Maternidade (Mod.1) 6cm",
+    "Pézinho de Maternidade (Mod.1) 8cm",
+    "Pézinho de Maternidade (Mod.2) 5cm",
+    "Pézinho de Maternidade (Mod.3) 5cm",
+    "Pézinho de Maternidade (Mod.3) 6cm",
+    "Pézinho de Maternidade (Mod.4) 6cm",
+    "Pézinho de Maternidade (Mod.5) 6cm",
+    "Pézinho de Maternidade (Mod.5) 8cm"
    ]
   },
   {
@@ -2644,6 +3114,13 @@
      "tamanho": "8cm",
      "preco": 24.0
     }
+   ],
+   "modelos": [
+    "Estou a caminho (Mod.1) 5cm",
+    "Oh Baby (Mod.1) 5cm",
+    "Preparem o colinho (Mod.1) 6cm",
+    "Preparem o colinho, pois estou à caminho (Mod.1) 6cm",
+    "Preparem o colinho, pois estou à caminho (Mod.1) 8cm"
    ]
   },
   {
@@ -2659,6 +3136,9 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Ultrassom (Mod.1) 6cm"
    ]
   },
   {
@@ -2686,6 +3166,15 @@
      "tamanho": "8cm",
      "preco": 82.0
     }
+   ],
+   "modelos": [
+    "Harry Potter (Mod.1) 8cm",
+    "Harry Potter 2",
+    "Harry Potter",
+    "Harry Potter - Kit (Mod.1) 5cm",
+    "Harry Potter - Kit (Mod.1) 6cm",
+    "Harry Potter - Kit (Mod.1) 8cm",
+    "Pomo de Ouro (Mod.1) 8cm"
    ]
   },
   {
@@ -2755,6 +3244,18 @@
      "tamanho": "8cm",
      "preco": 12.0
     }
+   ],
+   "modelos": [
+    "Lacinho Minnie (Mod.1) 6cm",
+    "Lacinho Minnie (Mod.1) 8cm",
+    "Logos do Mickey e Minnie (Mod.1) 5cm",
+    "Logos do Mickey e Minnie (Mod.1) 6cm",
+    "Logos do Mickey e Minnie (Mod.1) 8cm",
+    "Mickey e Minnie (Mod.1) 5cm",
+    "Mickey e Minnie (Mod.1) 6cm",
+    "Mickey e Minnie (Mod.1) 8cm",
+    "Sapatinho Minnie (Mod.1) 6cm",
+    "Sapatinho Minnie (Mod.1) 8cm"
    ]
   },
   {
@@ -3304,6 +3805,98 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Batom (Mod.1) 5cm",
+    "Batom e Esmalte (Mod.2)",
+    "Bolsa Feminina (Mod.1) 8cm",
+    "Bolsa Feminina (Mod.2) 6cm",
+    "Buquê (Mod.1) 5cm",
+    "Buquê (Mod.1) 6cm",
+    "Caneca de Coração (Mod.1) 8cm",
+    "Dia da Mulher (Mod.1) 7cm",
+    "Diamante (Mod.1) 5cm",
+    "Envelope Carta Mãe (Mod.1) 5cm",
+    "Envelope Carta Mãe (Mod.1) 6cm",
+    "Envelope com Corações (Mod.1) 6cm",
+    "Esmalte (Mod.1) 6cm",
+    "Esmalte (Mod.1) 7cm",
+    "Esmalte (Mod.1) 8cm",
+    "Esmalte (Mod.2) 5cm",
+    "Esmalte (Mod.2) 6cm",
+    "Esmalte (Mod.3) 6cm",
+    "Esmalte (Mod.4) 4cm",
+    "Esmalte (Mod.4) 5cm",
+    "Esmalte de Natal (Mod.1) 5cm",
+    "Esmalte de Natal (Mod.1) 6cm",
+    "Eu sou mãe (Mod.1) 8cm",
+    "Feliz Dia das Mulheres (Mod.1) 5cm",
+    "Feliz Dia das Mulheres (Mod.1) 6cm",
+    "Feliz Dia das Mulheres (Mod.1) 7cm",
+    "Feliz Dia das Mulheres (Mod.2) 6cm",
+    "Feliz Dia das Mulheres (Mod.3) 5cm",
+    "Feliz Dia das Mulheres (Mod.3) 6cm",
+    "Feliz Dia das Mulheres (Mod.4) 5cm",
+    "Feliz Dia das Mulheres (Mod.4) 6cm",
+    "Feliz Dia das Mulheres (Mod.5) 6cm",
+    "Feliz Dia das Mães (Mod.1) 5cm",
+    "Feliz Dia das Mães (Mod.1) 6cm",
+    "Feliz Dia das Mães (Mod.10) 7cm",
+    "Feliz Dia das Mães (Mod.11) 5cm",
+    "Feliz Dia das Mães (Mod.12) 7cm",
+    "Feliz Dia das Mães (Mod.2) 6cm",
+    "Feliz Dia das Mães (Mod.2) 9cm",
+    "Feliz Dia das Mães (Mod.3) 6cm",
+    "Feliz Dia das Mães (Mod.4) 5cm",
+    "Feliz Dia das Mães (Mod.4) 6cm",
+    "Feliz Dia das Mães (Mod.5) 6cm",
+    "Feliz Dia das Mães (Mod.6) 6cm",
+    "Feliz Dia das Mães (Mod.7) 6cm",
+    "Feliz Dia das Mães (Mod.7) 7cm",
+    "Feliz Dia das Mães (Mod.7) 9cm",
+    "Feliz Dia das Mães (Mod.8) 9cm",
+    "Feliz Dia das Mães (Mod.9) 7cm",
+    "Frasco de Vidro (Mod.1) 6cm",
+    "Jóias (Mod.1) 5cm",
+    "Kit Dia das Mães (Mod.1) 8cm",
+    "Kit Dia das Mães (Mod.2) 6cm",
+    "Kit Dia das Mães (Mod.3) 7cm",
+    "Kit Dia das Mães (Mod.3) 8cm",
+    "Mamãe Urso (Mod.1) 9cm",
+    "Mulher com Chapéu (Mod.1) 7cm",
+    "Mulheres de Fé (Mod.1) 6cm",
+    "Mãe (Mod.1) 6cm",
+    "Mãe (Mod.1) 9cm",
+    "Mãe (Mod.2) 6cm",
+    "Mãe (Mod.2) 7cm",
+    "Mãe (Mod.3) 7cm",
+    "Mãe - Letras (Mod.1) 6,2cm",
+    "Mãe - Letras (Mod.2) 6cm",
+    "Mãe - Letras (Mod.3) 7cm",
+    "Mãe - Letras para Topper de Bolo (Mod.4) 10cm",
+    "Mãe - Mulher (Mod.1) 10cm",
+    "Mãe que edifica sua casa (Mod.1) 6cm",
+    "Mãe te amo (Mod.1) 6cm",
+    "Mãe te amo (Mod.1) 7cm",
+    "Mãe te amo (Mod.1) 8cm",
+    "Mãe é amor (Mod.1) 6cm",
+    "Mãe, teu amor é meu abrigo (Mod.1) 6cm",
+    "Número 8 (Mod.1) 6cm",
+    "Número 8 (Mod.1) 7cm",
+    "Número 8 (Mod.1) 8cm",
+    "Perfume para Mamãe (Mod.1) 6cm",
+    "Perfume para Mamãe (Mod.5) 5cm",
+    "Perfume para Mamãe (Mod.6) 8cm",
+    "Presente para Mamãe (Mod.1) 6cm",
+    "Rosto de Mulher (Mod.1) 4,5cm",
+    "Rosto de Mulher (Mod.1) 6cm",
+    "Sapato de Salto Alto (Mod.1) 6cm",
+    "Sapato de Salto Alto (Mod.1) 8cm",
+    "Sapato de Salto Alto (Mod.2) 6cm",
+    "Sapato de Salto Alto (Mod.2) 8cm",
+    "Super Mãe (Mod.1) 6cm",
+    "Vaso de Flores para Mãe (Mod.1) 5cm",
+    "Vaso de Flores para Mãe (Mod.1) 6cm"
    ]
   },
   {
@@ -3631,6 +4224,62 @@
      "tamanho": "8cm",
      "preco": 12.0
     }
+   ],
+   "modelos": [
+    "Mini Réguas de Natal - Árvore (Mod.1) 1,5cm",
+    "Kit Árvore de Estrelas - 15 peças (Mod.1) 12cm",
+    "Árvore de Natal (Kit 4 em 1) (Mod.1) 15cm",
+    "Árvore de Natal (Linzer) (Mod.1) 5,5cm",
+    "Árvore de Natal (Mod.1) 6cm",
+    "Árvore de Natal (Mod.1) 7cm",
+    "Árvore de Natal (Mod.1) 8cm",
+    "Árvore de Natal (Mod.10) 6cm",
+    "Árvore de Natal (Mod.10) 7cm",
+    "Árvore de Natal (Mod.11) 8cm",
+    "Árvore de Natal (Mod.12) 5cm",
+    "Árvore de Natal (Mod.12) 6cm",
+    "Árvore de Natal (Mod.13) 6cm",
+    "Árvore de Natal (Mod.13) 8cm",
+    "Árvore de Natal (Mod.14) 10cm",
+    "Árvore de Natal (Mod.14) 12cm",
+    "Árvore de Natal (Mod.14) 6cm",
+    "Árvore de Natal (Mod.14) 8cm",
+    "Árvore de Natal (Mod.14) 9cm",
+    "Árvore de Natal (Mod.15) 5cm",
+    "Árvore de Natal (Mod.15) 6cm",
+    "Árvore de Natal (Mod.15) 8cm",
+    "Árvore de Natal (Mod.16) 6cm",
+    "Árvore de Natal (Mod.16) 7cm",
+    "Árvore de Natal (Mod.17) 8cm",
+    "Árvore de Natal (Mod.18) 4cm",
+    "Árvore de Natal (Mod.18) 5cm",
+    "Árvore de Natal (Mod.19) 6cm",
+    "Árvore de Natal (Mod.2) 8cm",
+    "Árvore de Natal (Mod.20) 6cm",
+    "Árvore de Natal (Mod.20) 7cm",
+    "Árvore de Natal (Mod.21) 8cm",
+    "Árvore de Natal (Mod.22) 8cm",
+    "Árvore de Natal (Mod.23) 12cm",
+    "Árvore de Natal (Mod.25) 8cm",
+    "Árvore de Natal (Mod.27) 12cm",
+    "Árvore de Natal (Mod.27) 14cm",
+    "Árvore de Natal (Mod.28) 6cm",
+    "Árvore de Natal (Mod.29) 6cm",
+    "Árvore de Natal (Mod.3) 8cm",
+    "Árvore de Natal (Mod.30) 6cm",
+    "Árvore de Natal (Mod.31) 7,5cm",
+    "Árvore de Natal (Mod.31) 7cm",
+    "Árvore de Natal (Mod.32) 8cm",
+    "Árvore de Natal (Mod.33) 6,5cm",
+    "Árvore de Natal (Mod.34) 6cm",
+    "Árvore de Natal (Mod.35) 8cm",
+    "Árvore de Natal (Mod.4) 6cm",
+    "Árvore de Natal (Mod.4) 9cm",
+    "Árvore de Natal (Mod.5) 8cm",
+    "Árvore de Natal (Mod.6) 21cm",
+    "Árvore de Natal (Mod.7) 6cm",
+    "Árvore de Natal (Mod.8) 8cm",
+    "Árvore de Natal (Mod.9) 8cm"
    ]
   },
   {
@@ -3706,6 +4355,19 @@
      "tamanho": "9cm",
      "preco": 28.0
     }
+   ],
+   "modelos": [
+    "Bengala de Natal (Mod.1) 5cm",
+    "Bengala de Natal (Mod.1) 6cm",
+    "Bengala de Natal (Mod.1) 7cm",
+    "Bengala de Natal (Mod.1) 8cm",
+    "Bengala de Natal (Mod.2) 5cm",
+    "Bengala de Natal (Mod.2) 6cm",
+    "Bengala de Natal (Mod.2) 8cm",
+    "Bengala de Natal (Mod.3) 8cm",
+    "Bengala de Natal (Mod.4) 4cm",
+    "Bengala de Natal (Mod.4) 5cm",
+    "Bengala de Natal (Mod.5) 9cm"
    ]
   },
   {
@@ -3805,6 +4467,23 @@
      "tamanho": "6cm",
      "preco": 50.0
     }
+   ],
+   "modelos": [
+    "Bola de Natal (Mod.1) 10cm",
+    "Bola de Natal (Mod.1) 5cm",
+    "Bola de Natal (Mod.1) 6cm",
+    "Bola de Natal (Mod.1) 7cm",
+    "Bola de Natal (Mod.1) 8cm",
+    "Bola de Natal (Mod.2) 6cm",
+    "Bola de Natal (Mod.2) 7cm",
+    "Bola de Natal (Mod.2) 8cm",
+    "Bola de Natal (Mod.3) 8cm",
+    "Bola de Natal (Mod.4) 6cm",
+    "Bola de Natal (Mod.4) 7cm",
+    "Bola de Natal (Mod.4) 8cm",
+    "Bola de Natal (Mod.5) 8cm",
+    "Bola de Natal (Mod.6) 8cm",
+    "Bola de Natal (Mod.7)"
    ]
   },
   {
@@ -4342,6 +5021,96 @@
      "tamanho": "8cm",
      "preco": 50.0
     }
+   ],
+   "modelos": [
+    "Boneco de Gengibre (Mod.1) 8cm",
+    "Boneco de Gengibre (Mod.10) 5cm",
+    "Boneco de Gengibre (Mod.11) 10cm",
+    "Boneco de Gengibre (Mod.11) 6cm",
+    "Boneco de Gengibre (Mod.11) 8cm",
+    "Boneco de Gengibre (Mod.12) 5cm",
+    "Boneco de Gengibre (Mod.12) 8cm",
+    "Boneco de Gengibre (Mod.14) 6cm",
+    "Boneco de Gengibre (Mod.15) 12cm",
+    "Boneco de Gengibre (Mod.15) 6cm",
+    "Boneco de Gengibre (Mod.15) 8cm",
+    "Boneco de Gengibre (Mod.16) 6cm",
+    "Boneco de Gengibre (Mod.17) 10cm",
+    "Boneco de Gengibre (Mod.17) 9cm",
+    "Boneco de Gengibre (Mod.18) 6cm",
+    "Boneco de Gengibre (Mod.18) 8cm",
+    "Boneco de Gengibre (Mod.18) 9cm",
+    "Boneco de Gengibre (Mod.19) 6cm",
+    "Boneco de Gengibre (Mod.2) 10cm",
+    "Boneco de Gengibre (Mod.2) 12cm",
+    "Boneco de Gengibre (Mod.2) 6cm",
+    "Boneco de Gengibre (Mod.2) 8cm",
+    "Boneco de Gengibre (Mod.20) 3cm",
+    "Boneco de Gengibre (Mod.20) 5cm",
+    "Boneco de Gengibre (Mod.20) 6cm",
+    "Boneco de Gengibre (Mod.13) 10cm",
+    "Boneco de Gengibre (Mod.13) 5cm",
+    "Boneco de Gengibre (Mod.13) 6cm",
+    "Boneco de Gengibre (Mod.13) 8cm",
+    "Boneco de Gengibre (Mod.21) 6cm",
+    "Boneco de Gengibre (Mod.21) 8cm",
+    "Boneco de Gengibre (Mod.22) 6cm",
+    "Boneco de Gengibre (Mod.22) 7cm",
+    "Boneco de Gengibre (Mod.23) 9cm",
+    "Boneco de Gengibre (Mod.24) 5cm",
+    "Boneco de Gengibre (Mod.24) 6cm",
+    "Boneco de Gengibre (Mod.25) 6cm",
+    "Boneco de Gengibre (Mod.25) 8cm",
+    "Boneco de Gengibre (Mod.26) 8cm",
+    "Boneco de Gengibre (Mod.27) 7cm",
+    "Boneco de Gengibre (Mod.28) 6cm",
+    "Boneco de Gengibre (Mod.28) 7cm",
+    "Boneco de Gengibre (Mod.29) 5cm",
+    "Boneco de Gengibre (Mod.29) 6cm",
+    "Boneco de Gengibre (Mod.3) 6cm",
+    "Boneco de Gengibre (Mod.30) 6cm",
+    "Boneco de Gengibre (Mod.31) 8cm",
+    "Boneco de Gengibre (Mod.31) 9cm",
+    "Boneco de Gengibre (Mod.32) 6cm",
+    "Boneco de Gengibre (Mod.33) 6cm",
+    "Boneco de Gengibre (Mod.34) 6cm",
+    "Boneco de Gengibre (Mod.35) 6cm",
+    "Boneco de Gengibre (Mod.37) 11cm",
+    "Boneco de Gengibre (Mod.38) 10cm",
+    "Boneco de Gengibre (Mod.39) 6cm",
+    "Boneco de Gengibre (Mod.39) 8cm",
+    "Boneco de Gengibre (Mod.4) 10cm",
+    "Boneco de Gengibre (Mod.4) 8cm",
+    "Boneco de Gengibre (Mod.4) 9cm",
+    "Boneco de Gengibre (Mod.40) 9cm",
+    "Boneco de Gengibre (Mod.5) 4cm",
+    "Boneco de Gengibre (Mod.5) 5cm",
+    "Boneco de Gengibre (Mod.5) 6cm",
+    "Boneco de Gengibre (Mod.6) 15cm",
+    "Boneco de Gengibre (Mod.6) 5cm",
+    "Boneco de Gengibre (Mod.6) 6cm",
+    "Boneco de Gengibre (Mod.7) 8cm",
+    "Boneco de Gengibre (Mod.8) 10cm",
+    "Boneco de Gengibre (Mod.8) 12cm",
+    "Boneco de Gengibre (Mod.8) 13cm",
+    "Boneco de Gengibre (Mod.8) 6cm",
+    "Boneco de Gengibre (Mod.8) 7cm",
+    "Boneco de Gengibre (Mod.8) 8cm",
+    "Boneco de Gengibre (Mod.8) 9cm",
+    "Boneco de Gengibre (Mod.9) 5cm",
+    "Boneco de Gengibre (Mod.9) 8cm",
+    "Boneco de Gengibre - Bordade Xícara (Mod.1) 6cm",
+    "Boneco de Gengibre - Bordade Xícara (Mod.2) 6cm",
+    "Boneco de Gengibre - Bordade Xícara (Mod.2) 8cm",
+    "Boneco de Gengibre - Bordade Xícara (Mod.3) 6cm",
+    "Casal de Bonecos de Gengibre (Mod.32) 6cm",
+    "Casal de Bonecos de Gengibre (Mod.32) 8cm",
+    "Casal de Bonecos de Gengibre (Mod.32) 9cm",
+    "Casal de Bonecos de Gengibre (Mod.33) 6cm",
+    "Casal de Gengibre (Mod.1) 5cm",
+    "Casal de Gengibre (Mod.1) 8cm",
+    "Casal de Gengibre (Mod.2) 6cm",
+    "Kit Bonecos de Gengibre (Mod.1) 8cm"
    ]
   },
   {
@@ -4350,7 +5119,31 @@
    "url": "Natal/boneco_de_neve.html",
    "imagem": "Natal/previa/boneco-de-neve-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Boneco de Neve (Mod.1)",
+    "Boneco de Neve (Mod.1) 8cm",
+    "Boneco de Neve (Mod.10) 8cm",
+    "Boneco de Neve (Mod.11) 6cm",
+    "Boneco de Neve (Mod.11) 9cm",
+    "Boneco de Neve (Mod.12) 6cm",
+    "Boneco de Neve (Mod.13) 6cm",
+    "Boneco de Neve (Mod.15) 8cm",
+    "Boneco de Neve (Mod.2) 11cm",
+    "Boneco de Neve (Mod.3) 8cm",
+    "Boneco de Neve (Mod.4) 8cm",
+    "Boneco de Neve (Mod.4) 9cm",
+    "Boneco de Neve (Mod.5) 5cm",
+    "Boneco de Neve (Mod.5) 6cm",
+    "Boneco de Neve (Mod.5) 7cm",
+    "Boneco de Neve (Mod.5) 8cm",
+    "Boneco de Neve (Mod.6)",
+    "Boneco de Neve (Mod.6) 12cm",
+    "Boneco de Neve (Mod.6) 8cm",
+    "Boneco de Neve (Mod.7) 8cm",
+    "Boneco de Neve (Mod.8) 7cm",
+    "Boneco de Neve (Mod.9) 6cm"
+   ]
   },
   {
    "titulo": "Casinhas De Natal",
@@ -4358,7 +5151,45 @@
    "url": "Natal/casinha_natal.html",
    "imagem": "Natal/previa/casinha-natal-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Casinhas de Natal (Mod.1)",
+    "Casinha de Natal (Mod.1) 6cm",
+    "Casinha de Natal (Mod.1) 7cm",
+    "Casinha de Natal (Mod.1) 8cm",
+    "Casinha de Natal (Mod.10) 6cm",
+    "Casinha de Natal (Mod.2) 10cm",
+    "Casinha de Natal (Mod.2) 8cm",
+    "Casinha de Natal (Mod.3) 10cm",
+    "Casinha de Natal (Mod.3) 8cm",
+    "Casinha de Natal (Mod.4) 10cm",
+    "Casinha de Natal (Mod.4) 8cm",
+    "Casinha de Natal (Mod.5)",
+    "Casinha de Natal (Mod.5) 5cm",
+    "Casinha de Natal (Mod.5) 7cm",
+    "Casinha de Natal (Mod.5) 8cm",
+    "Casinha de Natal (Mod.6) 6cm",
+    "Casinha de Natal (Mod.7) 5cm",
+    "Casinhas de Natal (Mod.8)",
+    "Casinha de Natal (Mod.8) 10cm",
+    "Casinha de Natal (Mod.8) 7cm",
+    "Casinha de Natal (Mod.8) 8cm",
+    "Casinha de Natal (Mod.9) 6cm",
+    "Casinhas de Natal (Mod.2) (2)",
+    "Casinhas de Natal (Mod.2) (3)",
+    "Casinha de Natal 3D (Mod.2) 12cm",
+    "Casinha de Natal 3D (Mod.2) 8cm",
+    "Casinha de Natal 3D (Mod.5)",
+    "Casinha de Natal 3D (Mod.6) 2 16cm",
+    "Casinha de Natal 3D (Mod.6)",
+    "Casinha de Natal 3D (Mod.6) 16cm",
+    "Casinha de Natal (Nyce) (2)",
+    "Casinha de Natal 3D (Mod.7) 10,5cm",
+    "Casinha de Natal 3D (Mod.8) 9,5cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 13cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 5cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 8cm"
+   ]
   },
   {
    "titulo": "Casinhas De Natal 3D",
@@ -4366,7 +5197,23 @@
    "url": "Natal/casinha_natal_3d.html",
    "imagem": "Natal/previa/casinha-natal-3d-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Casinhas de Natal (Mod.2) (2)",
+    "Casinhas de Natal (Mod.2) (3)",
+    "Casinha de Natal 3D (Mod.2) 12cm",
+    "Casinha de Natal 3D (Mod.2) 8cm",
+    "Casinha de Natal 3D (Mod.5)",
+    "Casinha de Natal 3D (Mod.6) 2 16cm",
+    "Casinha de Natal 3D (Mod.6)",
+    "Casinha de Natal 3D (Mod.6) 16cm",
+    "Casinha de Natal (Nyce) (2)",
+    "Casinha de Natal 3D (Mod.7) 10,5cm",
+    "Casinha de Natal 3D (Mod.8) 9,5cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 13cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 5cm",
+    "Casinha de Natal 3D - 3 Cortadores + 3 carimbos (Mod.4) 8cm"
+   ]
   },
   {
    "titulo": "Estrela de Natal",
@@ -4435,6 +5282,21 @@
      "tamanho": "12cm",
      "preco": 100.0
     }
+   ],
+   "modelos": [
+    "Estrela Guia de Natal (Mod.1) 6cm",
+    "Estrela Guia de Natal (Mod.1) 8cm",
+    "Estrela Natalina (Mod.1)",
+    "Estrela Natalina (Mod.1) 5cm",
+    "Estrela Natalina (Mod.1) 6cm",
+    "Estrela Natalina (Mod.1) 8cm",
+    "Estrela Natalina (Mod.2) 5cm",
+    "Estrela Natalina (Mod.3) 4cm",
+    "Estrela Natalina (Mod.3) 5cm",
+    "Estrela Natalina (Mod.3) 6cm",
+    "Estrela Natalina (Mod.3) 8cm",
+    "Mini Réguas de Natal - Estrela (Mod.1) 1,5cm",
+    "Kit Árvore de Estrelas - 15 peças (Mod.1) 12cm"
    ]
   },
   {
@@ -4504,6 +5366,18 @@
      "tamanho": "9cm",
      "preco": 14.0
     }
+   ],
+   "modelos": [
+    "Floco de Neve (Mod.1) 8cm",
+    "Floco de Neve (Mod.2) 5cm",
+    "Floco de Neve (Mod.2) 8cm",
+    "Floco de Neve (Mod.3) 5cm",
+    "Floco de Neve (Mod.3) 6cm",
+    "Floco de Neve (Mod.4) 5cm",
+    "Floco de Neve (Mod.4) 6cm",
+    "Floco de Neve (Mod.4) 8cm",
+    "Floco de Neve (Mod.5) 8cm",
+    "Floco de Neve (Mod.6) 9cm"
    ]
   },
   {
@@ -4512,7 +5386,20 @@
    "url": "Natal/globo_de_neve.html",
    "imagem": "Natal/previa/globo-de-neve-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Globo de Neve (Mod.1) 6cm",
+    "Globo de Neve (Mod.1) 8cm",
+    "Globo de Neve (Mod.2) 6cm",
+    "Globo de Neve (Mod.2) 7cm",
+    "Globo de Neve (Mod.3) 6cm",
+    "Globo de Neve (Mod.3) 7cm",
+    "Globo de Neve (Mod.3) 8cm",
+    "Globo de Neve (Mod.4) 13cm",
+    "Globo de Neve (Mod.4) 8cm",
+    "Globo de Neve (Mod.5) 4cm",
+    "Globo de Neve (Mod.5) 5cm"
+   ]
   },
   {
    "titulo": "Grinch",
@@ -4527,6 +5414,9 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Grinch de Natal (Mod.1) 5cm"
    ]
   },
   {
@@ -4535,7 +5425,13 @@
    "url": "Natal/guirlanda.html",
    "imagem": "Natal/previa/guirlanda-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Guirlanda (Mod.1) 5cm",
+    "Guirlanda (Mod.1) 6cm",
+    "Guirlanda (Mod.2) 6cm",
+    "Guirlanda de Natal (Tema Disney)"
+   ]
   },
   {
    "titulo": "Kit Mini Natal",
@@ -4676,6 +5572,31 @@
      "tamanho": "5cm",
      "preco": 60.0
     }
+   ],
+   "modelos": [
+    "Kit Mini Natal (Mod.1) 5cm",
+    "Kit Mini Natal (Mod.1) 6cm",
+    "Kit Mini Natal (Mod.10) 6cm",
+    "Kit Mini Natal (Mod.11) 4cm",
+    "Kit Mini Natal (Mod.12) 4cm",
+    "Kit Mini Natal (Mod.13) 5,5cm",
+    "Kit Mini Natal (Mod.14) 6cm",
+    "Kit Mini Natal (Mod.15) 5cm",
+    "Kit Mini Natal (Mod.16) 4cm",
+    "Kit Mini Natal (Mod.16) 5cm",
+    "Kit Mini Natal (Mod.16) 6cm",
+    "Kit Mini Natal (Mod.17) 6cm",
+    "Kit Mini Natal (Mod.18) 6cm",
+    "Kit Mini Natal (Mod.19) 7cm",
+    "Kit Mini Natal (Mod.2) 6cm",
+    "Kit Mini Natal (Mod.2) 8cm",
+    "Kit Mini Natal (Mod.3) 4cm",
+    "Kit Mini Natal (Mod.4) 4cm",
+    "Kit Mini Natal (Mod.5) 6cm",
+    "Kit Mini Natal (Mod.6) 5cm",
+    "Kit Mini Natal (Mod.7) 4cm",
+    "Kit Mini Natal (Mod.8) 4,5cm",
+    "Kit Mini Natal (Mod.9) 5cm"
    ]
   },
   {
@@ -4684,7 +5605,34 @@
    "url": "Natal/mamae_noel.html",
    "imagem": "Natal/previa/mamae-noel-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Mamãe Noel (Mod.1) 6cm",
+    "Mamãe Noel (Mod.1) 8cm",
+    "Mamãe Noel (Mod.10) 10cm",
+    "Mamãe Noel (Mod.10) 6cm",
+    "Mamãe Noel (Mod.10) 8cm",
+    "Mamãe Noel (Mod.11) 10cm",
+    "Mamãe Noel (Mod.12) 10cm",
+    "Mamãe Noel (Mod.13) 6cm",
+    "Mamãe Noel (Mod.2) 6cm",
+    "Mamãe Noel (Mod. 3)",
+    "Mamãe Noel (Mod.3) 10cm",
+    "Mamãe Noel (Mod.3) 8cm",
+    "Mamãe Noel (Mod.4) 8cm",
+    "Mamãe Noel (Mod.4) 9cm",
+    "Mamãe Noel (Mod.5) 6cm",
+    "Mamãe Noel (Mod.5) 9cm",
+    "Mamãe Noel (Mod.6) 7cm",
+    "Mamãe Noel (Mod.6) 8cm",
+    "Mamãe Noel (Mod.7) 8cm",
+    "Mamãe Noel (Mod.8)",
+    "Mamãe Noel (Mod.8) 10cm",
+    "Mamãe Noel (Mod.8) 8cm",
+    "Mamãe Noel (Mod.9) 8cm",
+    "Papai e Mamãe Noel (Mod.1) 8cm",
+    "Papai e Mamãe Noel (Mod.1) 9cm"
+   ]
   },
   {
    "titulo": "Kit Montadinhos De Natal",
@@ -4692,7 +5640,13 @@
    "url": "Natal/montadinhos_natal.html",
    "imagem": "Natal/previa/montadinhos-natal-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Kit Montadinhos de Natal (Mod.1) 11cm",
+    "Kit Montadinhos de Natal (Mod.2) 11cm",
+    "Kit Montadinhos de Natal (Mod.3) 11cm",
+    "Kit Montadinhos de Natal (Mod.4) 11cm"
+   ]
   },
   {
    "titulo": "Paletas De Natal",
@@ -4700,7 +5654,11 @@
    "url": "Natal/paletas_natal.html",
    "imagem": "Natal/previa/paletas-natal-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Paletas de Natal (Mod.1) 9cm",
+    "Paletas de Natal (Mod.2) 9cm"
+   ]
   },
   {
    "titulo": "Papai Noel",
@@ -5219,6 +6177,115 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Papai e Mamãe Noel (Mod.1) 8cm",
+    "Papai e Mamãe Noel (Mod.1) 9cm",
+    "Papai Noel (Mod.1)",
+    "Papai Noel (Mod.1) 4cm",
+    "Papai Noel (Mod.1) 5cm",
+    "Papai Noel (Mod.1) 6cm",
+    "Papai Noel (Mod.1) 8cm",
+    "Papai Noel (Mod.1) 9cm",
+    "Papai Noel (Mod.10) 8cm",
+    "Papai Noel (Mod.2) 10cm",
+    "Papai Noel (Mod.2) 6cm",
+    "Papai Noel (Mod.2) 8cm",
+    "Papai Noel (Mod.12) 8cm",
+    "2024.04.23 Papai Noel (Mod.13) (1)",
+    "2024.04.23 Papai Noel (Mod.13) (2)",
+    "Papai Noel (Mod.13) 6cm",
+    "Papai Noel (Mod.13) 8cm",
+    "Papai Noel (Mod.14) 6cm",
+    "Papai Noel (Mod.15) 6cm",
+    "Papai Noel (Mod.15) 8cm",
+    "Papai Noel (Mod.16) 10cm",
+    "Papai Noel (Mod.16) 8cm",
+    "Papai Noel (Mod.17) 8cm",
+    "Papai Noel (Mod.17) 9cm",
+    "Papai Noel (Mod.18) 6cm",
+    "Papai Noel (Mod.18) 8cm",
+    "Papai Noel (Mod.19) 12cm",
+    "Papai Noel (Mod.20) 6cm",
+    "Papai Noel (Mod.20) 8cm",
+    "Papai Noel (Mod.21) 8cm",
+    "Papai Noel (Mod.22) - Base",
+    "Papai Noel (Mod.22) 5cm",
+    "Papai Noel (Mod.22) 6cm",
+    "Papai Noel (Mod.22) 7cm",
+    "Papai Noel (Mod.22) 8cm",
+    "Papai Noel (Mod.23) 6cm",
+    "Papai Noel (Mod.23) 7cm",
+    "Papai Noel (Mod.23) 8cm",
+    "Papai Noel (Mod.24) 5cm",
+    "2024.04.23 Papai Noel (Mod.25) (3)",
+    "2024.04.23 Papai Noel (Mod.25) (4)",
+    "Papai Noel (Mod.25) 18cm",
+    "Papai Noel (Mod.26) 10cm",
+    "Papai Noel (Mod.27)",
+    "Papai Noel (Mod.27) 8cm",
+    "Papai Noel (Mod.28) 10cm",
+    "Papai Noel (Mod.28) 8cm",
+    "Papai Noel (Mod.29) 8cm",
+    "2024.04.23 Papai Noel (Mod.3) (2)",
+    "Papai Noel (Mod.3) 8cm",
+    "2024.04.23 Papai Noel (Mod.30)",
+    "Papai Noel (Mod.30) 8cm",
+    "Papai Noel (Mod.31) 6cm",
+    "Papai Noel (Mod.32) (1)",
+    "Papai Noel (Mod.32) 8cm",
+    "Papai Noel (Mod.33)",
+    "Papai Noel (Mod.33) 8cm",
+    "Papai Noel (Mod.34)",
+    "Papai Noel (Mod.34) 6cm",
+    "Papai Noel (Mod.35) 8cm",
+    "Papai Noel (Mod.36) 8cm",
+    "Papai Noel (Mod.37)",
+    "Papai Noel (Mod.37) 8cm",
+    "Papai Noel (Mod.38) 8cm",
+    "Papai Noel (Mod.39) 10cm",
+    "2024.04.23 Papai Noel (Mod.4) (1)",
+    "2024.04.23 Papai Noel (Mod.4) (2)",
+    "Papai Noel (Mod.4) 8cm",
+    "Papai Noel (Mod.40)",
+    "Papai Noel (Mod.40) 5cm",
+    "Papai Noel (Mod.41) 6cm",
+    "Papai Noel (Mod.42) 8cm",
+    "Papai Noel (Mod.43) 8cm",
+    "Papai Noel (Mod.43) 9cm",
+    "Papai Noel (Mod.44) 6cm",
+    "Papai Noel (Mod.45) 10cm",
+    "Papai Noel (Mod.45) 8cm",
+    "Papai Noel (Mod.46) 10cm",
+    "Papai Noel (Mod.47) 8cm",
+    "Papai Noel (Mod.48) 10cm",
+    "Papai Noel (Mod.49) 6cm",
+    "Papai Noel (Mod.49) 8cm",
+    "Papai Noel (Mod.5) 6cm",
+    "Papai Noel (Mod.5) 8cm",
+    "Papai Noel (Mod.50) 10cm",
+    "Papai Noel (Mod.51)",
+    "Papai Noel (Mod.51) 5cm",
+    "Papai Noel (Mod.6) (1)",
+    "Papai Noel (Mod.6) (2)",
+    "Papai Noel (Mod.6) (3)",
+    "Papai Noel (Mod.6) 10cm",
+    "Papai Noel (Mod.6) 8cm",
+    "Papai Noel (Mod.7) (1)",
+    "Papai Noel (Mod.7) (2)",
+    "Papai Noel (Mod.7) (3)",
+    "Papai Noel (Mod.7) 13cm",
+    "Papai Noel (Mod.8) 5cm",
+    "Papai Noel (Mod.8) 6cm",
+    "Papai Noel (Mod.9) (1)",
+    "Papai Noel (Mod.9) (2)",
+    "Papai Noel (Mod.9) 10cm",
+    "Papai Noel (Mod.9) 12cm",
+    "Papai Noel (Mod.9) 6cm",
+    "Papai Noel (Mod.9) 8cm",
+    "Papai Noel Canudo (Mod.1) 9cm",
+    "Papai Noel com Rena (Mod.1) 10cm",
+    "Papai Noel na Moto (Mod.1) 6cm"
    ]
   },
   {
@@ -5270,6 +6337,15 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Cachorro de Natal (Mod.2) 6,5cm",
+    "Gatinho de Natal (Mod.1) 8cm",
+    "Patinha de Natal (Mod.1) 5cm",
+    "Patinha de Natal (Mod.1) 6cm",
+    "Patinha de Natal (Mod.1) 8cm",
+    "Pets Natalinos (Mod.1) 6cm",
+    "Pets Natalinos (Mod.2) 7cm"
    ]
   },
   {
@@ -5278,7 +6354,29 @@
    "url": "Natal/presepios.html",
    "imagem": "Natal/previa/presepios-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Presépio (Mod.1) 12cm",
+    "Presépio (Mod.1) 8cm",
+    "Presépio (Mod.10) 7,5cm",
+    "Presépio (Mod.10) 7cm",
+    "Presépio (Mod.11) 10cm",
+    "Presépio (Mod.11) 7cm",
+    "Presépio (Mod.12)",
+    "Presépio (Mod.12) 6cm",
+    "Presépio (Mod.2) 12cm",
+    "Presépio (Mod.2) 6cm",
+    "Presépio (Mod.2) 7cm",
+    "Presépio (Mod.3) 5cm",
+    "Presépio (Mod.3) 7cm",
+    "Presépio (Mod.3) 8cm",
+    "Presépio (Mod.4) (1)",
+    "Presépio (Mod.4) 10cm",
+    "Presépio (Mod.5) 6cm",
+    "Presépio (Mod.6) 6cm",
+    "Presépio (Mod.8) 9cm",
+    "Presépio (Mod.9) 8cm"
+   ]
   },
   {
    "titulo": "Quebra-Nozes",
@@ -5286,7 +6384,12 @@
    "url": "Natal/quebra_nozes.html",
    "imagem": "Natal/previa/quebra-nozes-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Kit Quebra-Nozes (Mod.1) 5cm",
+    "Kit Quebra-Nozes (Mod.1) 7cm",
+    "Quebra-Nozes (Mod.1) 4cm"
+   ]
   },
   {
    "titulo": "Rena",
@@ -5541,6 +6644,49 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Papai Noel com Rena (Mod.1) 10cm",
+    "Rena (Mod.1) 5cm",
+    "Rena (Mod.1) 6cm",
+    "Rena (Mod.1) 7cm",
+    "Rena (Mod.1) 8cm",
+    "Rena (Mod.1) 9cm",
+    "Rena (Mod.10) 8cm",
+    "Rena (Mod.11) 5cm",
+    "Rena (Mod.11) 6cm",
+    "Rena (Mod.11) 8cm",
+    "Rena (Mod.12) 9cm",
+    "Rena (Mod.13) 5cm",
+    "Rena (Mod.13) 6cm",
+    "Rena (Mod.14) 6cm",
+    "Rena (Mod.15) 8cm",
+    "Rena (Mod.15) 9cm",
+    "Rena (Mod.16) 10cm",
+    "Rena (Mod.17) 4cm",
+    "Rena (Mod.17) 6cm",
+    "Rena (Mod.18) 6cm",
+    "Rena (Mod.19) 10cm",
+    "Rena (Mod.2) 10cm",
+    "Rena (Mod.2) 5cm",
+    "Rena (Mod.2) 6cm",
+    "Rena (Mod.2) 7cm",
+    "Rena (Mod.2) 8cm",
+    "Rena (Mod.2) 9cm",
+    "Rena (Mod.20) 6cm",
+    "Rena (Mod.20) 8cm",
+    "Rena (Mod.21) 5cm",
+    "Rena (Mod.22) 5cm",
+    "Rena (Mod.22) 6cm",
+    "Rena (Mod.3) 8cm",
+    "Rena (Mod.4) 6cm",
+    "Rena (Mod.4) 8cm",
+    "Rena (Mod.5) 8cm",
+    "Rena (Mod.6) 8cm",
+    "Rena (Mod.7) 6cm",
+    "Rena (Mod.8) 6cm",
+    "Rena (Mod.9) 10cm",
+    "Rena (Mod.9) 7cm"
    ]
   },
   {
@@ -5549,7 +6695,19 @@
    "url": "Natal/sagrada_familia.html",
    "imagem": "Natal/previa/sagrada-familia-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Sagrada Família (Mod.1) - Kit Juntos (Mod.1)",
+    "Sagrada Família (Mod.1) - Kit Juntos (Mod.1) 10cm",
+    "Sagrada Família (Mod.1) - Kit Juntos (Mod.1) 12cm",
+    "Sagrada Família (Kit1) (1)",
+    "Sagrada Família (Kit1) (2)",
+    "Sagrada Família (Kit1) (3)",
+    "Sagrada Família (Mod.2) 8cm",
+    "Sagrada Família (Mod.4) 6cm",
+    "Sagrada Família (Mod.5) 8cm",
+    "Sagrada Família (Mod.6) 8cm"
+   ]
   },
   {
    "titulo": "Tags - Natal",
@@ -5557,7 +6715,42 @@
    "url": "Natal/tags_natal.html",
    "imagem": "Natal/previa/tags-natal-mini.jpg",
    "palavras": [],
-   "itens": []
+   "itens": [],
+   "modelos": [
+    "Jesus é a Razão do Natal (Mod.1) 7cm",
+    "Magia do Natal (Mod.1) 7cm",
+    "Que o espírito natalino encha a sua casa de amor (Mod.1) 7cm",
+    "Tag de Natal (Mod.1) (1)",
+    "Tag de Natal (Mod.1) (2)",
+    "Tag de Natal (Mod.1) 6,5cm",
+    "Tag de Natal (Mod.10) 9cm",
+    "Tag de Natal (Mod.2) 3cm",
+    "Tag de Natal (Mod.2) 5cm",
+    "Tag de Natal (Mod.2) 6cm",
+    "Tag de Natal (Mod.3) 7cm",
+    "Tag de Natal (Mod.3) 8cm",
+    "Tag de Natal (Mod.4) 6cm",
+    "Tag de Natal (Mod.4) 8cm",
+    "Tag de Natal (Mod.5) 4cm",
+    "Tag de Natal (Mod.5) 6cm",
+    "Tag de Natal (Mod.5) 7cm",
+    "Tag de Natal (Mod.6) 8cm",
+    "Tag de Natal (Mod.8) 6cm",
+    "Tag de Natal (Mod.9) 8cm",
+    "Tag Feliz Natal (Mod.1) 3,5cm",
+    "Tag Feliz Natal (Mod.2) 6cm",
+    "Tag Feliz Natal (Mod.3) Imagem",
+    "Tag Feliz Natal (Mod.3) 6cm",
+    "Tag Feliz Natal (Mod.3) 7cm",
+    "Tag Feliz Natal (Mod.3) 8cm",
+    "Tag Feliz Natal (Mod.4) 5cm",
+    "Tag Feliz Natal (Mod.5) - Imagem",
+    "Tag Feliz Natal (Mod.5) 6cm",
+    "Anjinho Natalino (Mod.1) 7cm",
+    "Tag Feliz Natal (Mod.8)1",
+    "Tag Feliz Natal (Mod.8) 7cm",
+    "Tag Feliz Natal (Mod.9) 6cm"
+   ]
   },
   {
    "titulo": "Anjinhas",
@@ -5578,6 +6771,11 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Anjinha (Mod.1) 6cm",
+    "Anjinha (Mod.2) 6cm",
+    "Anjinha (Mod.3) 10cm"
    ]
   },
   {
@@ -5695,6 +6893,26 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Anjo (Mod.1) 8cm",
+    "Anjo (Mod.11) 6cm",
+    "Anjo (Mod.12) 6cm",
+    "Anjo (Mod.13) 6cm",
+    "Anjo (Mod.2) 6cm",
+    "Anjo (Mod.2) 7cm",
+    "Anjo (Mod.2) 8cm",
+    "Anjo (Mod.3) 6cm",
+    "Anjo (Mod.4) 6cm",
+    "Anjo (Mod.6) 7cm",
+    "Anjo (Mod.6) 8cm",
+    "Anjo (Mod.7) 6cm",
+    "Anjo (Mod.8) 8cm",
+    "Anjo (Mod.9) 8cm",
+    "Anjo (Mod.9) 9cm",
+    "Asa de Anjo (Mod.1) 6cm",
+    "Asa de Anjo (Mod.1) 8cm",
+    "Asa de Anjo (Mod.2) 6cm"
    ]
   },
   {
@@ -5824,6 +7042,28 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Aceita ser meu Dindo (Mod.1) 6cm",
+    "Aceita ser minha Dinda (Mod.1) 6cm",
+    "Aceita ser nossa madrinha e nosso padrinho (Mod.2) 9cm",
+    "Aceitam ser nossos padrinhos (Mod.1) 6cm",
+    "Aceitam ser nossos padrinhos (Mod.2) 7cm",
+    "Agradeço sua presença no meu batizado (Mod.1) 8cm",
+    "Agradeço sua presença no meu batizado (Mod.2) 7cm",
+    "Anjo Batizado (Mod.1) 6cm",
+    "Anjo Batizado (Mod.1) 8cm",
+    "Anjo Batizado (Mod.2) 9cm",
+    "Kit Batizado (Mod.1) 4cm",
+    "Kit Batizado (Mod.1) 5cm",
+    "Kit Batizado (Mod.1) 6cm",
+    "Kit Batizado (Mod.1) 8cm",
+    "Kit Batizado (Mod.2) 6cm",
+    "Kit Batizado (Mod.3) 7cm",
+    "Menino (Batismo) (Mod.1) 8cm",
+    "Minha Primeira Eucaristia (Mod.1) 7cm",
+    "Terço (Dezena) (Mod.1) 8cm",
+    "Vela (Mod.1) 6cm"
    ]
   },
   {
@@ -6109,6 +7349,54 @@
      "tamanho": "9cm",
      "preco": 32.0
     }
+   ],
+   "modelos": [
+    "Mãe Aparecida, rogai por nós (Mod.1) 6cm",
+    "Nossa Senhora (Mod.1) 10cm",
+    "Nossa Senhora (Mod.1) 8cm",
+    "Nossa Senhora (Mod.10) 7cm",
+    "Nossa Senhora (Mod.10) 8cm",
+    "Nossa Senhora (Mod.11) 5cm",
+    "Nossa Senhora (Mod.12) 10cm",
+    "Nossa Senhora (Mod.13) 8cm",
+    "Nossa Senhora (Mod.2) 5cm",
+    "Nossa Senhora (Mod.3) 10cm",
+    "Nossa Senhora (Mod.3) 6cm",
+    "Nossa Senhora (Mod.3) 8cm",
+    "Nossa Senhora (Mod.4) 5cm",
+    "Nossa Senhora (Mod.4) 6cm",
+    "Nossa Senhora (Mod.4) 7cm",
+    "Nossa Senhora (Mod.4) 8cm",
+    "Nossa Senhora (Mod.5) 10cm",
+    "Nossa Senhora (Mod.5) 5cm",
+    "Nossa Senhora (Mod.5) 6cm",
+    "Nossa Senhora (Mod.5) 7cm",
+    "Nossa Senhora (Mod.5) 8cm",
+    "Nossa Senhora (Mod.6) 10cm",
+    "Nossa Senhora (Mod.6) 6cm",
+    "Nossa Senhora (Mod.6) 8cm",
+    "Nossa Senhora (Mod.7) 5cm",
+    "Nossa Senhora (Mod.8) 5cm",
+    "Nossa Senhora (Mod.8) 6cm",
+    "Nossa Senhora (Mod.8) 7cm",
+    "Nossa Senhora (Mod.8) 8cm",
+    "Nossa Senhora (Mod.9) 5cm",
+    "Nossa Senhora (Mod.9) 6cm",
+    "Nossa Senhora das Dores (Mod.1) 9cm",
+    "Nossa Senhora das Graças (Mod.1) 10cm",
+    "Nossa Senhora das Graças (Mod.1) 9cm",
+    "Nossa Senhora das Graças (Mod.2) 9cm",
+    "Nossa Senhora de Fátima (Mod.1) 9cm",
+    "Nossa Senhora de Guadalupe (Mod.1) 15cm",
+    "Nossa Senhora de La Salette (Mod.1) 9cm",
+    "Nossa Senhora de Lourdes (Mod.1) 9cm",
+    "Nossa Senhora de Schoenstatt (Mod.1) 8cm",
+    "Nossa Senhora do Carmo (Mod.1) 11cm",
+    "Nossa Senhora do Carmo (Mod.1) 12cm",
+    "Nossa Senhora Imac. Conceição (Mod.1) 11cm",
+    "Nossa Senhora Imac. Conceição (Mod.2) 15cm",
+    "Nossa Senhora Pingente (Mod.1) 8cm",
+    "Medalha Milagrosa de Nossa Senhora das Graças (Mod.1) 9cm"
    ]
   },
   {
@@ -6370,6 +7658,50 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Com carinho (Mod.1) 5cm",
+    "Com carinho (Mod.1) 6cm",
+    "Gratidão (Mod.1) 5cm",
+    "Gratidão (Mod.1) 6cm",
+    "Gratidão (Mod.1) 7cm",
+    "Gratidão (Mod.1) 8cm",
+    "Gratidão (Mod.2) 6cm",
+    "Gratidão (Mod.3) 6cm",
+    "Gratidão (Mod.4) 5cm",
+    "Gratidão (Mod.4) 6cm",
+    "Gratidão (Mod.5) 5cm",
+    "Gratidão (Mod.5) 6cm",
+    "Gratidão (Mod.5) 7cm",
+    "Gratidão por fazer parte deste momento (Mod.1) 6cm",
+    "Gratidão por você me escolher (Mod.1) 5,5cm",
+    "Gratidão ter você como cliente (Mod.1) 5cm",
+    "Gratidão ter você como cliente (Mod.1) 6cm",
+    "Gratidão ter você como cliente (Mod.2) 5cm",
+    "Gratidão ter você como cliente (Mod.2) 6cm",
+    "Gratidão ter você como cliente (Mod.2) 7cm",
+    "Gratidão ter você como cliente (Mod.3) 6cm",
+    "Gratidão ter você como cliente (Mod.4) 5cm",
+    "Gratidão ter você como cliente (Mod.4) 6cm",
+    "Gratidão ter você como cliente (Mod.5) 5cm",
+    "Gratidão ter você como paciente (Mod.1) 6cm",
+    "Gratidão ter você em nossa equipe (Mod.1) 5cm",
+    "Gratidão ter você em nossa equipe (Mod.1) 6cm",
+    "Gratidão ter você em nossa equipe (Mod.1) 7cm",
+    "Gratidão é a memória do coração (Mod.1) 6cm",
+    "Obrigada (Mod.1) 6cm",
+    "Obrigada pela Presença (Mod.1) 6cm",
+    "Obrigada por fazer parte deste sonho (Mod.1) 6,5cm",
+    "Obrigada por fazer parte deste sonho (Mod.1) 8cm",
+    "Obrigada por fazerem parte da nossa história (Mod.1) 7cm",
+    "Obrigada por tudo (Mod.1) 5cm",
+    "Obrigada por tudo (Mod.1) 6cm",
+    "Obrigado pela Presença (Mod.1) 6cm",
+    "Sou grato (Mod.1) 6cm",
+    "Sou grato (Mod.1) 8cm",
+    "Um mimo pra você (Mod.1) 5cm",
+    "Um mimo pra você (Mod.1) 6cm",
+    "Você faz parte DESSA história (Mod.1) 6cm"
    ]
   },
   {
@@ -6475,6 +7807,24 @@
      "tamanho": "5cm",
      "preco": 36.0
     }
+   ],
+   "modelos": [
+    "Amei nossa parceria (Mod.1) 7cm",
+    "Amo você (Mod.1) 6cm",
+    "Com carinho (Mod.1) 5cm",
+    "Eu amo livros (Mod.1) 6cm",
+    "Eu amo livros (Mod.1) 8cm",
+    "Feito com Amor (Mod.1) 4cm",
+    "Feito com Amor (Mod.2) 6cm",
+    "Feito pra você (Mod.1) 6cm",
+    "Frases de Amor com Arabescos (Mod.1) 6cm",
+    "Levarei você no meu coração (Mod.1) 6,5cm",
+    "Muito amor envolvido (Mod.1) 5cm",
+    "Paz, Gratidão, Saúde e Amor - Corações (Mod.1) 6cm",
+    "Te Amo (Mod.1) 6cm",
+    "Te Amo (Mod.2) 4cm",
+    "Te Amo muito (Mod.1) 7cm",
+    "Te Amo, Felicidade e Amor - Quadradinhos (Mod.1) 5cm"
    ]
   },
   {
@@ -6490,6 +7840,9 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Boas Festas (Mod.1) 5cm"
    ]
   },
   {
@@ -6535,6 +7888,14 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Leitor Nota 10 (Mod.1) 5cm",
+    "Parabéns pelo seu dia (Mod.1) 5cm",
+    "Parabéns pelo seu dia (Mod.1) 6cm",
+    "Parabéns pelo seu dia (Mod.1) 7cm",
+    "Parabéns pelo seu dia (Mod.2) 5cm",
+    "Parabéns pelo seu dia (Mod.2) 6cm"
    ]
   },
   {
@@ -6562,6 +7923,11 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Cheguei (Mod.1) 5cm",
+    "Aline Ribeiro 6cm",
+    "Promovida(o) à irmã(o) mais velha(o) (Mod.1) 6cm"
    ]
   },
   {
@@ -6727,6 +8093,34 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "A sua essência é que te faz única (Mod.1) 8cm",
+    "Essa chuva vai passar (Mod.1) 7cm",
+    "Seja a melhor versão de você mesma (Mod.1) 8cm",
+    "Seja forte e corajosa (Mod.1) 7cm",
+    "Seja forte e corajoso (Mod.1) 8cm",
+    "Seja forte e corajoso (Mod.2) 7cm",
+    "Sejam fortes e determinados (Mod.1) 9cm",
+    "Sua presença fez toda diferença (Mod.1) 6cm",
+    "Sua presença fez toda diferença (Mod.1) 8cm",
+    "Sua presença fez toda diferença (Mod.2) 5cm",
+    "Sua vida vale muito (Mod.1) 7cm",
+    "Sua vida vale muito (Mod.2) 7cm",
+    "Sua vida vale muito (Mod.3) 6cm",
+    "Tudo o que fizerem, façam de todo o coração (Mod.1) 5cm",
+    "Você faz parte da nossa história (Mod.1) 6cm",
+    "Você faz parte da nossa história (Mod.2) 7cm",
+    "Você irá conseguir (Mod.1) 5cm",
+    "Você é especial (Mod.1) 5cm",
+    "Você é especial (Mod.1) 6cm",
+    "Você é especial (Mod.1) 7cm",
+    "Você é especial (Mod.2) 6cm",
+    "Você é Incrível (Mod.1) 6,5cm",
+    "Você é Incrível (Mod.2) 6cm",
+    "Você é muito especial (Mod.1) 7cm",
+    "Você é uma ideia linda de Deus (Mod.1) 8cm",
+    "Você é única (Mod.1) 6cm"
    ]
   },
   {
@@ -6820,6 +8214,22 @@
      "tamanho": "5cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Amei que você veio! (Mod.1) 6cm",
+    "Amei que você veio! (Mod.1) 7cm",
+    "Bom dia (Mod.1) 5cm",
+    "Bom dia (Mod.2) 5cm",
+    "Bom dia (Mod.3) 6cm",
+    "Lar Doce Lar (Mod.1) 6cm",
+    "Lar Doce Lar (Mod.1) 8cm",
+    "Que bom que você veio (Mod.1) 7cm",
+    "Que bom que você veio (Mod.2) 7cm",
+    "Seja Bem Vindo (Mod.1) 7cm",
+    "Seja Bem Vindo (Mod.2) 6cm",
+    "Seja Bem Vindo (Mod.2) 7cm",
+    "Seja Bem Vindo (Mod.3) 6cm",
+    "Vejo Flores em Você (Mod.1) 5cm"
    ]
   },
   {
@@ -6913,6 +8323,22 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Amigos são uma ideia genial de Deus (Mod.1) 6cm",
+    "Com Jesus no coração (Mod.1) 6cm",
+    "Descansa no Senhor (Mod.1) 6cm",
+    "Deus Nunca Falha (Mod.1) 7cm",
+    "Deus pode tudo (Mod.1) 6cm",
+    "Foi por você - Versão Amigo (Mod.1) 7cm",
+    "Fé (Mod.1) 6cm",
+    "Guarda teu coração (Mod.1) 7cm",
+    "Jesus está vivo em nossos corações (Mod.1) 6cm",
+    "Jesus te ama (Mod.1) 6cm",
+    "Muitas bençãos pra você (Mod.1) 5cm",
+    "Muitas bençãos pra você (Mod.1) 7cm",
+    "Nunca te deixarei, Jamais te abandonarei (Mod.1) 8cm",
+    "O Senhor é o meu Pastor. Nada me faltará (Mod.1) 6cm"
    ]
   },
   {
@@ -6946,6 +8372,12 @@
      "tamanho": "7cm",
      "preco": 60.0
     }
+   ],
+   "modelos": [
+    "Tags Retangulares (Mod.1) 6cm",
+    "Tags Retangulares (Mod.1) 8cm",
+    "Tags Retangulares (Mod.2) 8cm",
+    "Tags Retangulares (Mod.3) 7cm"
    ]
   },
   {
@@ -7129,6 +8561,37 @@
      "tamanho": "15cm",
      "preco": 50.0
     }
+   ],
+   "modelos": [
+    "Coração (Mod.1) 10cm",
+    "Coração (Mod.1) 12cm",
+    "Coração (Mod.1) 13cm",
+    "Coração (Mod.1) 3cm",
+    "Coração (Mod.1) 4cm",
+    "Coração (Mod.1) 5cm",
+    "Coração (Mod.1) 6cm",
+    "Coração (Mod.1) 7cm",
+    "Coração (Mod.1) 8cm",
+    "Coração (Mod.1) 9cm",
+    "Coração (Mod.2) 4cm",
+    "Coração (Mod.2) 6cm",
+    "Coração (Mod.2) 9cm",
+    "Coração (Mod.3) 4cm",
+    "Coração (Mod.3) 5cm",
+    "Coração (Mod.3) 6cm",
+    "Coração (Mod.5) 5cm",
+    "Coração (Mod.5) 6cm",
+    "Coração (Mod.5) 7cm",
+    "Coração (Mod.5) 8cm",
+    "Coração (Mod.6) 9cm",
+    "Coração (Mod.7) 6cm",
+    "Coração (Mod.7) 8cm",
+    "Coração (Mod.7) 9cm",
+    "Coração com Babado (Mod.1) 6cm",
+    "Coração com Babado (Mod.1) 9cm",
+    "Coração com vários corações (Mod.1) 6cm",
+    "Coração com vários corações (Mod.1) 7cm",
+    "Coração Vazado (Mod.1) 15cm"
    ]
   },
   {
@@ -7156,6 +8619,11 @@
      "tamanho": "4cm",
      "preco": 16.0
     }
+   ],
+   "modelos": [
+    "Halter (Mod.1) 4cm",
+    "Kettlebell (Mod.1) 4cm",
+    "Luva de Academia (Mod.1) 4cm"
    ]
   },
   {
@@ -7171,6 +8639,9 @@
      "tamanho": "8cm",
      "preco": 30.0
     }
+   ],
+   "modelos": [
+    "Afro - Cabelo (Mod.1) 8cm"
    ]
   },
   {
@@ -7198,6 +8669,11 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Blusa (Mod.1) 8cm",
+    "Blusa (Mod.1) 9cm",
+    "Blusa (Mod.2) 5cm"
    ]
   },
   {
@@ -7261,6 +8737,17 @@
      "tamanho": "9cm",
      "preco": 25.0
     }
+   ],
+   "modelos": [
+    "Boca (Mod.1) 5cm",
+    "Boca (Mod.1) 6cm",
+    "Boca (Mod.1) 8cm",
+    "Boca (Mod.2) 5cm",
+    "Boca (Mod.3) 5cm",
+    "Boca (Mod.4) 6cm",
+    "Boca (Mod.5) 5cm",
+    "Boca (Mod.5) 6cm",
+    "Boca no Palito (Mod.1) 9cm"
    ]
   },
   {
@@ -7300,6 +8787,13 @@
      "tamanho": "6cm",
      "preco": 50.0
     }
+   ],
+   "modelos": [
+    "Frasco Botox (Mod.1) 5cm",
+    "Frasco Botox (Mod.1) 6cm",
+    "Frasco Botox (Mod.2) 5cm",
+    "Kit Botox (Mod.1) 5cm",
+    "Kit Botox (Mod.2) 6cm"
    ]
   },
   {
@@ -7321,6 +8815,10 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Cílios (Mod.1) 4cm",
+    "Cílios (Mod.2) 6cm"
    ]
   },
   {
@@ -7342,6 +8840,10 @@
      "tamanho": "7cm",
      "preco": 22.0
     }
+   ],
+   "modelos": [
+    "Espartilho (Mod.1) 6cm",
+    "Espartilho (Mod.2) 7cm"
    ]
   },
   {
@@ -7369,6 +8871,11 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Frasco Botox (Mod.1) 5cm",
+    "Frasco Botox (Mod.1) 6cm",
+    "Frasco Botox (Mod.2) 5cm"
    ]
   },
   {
@@ -7390,6 +8897,10 @@
      "tamanho": "6cm",
      "preco": 50.0
     }
+   ],
+   "modelos": [
+    "Kit Botox (Mod.1) 5cm",
+    "Kit Botox (Mod.2)"
    ]
   },
   {
@@ -7411,6 +8922,10 @@
      "tamanho": "6cm",
      "preco": 32.0
     }
+   ],
+   "modelos": [
+    "Lingerie (Mod.1) 6cm",
+    "Calcinha e Sutiã (Mod.1) 6cm"
    ]
   },
   {
@@ -7450,6 +8965,13 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Óculos (Mod.1) 5cm",
+    "Óculos (Mod.1) 8cm",
+    "Óculos (Mod.2) 5cm",
+    "Óculos (Mod.3) 3cm",
+    "Óculos (Mod.3) 5cm"
    ]
   },
   {
@@ -7465,6 +8987,9 @@
      "tamanho": "5cm",
      "preco": 18.0
     }
+   ],
+   "modelos": [
+    "Rosto - Salão de Beleza (Mod.1) 5cm"
    ]
   },
   {
@@ -7492,6 +9017,11 @@
      "tamanho": "5cm",
      "preco": 60.0
     }
+   ],
+   "modelos": [
+    "Salão de Beleza (Mod.1) 4cm",
+    "Salão de Beleza (Mod.1) 6cm",
+    "Salão de Beleza (Mod.2) 5cm"
    ]
   },
   {
@@ -7507,6 +9037,9 @@
      "tamanho": "6cm",
      "preco": 35.0
     }
+   ],
+   "modelos": [
+    "Spa (Mod.1) 6cm"
    ]
   },
   {
@@ -7564,6 +9097,16 @@
      "tamanho": "6cm",
      "preco": 10.0
     }
+   ],
+   "modelos": [
+    "Vestido (Mod.1) 8cm",
+    "Vestido (Mod.2) 8cm",
+    "Vestido (Mod.3) 6cm",
+    "Vestido (Mod.3) 7cm",
+    "Vestido (Mod.3) 8cm",
+    "Vestido (Mod.4) 10cm",
+    "Vestido (Mod.4) 12cm",
+    "Vestido (Mod.4) 6cm"
    ]
   },
   {
@@ -7597,6 +9140,1062 @@
      "tamanho": "6cm",
      "preco": 20.0
     }
+   ],
+   "modelos": [
+    "Alianças (Mod.1) 5cm",
+    "Alianças (Mod.1) 6cm",
+    "Alianças (Mod.2) 6cm",
+    "Alianças (Mod.3) 6cm"
+   ]
+  },
+  {
+   "titulo": "Folha de Bordo (Símbolo do Canadá)",
+   "tema": "Flores",
+   "url": "Flores/folha_de_bordo_simbolo_do_canada.html",
+   "imagem": "Flores/previa/folha-de-bordo-simbolo-do-canada-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Folha de Bordo (Símbolo do Canadá) (Mod.1) 5cm",
+     "modelo": "Folha de Bordo Símbolo do Canadá (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Folha de Bordo (Símbolo do Canadá) (Mod.1) 8cm",
+     "modelo": "Folha de Bordo Símbolo do Canadá (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Folha de Bordo (Símbolo do Canadá) (Mod.2) 5cm",
+     "modelo": "Folha de Bordo Símbolo do Canadá (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Folha de Bordo (Símbolo do Canadá) (Mod.3) 6cm",
+     "modelo": "Folha de Bordo Símbolo do Canadá (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Folha de Bordo (Símbolo do Canadá) (Mod.3) 8cm",
+     "modelo": "Folha de Bordo Símbolo do Canadá (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Folha de Bordo (Símbolo do Canadá) (Mod.1) 5cm",
+    "Folha de Bordo (Símbolo do Canadá) (Mod.1) 8cm",
+    "Folha de Bordo (Símbolo do Canadá) (Mod.2) 5cm",
+    "Folha de Bordo (Símbolo do Canadá) (Mod.3) 6cm",
+    "Folha de Bordo (Símbolo do Canadá) (Mod.3) 8cm"
+   ]
+  },
+  {
+   "titulo": "Kit de Flores",
+   "tema": "Flores",
+   "url": "Flores/kit_de_flores.html",
+   "imagem": "Flores/previa/kit-de-flores-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit de Flores (Mod.2)",
+     "modelo": "Kit de Flores (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Trio de Flores (Mod.1) 5cm",
+     "modelo": "Trio de Flores (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 27.0
+    },
+    {
+     "nome": "Trio de Flores (Mod.2) 9cm",
+     "modelo": "Trio de Flores (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Trio de Flores (Mod.3) 9cm",
+     "modelo": "Trio de Flores (Mod.3)",
+     "tamanho": "9cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Tulipa e Margarida (Mod.1) 6cm",
+     "modelo": "Tulipa e Margarida (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Tulipa e Margarida (Mod.1) 8cm",
+     "modelo": "Tulipa e Margarida (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Vaso de Flores (Mod.1) 5cm",
+     "modelo": "Vaso de Flores (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Vaso de Flores (Mod.1) 8cm",
+     "modelo": "Vaso de Flores (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Vaso de Flores (Mod.2) 8cm",
+     "modelo": "Vaso de Flores (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Vaso de Flores (Mod.3) 10cm",
+     "modelo": "Vaso de Flores (Mod.3)",
+     "tamanho": "10cm",
+     "preco": 18.0
+    }
+   ],
+   "modelos": [
+    "Kit de Flores (Mod.2)",
+    "Trio de Flores (Mod.1) 5cm",
+    "Trio de Flores (Mod.2) 9cm",
+    "Trio de Flores (Mod.3) 9cm",
+    "Tulipa e Margarida (Mod.1) 6cm",
+    "Tulipa e Margarida (Mod.1) 8cm",
+    "Vaso de Flores (Mod.1) 5cm",
+    "Vaso de Flores (Mod.1) 8cm",
+    "Vaso de Flores (Mod.2) 8cm",
+    "Vaso de Flores (Mod.3) 10cm"
+   ]
+  },
+  {
+   "titulo": "Modelos Gerais de Flores",
+   "tema": "Flores",
+   "url": "Flores/modelos_gerais_de_flores.html",
+   "imagem": "Flores/previa/modelos-gerais-de-flores-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Flor (Mod.1) 6cm",
+     "modelo": "Flor (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.1) 8cm",
+     "modelo": "Flor (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.10) 7cm",
+     "modelo": "Flor (Mod.10)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Flor (Mod.10) 8cm",
+     "modelo": "Flor (Mod.10)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.11) 8cm",
+     "modelo": "Flor (Mod.11)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.12) 6cm",
+     "modelo": "Flor (Mod.12)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.12) 7cm",
+     "modelo": "Flor (Mod.12)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Flor (Mod.12) 9cm",
+     "modelo": "Flor (Mod.12)",
+     "tamanho": "9cm",
+     "preco": 13.0
+    },
+    {
+     "nome": "Flor (Mod.13) 6cm",
+     "modelo": "Flor (Mod.13)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.14) 3,5cm",
+     "modelo": "Flor (Mod.14)",
+     "tamanho": "3,5cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Flor (Mod.14) 3cm",
+     "modelo": "Flor (Mod.14)",
+     "tamanho": "3cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.14) 5cm",
+     "modelo": "Flor (Mod.14)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.14) 6cm",
+     "modelo": "Flor (Mod.14)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.15) 3cm",
+     "modelo": "Flor (Mod.15)",
+     "tamanho": "3cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Flor (Mod.15) 4,5cm",
+     "modelo": "Flor (Mod.15)",
+     "tamanho": "4,5cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Flor (Mod.15) 6,5cm",
+     "modelo": "Flor (Mod.15)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Flor (Mod.15) 6cm",
+     "modelo": "Flor (Mod.15)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.15) 8cm",
+     "modelo": "Flor (Mod.15)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.16) 5cm",
+     "modelo": "Flor (Mod.16)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.16) 6cm",
+     "modelo": "Flor (Mod.16)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.17) 6cm",
+     "modelo": "Flor (Mod.17)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.18) 3,5cm",
+     "modelo": "Flor (Mod.18)",
+     "tamanho": "3,5cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Flor (Mod.18) 5cm",
+     "modelo": "Flor (Mod.18)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.18) 6cm",
+     "modelo": "Flor (Mod.18)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.19) 5cm",
+     "modelo": "Flor (Mod.19)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.19) 6cm",
+     "modelo": "Flor (Mod.19)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.2) 6cm",
+     "modelo": "Flor (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.20) 6cm",
+     "modelo": "Flor (Mod.20)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.21) 8cm",
+     "modelo": "Flor (Mod.21)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.22) 8cm",
+     "modelo": "Flor (Mod.22)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.23) 6cm",
+     "modelo": "Flor (Mod.23)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.24) 6cm",
+     "modelo": "Flor (Mod.24)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.25) 5cm",
+     "modelo": "Flor (Mod.25)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.25) 6cm",
+     "modelo": "Flor (Mod.25)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.26) 5cm",
+     "modelo": "Flor (Mod.26)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.26) 6cm",
+     "modelo": "Flor (Mod.26)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.27) 5cm",
+     "modelo": "Flor (Mod.27)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.27) 6cm",
+     "modelo": "Flor (Mod.27)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.27) 8cm",
+     "modelo": "Flor (Mod.27)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.28) 8cm",
+     "modelo": "Flor (Mod.28)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.29) 6cm",
+     "modelo": "Flor (Mod.29)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.3) 5cm",
+     "modelo": "Flor (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Flor (Mod.3) 6cm",
+     "modelo": "Flor (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.3) 8cm",
+     "modelo": "Flor (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.30) 5cm",
+     "modelo": "Flor (Mod.30)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.31) 6cm",
+     "modelo": "Flor (Mod.31)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.32) 6cm",
+     "modelo": "Flor (Mod.32)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.33) 6cm",
+     "modelo": "Flor (Mod.33)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.34) 6cm",
+     "modelo": "Flor (Mod.34)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.34) 8cm",
+     "modelo": "Flor (Mod.34)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.34) 9cm",
+     "modelo": "Flor (Mod.34)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Flor (Mod.35) 8cm",
+     "modelo": "Flor (Mod.35)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.36) 6cm",
+     "modelo": "Flor (Mod.36)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.37) 10cm",
+     "modelo": "Flor (Mod.37)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Flor (Mod.37) 8cm",
+     "modelo": "Flor (Mod.37)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.38) 6cm",
+     "modelo": "Flor (Mod.38)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.39) 6cm",
+     "modelo": "Flor (Mod.39)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.39) 8cm",
+     "modelo": "Flor (Mod.39)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.4) 6cm",
+     "modelo": "Flor (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.4) 8cm",
+     "modelo": "Flor (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.40) 6cm",
+     "modelo": "Flor (Mod.40)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.41) 5cm",
+     "modelo": "Flor (Mod.41)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.41) 6cm",
+     "modelo": "Flor (Mod.41)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.42) 6cm",
+     "modelo": "Flor (Mod.42)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.43) 15cm",
+     "modelo": "Flor (Mod.43)",
+     "tamanho": "15cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Flor (Mod.44) 8cm",
+     "modelo": "Flor (Mod.44)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.45) 6cm",
+     "modelo": "Flor (Mod.45)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.45) 7cm",
+     "modelo": "Flor (Mod.45)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Flor (Mod.45) 8cm",
+     "modelo": "Flor (Mod.45)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.46) 5cm",
+     "modelo": "Flor (Mod.46)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.46) 6cm",
+     "modelo": "Flor (Mod.46)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.47) 5cm",
+     "modelo": "Flor (Mod.47)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.47) 6cm",
+     "modelo": "Flor (Mod.47)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.47) 8cm",
+     "modelo": "Flor (Mod.47)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.48) 5cm",
+     "modelo": "Flor (Mod.48)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.48) 6cm",
+     "modelo": "Flor (Mod.48)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.48) 7cm",
+     "modelo": "Flor (Mod.48)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Flor (Mod.49) 10cm",
+     "modelo": "Flor (Mod.49)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Flor (Mod.49) 8cm",
+     "modelo": "Flor (Mod.49)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Flor (Mod.5) 6cm",
+     "modelo": "Flor (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.50) 6cm",
+     "modelo": "Flor (Mod.50)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.51) 12cm",
+     "modelo": "Flor (Mod.51)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Flor (Mod.52) 12cm",
+     "modelo": "Flor (Mod.52)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Flor (Mod.53) 10cm",
+     "modelo": "Flor (Mod.53)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Flor (Mod.54) 5cm",
+     "modelo": "Flor (Mod.54)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.54) 6cm",
+     "modelo": "Flor (Mod.54)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.55) 12cm",
+     "modelo": "Flor (Mod.55)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Flor (Mod.55) 8cm",
+     "modelo": "Flor (Mod.55)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.56) 9cm",
+     "modelo": "Flor (Mod.56)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Flor (Mod.57) 4cm",
+     "modelo": "Flor (Mod.57)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Flor (Mod.57) 6cm",
+     "modelo": "Flor (Mod.57)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.58) 6cm",
+     "modelo": "Flor (Mod.58)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.59) 6cm",
+     "modelo": "Flor (Mod.59)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.6) 6cm",
+     "modelo": "Flor (Mod.6)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.6) 7cm",
+     "modelo": "Flor (Mod.6)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Flor (Mod.6) 8cm",
+     "modelo": "Flor (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.6) 9cm",
+     "modelo": "Flor (Mod.6)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Flor (Mod.60) 6cm",
+     "modelo": "Flor (Mod.60)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.61) 6cm",
+     "modelo": "Flor (Mod.61)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.62) 6cm",
+     "modelo": "Flor (Mod.62)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.63) 5cm",
+     "modelo": "Flor (Mod.63)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.63) 6cm",
+     "modelo": "Flor (Mod.63)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor (Mod.64) 5cm",
+     "modelo": "Flor (Mod.64)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Flor (Mod.65) 7cm",
+     "modelo": "Flor (Mod.65)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Flor (Mod.7) 6cm",
+     "modelo": "Flor (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Flor (Mod.7) 8cm",
+     "modelo": "Flor (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.8) 8cm",
+     "modelo": "Flor (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Flor (Mod.9) 6cm",
+     "modelo": "Flor (Mod.9)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Flor de Lótus (Mod.40) 6cm",
+     "modelo": "Flor de Lótus (Mod.40)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Tulipa (Mod.1) 6cm",
+     "modelo": "Tulipa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Tulipa (Mod.1) 8cm",
+     "modelo": "Tulipa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Tulipa (Mod.2) 9cm",
+     "modelo": "Tulipa (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Tulipa (Mod.3) 6cm",
+     "modelo": "Tulipa (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Tulipa no Vaso (Mod.2) 8cm",
+     "modelo": "Tulipa no Vaso (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Tulipa no Vaso (Mod.2) 9cm",
+     "modelo": "Tulipa no Vaso (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    }
+   ],
+   "modelos": [
+    "Flor (Mod.1) 6cm",
+    "Flor (Mod.1) 8cm",
+    "Flor (Mod.10) 7cm",
+    "Flor (Mod.10) 8cm",
+    "Flor (Mod.11) 8cm",
+    "Flor (Mod.12) 6cm",
+    "Flor (Mod.12) 7cm",
+    "Flor (Mod.12) 9cm",
+    "Flor (Mod.13) 6cm",
+    "Flor (Mod.14) 3,5cm",
+    "Flor (Mod.14) 3cm",
+    "Flor (Mod.14) 5cm",
+    "Flor (Mod.14) 6cm",
+    "Flor (Mod.15) 3cm",
+    "Flor (Mod.15) 4,5cm",
+    "Flor (Mod.15) 6,5cm",
+    "Flor (Mod.15) 6cm",
+    "Flor (Mod.15) 8cm",
+    "Flor (Mod.16) 5cm",
+    "Flor (Mod.16) 6cm",
+    "Flor (Mod.17) 6cm",
+    "Flor (Mod.18) 3,5cm",
+    "Flor (Mod.18) 5cm",
+    "Flor (Mod.18) 6cm",
+    "Flor (Mod.19) 5cm",
+    "Flor (Mod.19) 6cm",
+    "Flor (Mod.2) 6cm",
+    "Flor (Mod.20) 6cm",
+    "Flor (Mod.21) 8cm",
+    "Flor (Mod.22) 8cm",
+    "Flor (Mod.23) 6cm",
+    "Flor (Mod.24) 6cm",
+    "Flor (Mod.25) 5cm",
+    "Flor (Mod.25) 6cm",
+    "Flor (Mod.26) 5cm",
+    "Flor (Mod.26) 6cm",
+    "Flor (Mod.27) 5cm",
+    "Flor (Mod.27) 6cm",
+    "Flor (Mod.27) 8cm",
+    "Flor (Mod.28) 8cm",
+    "Flor (Mod.29) 6cm",
+    "Flor (Mod.3) 5cm",
+    "Flor (Mod.3) 6cm",
+    "Flor (Mod.3) 8cm",
+    "Flor (Mod.30) 5cm",
+    "Flor (Mod.31) 6cm",
+    "Flor (Mod.32) 6cm",
+    "Flor (Mod.33) 6cm",
+    "Flor (Mod.34) 6cm",
+    "Flor (Mod.34) 8cm",
+    "Flor (Mod.34) 9cm",
+    "Flor (Mod.35) 8cm",
+    "Flor (Mod.36) 6cm",
+    "Flor (Mod.37) 10cm",
+    "Flor (Mod.37) 8cm",
+    "Flor (Mod.38) 6cm",
+    "Flor (Mod.39) 6cm",
+    "Flor (Mod.39) 8cm",
+    "Flor (Mod.4) 6cm",
+    "Flor (Mod.4) 8cm",
+    "Flor (Mod.40) 6cm",
+    "Flor (Mod.41) 5cm",
+    "Flor (Mod.41) 6cm",
+    "Flor (Mod.42) 6cm",
+    "Flor (Mod.43) 15cm",
+    "Flor (Mod.44) 8cm",
+    "Flor (Mod.45) 6cm",
+    "Flor (Mod.45) 7cm",
+    "Flor (Mod.45) 8cm",
+    "Flor (Mod.46) 5cm",
+    "Flor (Mod.46) 6cm",
+    "Flor (Mod.47) 5cm",
+    "Flor (Mod.47) 6cm",
+    "Flor (Mod.47) 8cm",
+    "Flor (Mod.48) 5cm",
+    "Flor (Mod.48) 6cm",
+    "Flor (Mod.48) 7cm",
+    "Flor (Mod.49) 10cm",
+    "Flor (Mod.49) 8cm",
+    "Flor (Mod.5) 6cm",
+    "Flor (Mod.50) 6cm",
+    "Flor (Mod.51) 12cm",
+    "Flor (Mod.52) 12cm",
+    "Flor (Mod.53) 10cm",
+    "Flor (Mod.54) 5cm",
+    "Flor (Mod.54) 6cm",
+    "Flor (Mod.55) 12cm",
+    "Flor (Mod.55) 8cm",
+    "Flor (Mod.56) 9cm",
+    "Flor (Mod.57) 4cm",
+    "Flor (Mod.57) 6cm",
+    "Flor (Mod.58) 6cm",
+    "Flor (Mod.59) 6cm",
+    "Flor (Mod.6) 6cm",
+    "Flor (Mod.6) 7cm",
+    "Flor (Mod.6) 8cm",
+    "Flor (Mod.6) 9cm",
+    "Flor (Mod.60) 6cm",
+    "Flor (Mod.61) 6cm",
+    "Flor (Mod.62) 6cm",
+    "Flor (Mod.63) 5cm",
+    "Flor (Mod.63) 6cm",
+    "Flor (Mod.64) 5cm",
+    "Flor (Mod.65) 7cm",
+    "Flor (Mod.7) 6cm",
+    "Flor (Mod.7) 8cm",
+    "Flor (Mod.8) 8cm",
+    "Flor (Mod.9) 6cm",
+    "Flor de Lótus (Mod.40) 6cm",
+    "Tulipa (Mod.1) 6cm",
+    "Tulipa (Mod.1) 8cm",
+    "Tulipa (Mod.2) 9cm",
+    "Tulipa (Mod.3) 6cm",
+    "Tulipa no Vaso (Mod.2) 8cm",
+    "Tulipa no Vaso (Mod.2) 9cm"
+   ]
+  },
+  {
+   "titulo": "Molduras Florais",
+   "tema": "Flores",
+   "url": "Flores/molduras_florais.html",
+   "imagem": "Flores/previa/molduras-florais-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Costela de Adão - Folha de Palmeira (Mod.1) 5cm",
+     "modelo": "Costela de Adão - Folha de Palmeira (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Costela de Adão - Folha de Palmeira (Mod.1) 6cm",
+     "modelo": "Costela de Adão - Folha de Palmeira (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Costela de Adão - Folha de Palmeira (Mod.1) 8cm",
+     "modelo": "Costela de Adão - Folha de Palmeira (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Molduras Florais (Mod.1) 10cm",
+     "modelo": "Molduras Florais (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 45.0
+    }
+   ],
+   "modelos": [
+    "Costela de Adão - Folha de Palmeira (Mod.1) 5cm",
+    "Costela de Adão - Folha de Palmeira (Mod.1) 6cm",
+    "Costela de Adão - Folha de Palmeira (Mod.1) 8cm",
+    "Molduras Florais (Mod.1) 10cm"
+   ]
+  },
+  {
+   "titulo": "Paletas e Palitinhos",
+   "tema": "Flores",
+   "url": "Flores/paletas_e_palitinhos.html",
+   "imagem": "Flores/previa/paletas-e-palitinhos-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Paleta de Flores (Mod.1) 9cm",
+     "modelo": "Paleta de Flores (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Palitinhos de Flores (Mod.1) 9cm",
+     "modelo": "Palitinhos de Flores (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Palitinhos de Flores (Mod.2) 9cm",
+     "modelo": "Palitinhos de Flores (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    }
+   ],
+   "modelos": [
+    "Paleta de Flores (Mod.1) 9cm",
+    "Palitinhos de Flores (Mod.1) 9cm",
+    "Palitinhos de Flores (Mod.2) 9cm"
+   ]
+  },
+  {
+   "titulo": "Regadores",
+   "tema": "Flores",
+   "url": "Flores/regadores.html",
+   "imagem": "Flores/previa/regadores-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Regador (Mod.1) 8cm",
+     "modelo": "Regador (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ],
+   "modelos": [
+    "Regador (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Vasinhos de Flores",
+   "tema": "Flores",
+   "url": "Flores/vasinhos_de_flores.html",
+   "imagem": "Flores/previa/vasinhos-de-flores-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Vasinho de Flor (Mod.1) 8cm",
+     "modelo": "Vasinho de Flor (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ],
+   "modelos": [
+    "Vasinho de Flor (Mod.1) 8cm"
    ]
   }
  ]

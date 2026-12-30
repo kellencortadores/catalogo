@@ -124,6 +124,21 @@ def itens_da_pagina(path):
     return out
 
 
+def nomes_da_pagina(path):
+    """Nomes e modelos dos cards da página, com ou sem preço (usados na busca)."""
+    try:
+        txt, _ = read_text(path)
+    except OSError:
+        return []
+    out = []
+    for m in RE_CARD.finditer(txt):
+        a = {k: html_lib.unescape(v) for k, v in RE_ATTR.findall(m.group(0))}
+        nome = a.get("nome") or a.get("modelo", "")
+        if nome and not RE_REFERENCIA.search(nome) and nome not in out:
+            out.append(nome)
+    return out
+
+
 def scan_subpages(folder):
     out = []
     for f in sorted(Path(folder).glob("*.htm*"), key=lambda p: p.name.lower()):
@@ -322,6 +337,8 @@ h1{margin:12px 0 2px;font-size:2.1rem;color:var(--c1);
 .search{display:block;margin:-28px auto 0;width:min(600px,90%);padding:16px 22px;
  font-size:1.05rem;border:3px solid var(--c2);border-radius:40px;outline:none;
  box-shadow:0 4px 12px rgba(0,0,0,.12);position:relative;z-index:5;background:#fff}
+.card .mod{display:block;font-size:.8rem;margin:4px 8px 0}
+.res-tit{text-align:center;color:var(--c1);margin:0 0 14px;font-size:1.2rem}
 .count{text-align:center;margin:18px 0 12px;font-size:.95rem}
 .grid{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;
  max-width:1250px;margin:0 auto;padding:0 16px 40px}
@@ -341,12 +358,37 @@ h1{margin:12px 0 2px;font-size:2.1rem;color:var(--c1);
 """
 
 JS = """
-const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],
+const q=document.getElementById('q'),cards=[...document.querySelectorAll('.grid .card:not(.prod)')],
  c=document.getElementById('count'),word=c.dataset.word;
-function f(){const t=q.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
- let n=0;cards.forEach(k=>{const s=k.dataset.t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
- const ok=s.includes(t);k.style.display=ok?'':'none';if(ok)n++});
- c.textContent=n+' '+word}
+const norm=x=>(x||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[_-]+/g,' ');
+const dados=document.getElementById('produtos'),P=dados?JSON.parse(dados.textContent):[];
+P.forEach(p=>p.tudo=norm([p.titulo,p.tema,...p.palavras,...p.modelos].join(' ')));
+const res=document.getElementById('res'),tit=document.getElementById('res-tit');
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;
+ if(txt)e.textContent=txt;return e}
+function cardProduto(p,ts){
+ const a=el('a','card prod'),box=el('div','img');a.href=p.url;
+ if(p.imagem){const i=el('img');i.src=p.imagem;i.alt=p.titulo;i.loading='lazy';box.append(i)}
+ else box.append(el('span','','🍪'));
+ a.append(box,el('b','',p.titulo),el('small','','Tema: '+p.tema));
+ const base=norm([p.titulo,p.tema,...p.palavras].join(' '));
+ if(!ts.every(t=>base.includes(t))){
+  const m=p.modelos.find(m=>ts.some(t=>norm(m).includes(t)));
+  if(m)a.append(el('small','mod',m))}
+ return a}
+function f(){
+ const ts=norm(q.value).split(/\\s+/).filter(Boolean)
+  .map(t=>t.length>3&&t.endsWith('s')?t.slice(0,-1):t);
+ let n=0;cards.forEach(k=>{const s=norm(k.dataset.t);
+  const ok=ts.every(t=>s.includes(t));k.style.display=ok?'':'none';if(ok)n++});
+ if(!res){c.textContent=n+' '+word;return}
+ res.textContent='';
+ const achados=ts.length?P.filter(p=>ts.every(t=>p.tudo.includes(t))):[];
+ achados.forEach(p=>res.append(cardProduto(p,ts)));
+ tit.hidden=!achados.length;
+ c.textContent=!ts.length?n+' '+word
+  :achados.length?achados.length+(achados.length>1?' produtos encontrados':' produto encontrado')
+  :n?n+' '+word:'Nada encontrado. Tente outra palavra.'}
 cards.forEach((k,i)=>k.style.animationDelay=Math.min(i*40,600)+'ms');
 q.addEventListener('input',f);f();
 """
@@ -579,7 +621,7 @@ def build_deco(pal):
 
 
 def build_page(title, subtitle, logo_url, cards, back_url, placeholder, count_word,
-               pal=None, og=None):
+               pal=None, og=None, produtos=None):
     pal = pal or DEFAULT_PAL
     og_tags = ""
     if og:
@@ -591,13 +633,20 @@ def build_page(title, subtitle, logo_url, cards, back_url, placeholder, count_wo
             + (f'<meta property="og:image" content="{escape(og["image"], True)}">'
                '<meta name="twitter:card" content="summary_large_image">' if og.get("image") else ""))
     items = []
-    for ctitle, csub, img_url, href in cards:
+    for ctitle, csub, img_url, href, *extra in cards:
+        busca = " ".join([ctitle, *extra]).lower()
         img = (f'<img src="{img_url}" alt="{escape(ctitle)}">' if img_url
                else '<span style="font-size:3rem">🍪</span>')
         items.append(
-            f'<a class="card" href="{href}" data-t="{escape(ctitle.lower())}">'
+            f'<a class="card" href="{href}" data-t="{escape(busca)}">'
             f'<div class="img">{img}</div><b>{escape(ctitle)}</b>'
             f'<small>{escape(csub)}</small></a>')
+    bloco = ""
+    if produtos is not None:  # só o índice principal busca produtos de todos os temas
+        dados = json.dumps(produtos, ensure_ascii=False).replace("<", "\\u003c")
+        bloco = ('<h2 id="res-tit" class="res-tit" hidden>Produtos</h2>'
+                 '<div id="res" class="grid"></div>'
+                 f'<script type="application/json" id="produtos">{dados}</script>')
     back = (f'<a class="back" href="{back_url}">← Temas</a>' if back_url else "")
     logo = (f'<div class="logo-w"><img class="logo" src="{logo_url}" alt="logo"></div>'
             if logo_url else "")
@@ -610,6 +659,7 @@ def build_page(title, subtitle, logo_url, cards, back_url, placeholder, count_wo
 <input id="q" class="search" type="search" placeholder="🔍 {escape(placeholder)}">
 <div id="count" class="count" data-word="{count_word}"></div>
 <div class="grid">{''.join(items)}</div>
+{bloco}
 <script>{JS}</script></body></html>"""
 
 
@@ -997,7 +1047,8 @@ class Catalog:
         for p in pages:
             img = self.sub_cover(t, p)
             cards.append((self.sub_title(t, p), "Ver modelos",
-                          data_uri(img) if img else "", quote(p.name)))
+                          data_uri(img) if img else "", quote(p.name),
+                          t.get("keywords", {}).get(p.name, ""), *nomes_da_pagina(p)))
         html = build_page(
             t["name"], "Escolha um tema",
             self.logo_uri(),
@@ -1035,10 +1086,13 @@ class Catalog:
                 itens.append({"titulo": self.sub_title(t, p), "tema": t["name"],
                               "url": url(self.root, p), "imagem": img,
                               "palavras": [w.strip() for w in re.split(r"[,;]", extras) if w.strip()],
-                              "itens": itens_da_pagina(p)})
+                              "itens": itens_da_pagina(p),
+                              "modelos": nomes_da_pagina(p)})
         (self.root / PRODUTOS_FILE).write_text(
             json.dumps({"atualizado": datetime.now().isoformat(timespec="seconds"), "produtos": itens},
                        ensure_ascii=False, indent=1), encoding="utf-8")
+        self.busca = [{k: i[k] for k in ("titulo", "tema", "url", "imagem", "palavras", "modelos")}
+                      for i in itens]
         return len(itens)
 
     # ---- sobras (duplicadas antigas)
@@ -1126,6 +1180,7 @@ class Catalog:
         return estado
 
     def export_main(self):
+        self.export_produtos()  # atualiza a lista usada pela busca
         cards = []
         for t in self.data["themes"]:
             cover = self.abs(t.get("cover"))
@@ -1136,7 +1191,8 @@ class Catalog:
         html = build_page(
             "Catálogo Kellen Cortadores", "Escolha um tema",
             self.logo_uri(),
-            cards, "", "Buscar tema (ex.: natal...)", "temas disponíveis",
+            cards, "", "Buscar tema ou produto (ex.: capivara)", "temas disponíveis",
+            produtos=self.busca,
             og=self.og_for(self.root, MAIN_NAME, "Catálogo Kellen Cortadores",
                            "Escolha um tema e veja os modelos de cortadores de biscoito.",
                            self.banner_src() or self.logo_src(), DEFAULT_PAL["bg"],
@@ -1492,7 +1548,7 @@ class App(tk.Tk):
                 lines.append(f"{t['name']}: {out.name} ({n} subtemas, visual {match_theme(t['name'])['label']})")
             main = self.cat.export_main()
             lines.append(f"Main: {main.name}")
-            lines.append(f"produtos.json: {self.cat.export_produtos()} produtos")
+            lines.append(f"produtos.json: {len(self.cat.busca)} produtos")
         except Exception as e:
             messagebox.showerror("Erro ao exportar", str(e))
             return

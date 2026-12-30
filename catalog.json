@@ -191,6 +191,20 @@
       "subimgs": {
         "aliancas.html": "Casamento/_capas/aliancas.png"
       }
+    },
+    {
+      "name": "Flores",
+      "folder": "Flores",
+      "cover": "_capas/capa-flores.png",
+      "subimgs": {
+        "folha_de_bordo_simbolo_do_canada.html": "Flores/_capas/folha-de-bordo-simbolo-do-canada.png",
+        "kit_de_flores.html": "Flores/_capas/kit-de-flores.png",
+        "modelos_gerais_de_flores.html": "Flores/_capas/modelos-gerais-de-flores.png",
+        "molduras_florais.html": "Flores/_capas/molduras-florais.png",
+        "paletas_e_palitinhos.html": "Flores/_capas/paletas-e-palitinhos.png",
+        "regadores.html": "Flores/_capas/regadores.png",
+        "vasinhos_de_flores.html": "Flores/_capas/vasinhos-de-flores.png"
+      }
     }
   ]
 }
