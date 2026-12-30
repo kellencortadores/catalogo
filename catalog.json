@@ -122,7 +122,8 @@
         "renas.html": "Natal/_capas/renas.jpg",
         "sagrada_familia.html": "Natal/_capas/sagrada-familia.png",
         "tags_natal.html": "Natal/_capas/tags-natal.png",
-        "rena.html": "Natal/_capas/rena.png"
+        "rena.html": "Natal/_capas/rena.png",
+        "bola_de_natal.html": "Natal/_capas/bola-de-natal.png"
       }
     },
     {
@@ -134,6 +135,61 @@
         "anjinhos.html": "Religiosos/_capas/anjinhos.jpeg",
         "batizado.html": "Religiosos/_capas/batizado.png",
         "nossa_senhora.html": "Religiosos/_capas/nossa-senhora.png"
+      }
+    },
+    {
+      "name": "Tags - Gerais",
+      "folder": "Tags - Gerais",
+      "cover": "_capas/capa-tags-gerais.jpeg",
+      "subimgs": {
+        "agradecimento.html": "Tags - Gerais/_capas/agradecimento.png",
+        "frases_de_agradecimento.html": "Tags - Gerais/_capas/frases-de-agradecimento.png",
+        "frases_religiosas.html": "Tags - Gerais/_capas/frases-religiosas.png",
+        "frases_de_amor.html": "Tags - Gerais/_capas/frases-de-amor.png",
+        "frases_de_boas_festas.html": "Tags - Gerais/_capas/frases-de-boas-festas.png",
+        "frases_de_parabens.html": "Tags - Gerais/_capas/frases-de-parabens.png",
+        "frases_divertidas.html": "Tags - Gerais/_capas/frases-divertidas.png",
+        "frases_motivacionais.html": "Tags - Gerais/_capas/frases-motivacionais.png",
+        "frases_para_recepcao.html": "Tags - Gerais/_capas/frases-para-recepcao.png",
+        "tags_retangulares.html": "Tags - Gerais/_capas/tags-retangulares.png"
+      }
+    },
+    {
+      "name": "Molduras",
+      "folder": "Molduras",
+      "cover": "_capas/capa-molduras.jpeg",
+      "subimgs": {
+        "coracao.html": "Molduras/_capas/coracao.png"
+      }
+    },
+    {
+      "name": "Beleza e Moda Feminina",
+      "folder": "Beleza e Moda Feminina",
+      "cover": "_capas/capa-beleza-e-moda-feminina.jpeg",
+      "subimgs": {
+        "botox.html": "Beleza e Moda Feminina/_capas/botox.png",
+        "academia.html": "Beleza e Moda Feminina/_capas/academia.png",
+        "afro_cabelo.html": "Beleza e Moda Feminina/_capas/afro-cabelo.png",
+        "blusa.html": "Beleza e Moda Feminina/_capas/blusa.png",
+        "boca.html": "Beleza e Moda Feminina/_capas/boca.jpeg",
+        "cilio.html": "Beleza e Moda Feminina/_capas/cilio.jpeg",
+        "espartilho.html": "Beleza e Moda Feminina/_capas/espartilho.png",
+        "frasco_botox.html": "Beleza e Moda Feminina/_capas/frasco-botox.jpeg",
+        "kit_botox.html": "Beleza e Moda Feminina/_capas/kit-botox.png",
+        "lingerie.html": "Beleza e Moda Feminina/_capas/lingerie.png",
+        "oculos.html": "Beleza e Moda Feminina/_capas/oculos.png",
+        "rosto.html": "Beleza e Moda Feminina/_capas/rosto.png",
+        "salao_de_beleza.html": "Beleza e Moda Feminina/_capas/salao-de-beleza.png",
+        "spa.html": "Beleza e Moda Feminina/_capas/spa.png",
+        "vestido.html": "Beleza e Moda Feminina/_capas/vestido.png"
+      }
+    },
+    {
+      "name": "Casamento",
+      "folder": "Casamento",
+      "cover": "_capas/capa-casamento.jpeg",
+      "subimgs": {
+        "aliancas.html": "Casamento/_capas/aliancas.png"
       }
     }
   ]

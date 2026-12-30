@@ -718,6 +718,182 @@ def inject_og(html_file, og):
 
 
 # --------------------------------------------------------------- catálogo
+# ---------------------------------------------------------------------------
+# Grade de imagens do catálogo (Biscoitos\\Tema\\Produto\\Modelo\\Tamanho)
+# ---------------------------------------------------------------------------
+CATALOGO_JSON = Path(r"C:\Users\Acer\Desktop\Aplicativos\Visualizador de Imagens do Catálogo\Catálogo.json")
+PASTA_BISCOITOS = "1 - Biscoitos"
+EXT_FOTO = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+
+
+def chave(txt):
+    """'Salão de Beleza' e 'salao_de_beleza' viram a mesma chave."""
+    n = unicodedata.normalize("NFKD", txt).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", n.lower())
+
+
+def raiz_biscoitos():
+    try:
+        for item in json.loads(CATALOGO_JSON.read_text(encoding="utf-8")):
+            p = Path(item.get("pasta", ""))
+            for c in (p, *p.parents):
+                if c.name == PASTA_BISCOITOS and c.is_dir():
+                    return c
+    except (OSError, ValueError):
+        pass
+    p = Path.home() / "Desktop" / "1 - Kellen Cortadores" / "2 - Catálogo" / PASTA_BISCOITOS
+    return p if p.is_dir() else None
+
+
+def _subpastas(p):
+    try:
+        return sorted((d for d in p.iterdir() if d.is_dir()), key=lambda d: d.name.lower())
+    except OSError:
+        return []
+
+
+def pastas_para(tema, produto=None):
+    """Pastas onde procurar as fotos do tema ou do produto."""
+    base = raiz_biscoitos()
+    if not base:
+        return []
+    pasta_tema = next((d for d in _subpastas(base) if chave(d.name) == chave(tema)), None)
+    if not pasta_tema:
+        return [base]
+    if not produto or chave(produto) == chave(tema):
+        return [pasta_tema]
+    k = chave(produto)
+    subs = _subpastas(pasta_tema)
+    exatas = [d for d in subs if chave(d.name) == k]
+    # ex.: botox.html -> "Frasco Botox" e "Kit Botox"
+    return exatas or [d for d in subs if k in chave(d.name)] or [pasta_tema]
+
+
+class GradeImagens(tk.Toplevel):
+    LADO = 170
+
+    def __init__(self, parent, pastas, titulo):
+        super().__init__(parent)
+        self.result = None
+        self.outro = False
+        self.title(titulo)
+        self.geometry("1100x700")
+        try:
+            self.state("zoomed")
+        except tk.TclError:
+            pass
+        self.fotos = sorted(
+            ((f, f.relative_to(p.parent)) for p in pastas for f in p.rglob("*")
+             if f.suffix.lower() in EXT_FOTO), key=lambda x: str(x[1]).lower())
+        self.cards, self.escolhida, self._job, self._colunas = [], None, None, 0
+
+        topo = ttk.Frame(self, padding=8)
+        topo.pack(fill="x")
+        ttk.Label(topo, text="Buscar:").pack(side="left")
+        self.v_busca = tk.StringVar()
+        ttk.Entry(topo, textvariable=self.v_busca, width=40).pack(side="left", padx=6)
+        self.info = ttk.Label(topo, text=f"{len(self.fotos)} imagem(ns)")
+        self.info.pack(side="left", padx=8)
+        ttk.Button(topo, text="Cancelar", command=self.destroy).pack(side="right")
+        ttk.Button(topo, text="✔ Usar esta", command=self._ok).pack(side="right", padx=6)
+        ttk.Button(topo, text="Outro arquivo...", command=self._outro).pack(side="right")
+
+        meio = ttk.Frame(self)
+        meio.pack(fill="both", expand=True)
+        self.cv = tk.Canvas(meio, highlightthickness=0, bg="#eeeeee")
+        sb = ttk.Scrollbar(meio, command=self.cv.yview)
+        self.cv.configure(yscrollcommand=sb.set)
+        sb.pack(side="right", fill="y")
+        self.cv.pack(side="left", fill="both", expand=True)
+        self.grade = tk.Frame(self.cv, bg="#eeeeee")
+        self.cv.create_window(0, 0, window=self.grade, anchor="nw")
+        self.grade.bind("<Configure>", lambda e: self.cv.configure(scrollregion=self.cv.bbox("all")))
+        self.cv.bind("<Configure>", lambda e: self._arrumar())
+        self.bind("<MouseWheel>", lambda e: self.cv.yview_scroll(-int(e.delta / 120), "units"))
+        self.bind("<Return>", lambda e: self._ok())
+        self.bind("<Escape>", lambda e: self.destroy())
+        self.v_busca.trace_add("write", lambda *a: self._arrumar(forcar=True))
+        self._carregar(0)
+
+        anterior = parent.grab_current()
+        self.transient(parent)
+        self.wait_visibility()
+        self.grab_set()
+        self.wait_window()
+        if anterior and anterior.winfo_exists():
+            anterior.grab_set()
+
+    def _carregar(self, i):
+        """Carrega as miniaturas aos poucos, para a janela não travar."""
+        from PIL import Image, ImageTk
+        for arq, rel in self.fotos[i:i + 10]:
+            try:
+                with Image.open(arq) as im:
+                    im = im.convert("RGBA")
+                    im.thumbnail((self.LADO, self.LADO))
+                    fundo = Image.new("RGB", (self.LADO, self.LADO), "white")
+                    fundo.paste(im, ((self.LADO - im.width) // 2, (self.LADO - im.height) // 2), im)
+                img = ImageTk.PhotoImage(fundo, master=self)
+            except Exception:
+                continue
+            c = tk.Label(self.grade, image=img, compound="top", bg="white", bd=0,
+                         text="\n".join([*rel.parts[-3:-1], rel.stem]), wraplength=self.LADO,
+                         highlightthickness=4, highlightbackground="#eeeeee", cursor="hand2")
+            c.img, c.arq, c.busca = img, arq, chave(str(rel))
+            c.bind("<Button-1>", lambda e, c=c: self._marcar(c))
+            c.bind("<Double-Button-1>", lambda e, c=c: (self._marcar(c), self._ok()))
+            self.cards.append(c)
+        self._arrumar(forcar=True)
+        if i + 10 < len(self.fotos):
+            self._job = self.after(10, self._carregar, i + 10)
+
+    def _arrumar(self, forcar=False):
+        colunas = max(1, self.cv.winfo_width() // (self.LADO + 20))
+        if colunas == self._colunas and not forcar:
+            return
+        self._colunas = colunas
+        termo, n = chave(self.v_busca.get()), 0
+        for c in self.cards:
+            if termo in c.busca:
+                c.grid(row=n // colunas, column=n % colunas, padx=4, pady=4, sticky="n")
+                n += 1
+            else:
+                c.grid_remove()
+
+    def _marcar(self, card):
+        if self.escolhida:
+            self.escolhida.configure(highlightbackground="#eeeeee", bg="white")
+        self.escolhida = card
+        card.configure(highlightbackground="#25a244", bg="#d9f2df")
+
+    def _ok(self):
+        if self.escolhida:
+            self.result = str(self.escolhida.arq)
+            self.destroy()
+
+    def _outro(self):
+        # só fecha a grade; a janela de arquivos é aberta depois, pela tela principal
+        self.outro = True
+        self.destroy()
+
+    def destroy(self):
+        if self._job:
+            self.after_cancel(self._job)
+            self._job = None
+        super().destroy()
+
+
+def escolher_imagem(parent, tema, produto, reserva):
+    """Abre a grade; se não achar as fotos do catálogo, usa a janela de arquivos de antes."""
+    pastas = pastas_para(tema, produto)
+    if pastas:
+        g = GradeImagens(parent, pastas, f"Escolha a imagem - {tema}" + (f" / {produto}" if produto else ""))
+        if not g.outro:
+            return g.result
+    return filedialog.askopenfilename(parent=parent, initialdir=reserva, filetypes=IMG_TYPES,
+                                      title="Escolher imagem")
+
+
 class Catalog:
     def __init__(self, root):
         self.root = Path(root)
@@ -1009,8 +1185,8 @@ class ThemeDialog(tk.Toplevel):
 
     def _pick_cover(self):
         start = self.v_folder.get() or str(self.cat.root)
-        f = filedialog.askopenfilename(initialdir=start, filetypes=IMG_TYPES,
-                                       title="Imagem do card principal")
+        nome = self.v_name.get().strip() or Path(start).name
+        f = escolher_imagem(self, nome, None, start)
         if f:
             self.v_cover.set(f)
 
@@ -1243,8 +1419,9 @@ class App(tk.Tk):
         t, sel = self.current(), self.tv.selection()
         if not t or not sel:
             return
-        f = filedialog.askopenfilename(initialdir=self.cat.theme_folder(t),
-                                       filetypes=IMG_TYPES, title="Imagem do card do subtema")
+        page = self.cat.theme_folder(t) / sel[0]
+        # o título (com acentos) e o nome do arquivo servem para achar a pasta do produto
+        f = escolher_imagem(self, t["name"], page.stem, self.cat.theme_folder(t))
         if f:
             capas = self.cat.theme_folder(t) / ASSETS
             if Path(f).resolve().parent == capas.resolve():
@@ -1254,6 +1431,9 @@ class App(tk.Tk):
             t.setdefault("subimgs", {})[sel[0]] = self.cat.rel(dest)
             self.cat.save()
             self.refresh_subs()
+            if self.tv.exists(sel[0]):
+                self.tv.selection_set(sel[0])
+                self.tv.see(sel[0])
 
     def edit_sub_keywords(self):
         t, sel = self.current(), self.tv.selection()

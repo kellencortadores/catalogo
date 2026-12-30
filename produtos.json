@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:09:03",
+ "atualizado": "2026-12-29T20:59:02",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -3709,6 +3709,105 @@
    ]
   },
   {
+   "titulo": "Bola de Natal",
+   "tema": "Natal",
+   "url": "Natal/bola_de_natal.html",
+   "imagem": "Natal/previa/bola-de-natal-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bola de Natal (Mod.1) 10cm",
+     "modelo": "Bola de Natal (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.1) 5cm",
+     "modelo": "Bola de Natal (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.1) 6cm",
+     "modelo": "Bola de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.1) 7cm",
+     "modelo": "Bola de Natal (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.1) 8cm",
+     "modelo": "Bola de Natal (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.2) 6cm",
+     "modelo": "Bola de Natal (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.2) 7cm",
+     "modelo": "Bola de Natal (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.2) 8cm",
+     "modelo": "Bola de Natal (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.3) 8cm",
+     "modelo": "Bola de Natal (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.4) 6cm",
+     "modelo": "Bola de Natal (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.4) 7cm",
+     "modelo": "Bola de Natal (Mod.4)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.4) 8cm",
+     "modelo": "Bola de Natal (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.5) 8cm",
+     "modelo": "Bola de Natal (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.6) 8cm",
+     "modelo": "Bola de Natal (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 90.0
+    },
+    {
+     "nome": "Bola de Natal (Mod.7)",
+     "modelo": "Bola de Natal (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    }
+   ]
+  },
+  {
    "titulo": "Boneco de Gengibre",
    "tema": "Natal",
    "url": "Natal/boneco_de_gengibre.html",
@@ -6009,6 +6108,1494 @@
      "modelo": "Medalha Milagrosa de Nossa Senhora das Graças (Mod.1)",
      "tamanho": "9cm",
      "preco": 32.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases de Agradecimento",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_de_agradecimento.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-de-agradecimento-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Com carinho (Mod.1) 5cm",
+     "modelo": "Com carinho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Com carinho (Mod.1) 6cm",
+     "modelo": "Com carinho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.1) 5cm",
+     "modelo": "Gratidão (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão (Mod.1) 6cm",
+     "modelo": "Gratidão (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.1) 7cm",
+     "modelo": "Gratidão (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Gratidão (Mod.1) 8cm",
+     "modelo": "Gratidão (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Gratidão (Mod.2) 6cm",
+     "modelo": "Gratidão (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.3) 6cm",
+     "modelo": "Gratidão (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.4) 5cm",
+     "modelo": "Gratidão (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão (Mod.4) 6cm",
+     "modelo": "Gratidão (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.5) 5cm",
+     "modelo": "Gratidão (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão (Mod.5) 6cm",
+     "modelo": "Gratidão (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão (Mod.5) 7cm",
+     "modelo": "Gratidão (Mod.5)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Gratidão por fazer parte deste momento (Mod.1) 6cm",
+     "modelo": "Gratidão por fazer parte deste momento (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão por você me escolher (Mod.1) 5,5cm",
+     "modelo": "Gratidão por você me escolher (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.1) 5cm",
+     "modelo": "Gratidão ter você como cliente (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.1) 6cm",
+     "modelo": "Gratidão ter você como cliente (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.2) 5cm",
+     "modelo": "Gratidão ter você como cliente (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.2) 6cm",
+     "modelo": "Gratidão ter você como cliente (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.2) 7cm",
+     "modelo": "Gratidão ter você como cliente (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.3) 6cm",
+     "modelo": "Gratidão ter você como cliente (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.4) 5cm",
+     "modelo": "Gratidão ter você como cliente (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.4) 6cm",
+     "modelo": "Gratidão ter você como cliente (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você como cliente (Mod.5) 5cm",
+     "modelo": "Gratidão ter você como cliente (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão ter você como paciente (Mod.1) 6cm",
+     "modelo": "Gratidão ter você como paciente (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você em nossa equipe (Mod.1) 5cm",
+     "modelo": "Gratidão ter você em nossa equipe (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Gratidão ter você em nossa equipe (Mod.1) 6cm",
+     "modelo": "Gratidão ter você em nossa equipe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Gratidão ter você em nossa equipe (Mod.1) 7cm",
+     "modelo": "Gratidão ter você em nossa equipe (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Gratidão é a memória do coração (Mod.1) 6cm",
+     "modelo": "Gratidão é a memória do coração (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Obrigada (Mod.1) 6cm",
+     "modelo": "Obrigada (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Obrigada pela Presença (Mod.1) 6cm",
+     "modelo": "Obrigada pela Presença (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Obrigada por fazer parte deste sonho (Mod.1) 6,5cm",
+     "modelo": "Obrigada por fazer parte deste sonho (Mod.1)",
+     "tamanho": "6,5cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Obrigada por fazer parte deste sonho (Mod.1) 8cm",
+     "modelo": "Obrigada por fazer parte deste sonho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Obrigada por fazerem parte da nossa história (Mod.1) 7cm",
+     "modelo": "Obrigada por fazerem parte da nossa história (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Obrigada por tudo (Mod.1) 5cm",
+     "modelo": "Obrigada por tudo (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Obrigada por tudo (Mod.1) 6cm",
+     "modelo": "Obrigada por tudo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Obrigado pela Presença (Mod.1) 6cm",
+     "modelo": "Obrigado pela Presença (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Sou grato (Mod.1) 6cm",
+     "modelo": "Sou grato (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Sou grato (Mod.1) 8cm",
+     "modelo": "Sou grato (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Um mimo pra você (Mod.1) 5cm",
+     "modelo": "Um mimo pra você (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Um mimo pra você (Mod.1) 6cm",
+     "modelo": "Um mimo pra você (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Você faz parte DESSA história (Mod.1) 6cm",
+     "modelo": "Você faz parte DESSA história (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases de Amor",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_de_amor.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-de-amor-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Amei nossa parceria (Mod.1) 7cm",
+     "modelo": "Amei nossa parceria (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Amo você (Mod.1) 6cm",
+     "modelo": "Amo você (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Com carinho (Mod.1) 5cm",
+     "modelo": "Com carinho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Eu amo livros (Mod.1) 6cm",
+     "modelo": "Eu amo livros (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Eu amo livros (Mod.1) 8cm",
+     "modelo": "Eu amo livros (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Feito com Amor (Mod.1) 4cm",
+     "modelo": "Feito com Amor (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Feito com Amor (Mod.2) 6cm",
+     "modelo": "Feito com Amor (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Feito pra você (Mod.1) 6cm",
+     "modelo": "Feito pra você (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Frases de Amor com Arabescos (Mod.1) 6cm",
+     "modelo": "Frases de Amor com Arabescos (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Levarei você no meu coração (Mod.1) 6,5cm",
+     "modelo": "Levarei você no meu coração (Mod.1)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    },
+    {
+     "nome": "Muito amor envolvido (Mod.1) 5cm",
+     "modelo": "Muito amor envolvido (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Paz, Gratidão, Saúde e Amor - Corações (Mod.1) 6cm",
+     "modelo": "Paz, Gratidão, Saúde e Amor - Corações (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Te Amo (Mod.1) 6cm",
+     "modelo": "Te Amo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Te Amo (Mod.2) 4cm",
+     "modelo": "Te Amo (Mod.2)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Te Amo muito (Mod.1) 7cm",
+     "modelo": "Te Amo muito (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Te Amo, Felicidade e Amor - Quadradinhos (Mod.1) 5cm",
+     "modelo": "Te Amo, Felicidade e Amor - Quadradinhos (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 36.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases de Boas Festas",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_de_boas_festas.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-de-boas-festas-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Boas Festas (Mod.1) 5cm",
+     "modelo": "Boas Festas (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases de Parabéns",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_de_parabens.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-de-parabens-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Leitor Nota 10 (Mod.1) 5cm",
+     "modelo": "Leitor Nota 10 (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Parabéns pelo seu dia (Mod.1) 5cm",
+     "modelo": "Parabéns pelo seu dia (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Parabéns pelo seu dia (Mod.1) 6cm",
+     "modelo": "Parabéns pelo seu dia (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Parabéns pelo seu dia (Mod.1) 7cm",
+     "modelo": "Parabéns pelo seu dia (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Parabéns pelo seu dia (Mod.2) 5cm",
+     "modelo": "Parabéns pelo seu dia (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Parabéns pelo seu dia (Mod.2) 6cm",
+     "modelo": "Parabéns pelo seu dia (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases Divertidas",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_divertidas.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-divertidas-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cheguei (Mod.1) 5cm",
+     "modelo": "Cheguei (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Aline Ribeiro 6cm",
+     "modelo": "Aline Ribeiro",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Promovida(o) à irmã(o) mais velha(o) (Mod.1) 6cm",
+     "modelo": "Promovida o à irmã o mais velha o (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases Motivacionais",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_motivacionais.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-motivacionais-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "A sua essência é que te faz única (Mod.1) 8cm",
+     "modelo": "A sua essência é que te faz única (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Essa chuva vai passar (Mod.1) 7cm",
+     "modelo": "Essa chuva vai passar (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Seja a melhor versão de você mesma (Mod.1) 8cm",
+     "modelo": "Seja a melhor versão de você mesma (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Seja forte e corajosa (Mod.1) 7cm",
+     "modelo": "Seja forte e corajosa (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Seja forte e corajoso (Mod.1) 8cm",
+     "modelo": "Seja forte e corajoso (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Seja forte e corajoso (Mod.2) 7cm",
+     "modelo": "Seja forte e corajoso (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Sejam fortes e determinados (Mod.1) 9cm",
+     "modelo": "Sejam fortes e determinados (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Sua presença fez toda diferença (Mod.1) 6cm",
+     "modelo": "Sua presença fez toda diferença (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Sua presença fez toda diferença (Mod.1) 8cm",
+     "modelo": "Sua presença fez toda diferença (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Sua presença fez toda diferença (Mod.2) 5cm",
+     "modelo": "Sua presença fez toda diferença (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Sua vida vale muito (Mod.1) 7cm",
+     "modelo": "Sua vida vale muito (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Sua vida vale muito (Mod.2) 7cm",
+     "modelo": "Sua vida vale muito (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Sua vida vale muito (Mod.3) 6cm",
+     "modelo": "Sua vida vale muito (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Tudo o que fizerem, façam de todo o coração (Mod.1) 5cm",
+     "modelo": "Tudo o que fizerem, façam de todo o coração (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Você faz parte da nossa história (Mod.1) 6cm",
+     "modelo": "Você faz parte da nossa história (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Você faz parte da nossa história (Mod.2) 7cm",
+     "modelo": "Você faz parte da nossa história (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Você irá conseguir (Mod.1) 5cm",
+     "modelo": "Você irá conseguir (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Você é especial (Mod.1) 5cm",
+     "modelo": "Você é especial (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Você é especial (Mod.1) 6cm",
+     "modelo": "Você é especial (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Você é especial (Mod.1) 7cm",
+     "modelo": "Você é especial (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Você é especial (Mod.2) 6cm",
+     "modelo": "Você é especial (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Você é Incrível (Mod.1) 6,5cm",
+     "modelo": "Você é Incrível (Mod.1)",
+     "tamanho": "6,5cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Você é Incrível (Mod.2) 6cm",
+     "modelo": "Você é Incrível (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Você é muito especial (Mod.1) 7cm",
+     "modelo": "Você é muito especial (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Você é uma ideia linda de Deus (Mod.1) 8cm",
+     "modelo": "Você é uma ideia linda de Deus (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Você é única (Mod.1) 6cm",
+     "modelo": "Você é única (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases para Recepção",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_para_recepcao.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-para-recepcao-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Amei que você veio! (Mod.1) 6cm",
+     "modelo": "Amei que você veio! (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Amei que você veio! (Mod.1) 7cm",
+     "modelo": "Amei que você veio! (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Bom dia (Mod.1) 5cm",
+     "modelo": "Bom dia (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Bom dia (Mod.2) 5cm",
+     "modelo": "Bom dia (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Bom dia (Mod.3) 6cm",
+     "modelo": "Bom dia (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Lar Doce Lar (Mod.1) 6cm",
+     "modelo": "Lar Doce Lar (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Lar Doce Lar (Mod.1) 8cm",
+     "modelo": "Lar Doce Lar (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Que bom que você veio (Mod.1) 7cm",
+     "modelo": "Que bom que você veio (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Que bom que você veio (Mod.2) 7cm",
+     "modelo": "Que bom que você veio (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Seja Bem Vindo (Mod.1) 7cm",
+     "modelo": "Seja Bem Vindo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Seja Bem Vindo (Mod.2) 6cm",
+     "modelo": "Seja Bem Vindo (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Seja Bem Vindo (Mod.2) 7cm",
+     "modelo": "Seja Bem Vindo (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Seja Bem Vindo (Mod.3) 6cm",
+     "modelo": "Seja Bem Vindo (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Vejo Flores em Você (Mod.1) 5cm",
+     "modelo": "Vejo Flores em Você (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frases Religiosas",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/frases_religiosas.html",
+   "imagem": "Tags%20-%20Gerais/previa/frases-religiosas-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Amigos são uma ideia genial de Deus (Mod.1) 6cm",
+     "modelo": "Amigos são uma ideia genial de Deus (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Com Jesus no coração (Mod.1) 6cm",
+     "modelo": "Com Jesus no coração (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Descansa no Senhor (Mod.1) 6cm",
+     "modelo": "Descansa no Senhor (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Deus Nunca Falha (Mod.1) 7cm",
+     "modelo": "Deus Nunca Falha (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Deus pode tudo (Mod.1) 6cm",
+     "modelo": "Deus pode tudo (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Foi por você - Versão Amigo (Mod.1) 7cm",
+     "modelo": "Foi por você - Versão Amigo (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Fé (Mod.1) 6cm",
+     "modelo": "Fé (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Guarda teu coração (Mod.1) 7cm",
+     "modelo": "Guarda teu coração (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Jesus está vivo em nossos corações (Mod.1) 6cm",
+     "modelo": "Jesus está vivo em nossos corações (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Jesus te ama (Mod.1) 6cm",
+     "modelo": "Jesus te ama (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Muitas bençãos pra você (Mod.1) 5cm",
+     "modelo": "Muitas bençãos pra você (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Muitas bençãos pra você (Mod.1) 7cm",
+     "modelo": "Muitas bençãos pra você (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Nunca te deixarei, Jamais te abandonarei (Mod.1) 8cm",
+     "modelo": "Nunca te deixarei, Jamais te abandonarei (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "O Senhor é o meu Pastor. Nada me faltará (Mod.1) 6cm",
+     "modelo": "O Senhor é o meu Pastor. Nada me faltará (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Tags Retangulares",
+   "tema": "Tags - Gerais",
+   "url": "Tags%20-%20Gerais/tags_retangulares.html",
+   "imagem": "Tags%20-%20Gerais/previa/tags-retangulares-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Tags Retangulares (Mod.1) 6cm",
+     "modelo": "Tags Retangulares (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Tags Retangulares (Mod.1) 8cm",
+     "modelo": "Tags Retangulares (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 85.0
+    },
+    {
+     "nome": "Tags Retangulares (Mod.2) 8cm",
+     "modelo": "Tags Retangulares (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 85.0
+    },
+    {
+     "nome": "Tags Retangulares (Mod.3) 7cm",
+     "modelo": "Tags Retangulares (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 60.0
+    }
+   ]
+  },
+  {
+   "titulo": "Coração",
+   "tema": "Molduras",
+   "url": "Molduras/coracao.html",
+   "imagem": "Molduras/previa/coracao-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Coração (Mod.1) 10cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Coração (Mod.1) 12cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Coração (Mod.1) 13cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "13cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coração (Mod.1) 3cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "3cm",
+     "preco": 7.0
+    },
+    {
+     "nome": "Coração (Mod.1) 4cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Coração (Mod.1) 5cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coração (Mod.1) 6cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coração (Mod.1) 7cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coração (Mod.1) 8cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coração (Mod.1) 9cm",
+     "modelo": "Coração (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coração (Mod.2) 4cm",
+     "modelo": "Coração (Mod.2)",
+     "tamanho": "4cm",
+     "preco": 8.0
+    },
+    {
+     "nome": "Coração (Mod.2) 6cm",
+     "modelo": "Coração (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coração (Mod.2) 9cm",
+     "modelo": "Coração (Mod.2)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coração (Mod.3) 4cm",
+     "modelo": "Coração (Mod.3)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Coração (Mod.3) 5cm",
+     "modelo": "Coração (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coração (Mod.3) 6cm",
+     "modelo": "Coração (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coração (Mod.5) 5cm",
+     "modelo": "Coração (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Coração (Mod.5) 6cm",
+     "modelo": "Coração (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coração (Mod.5) 7cm",
+     "modelo": "Coração (Mod.5)",
+     "tamanho": "7cm",
+     "preco": 11.0
+    },
+    {
+     "nome": "Coração (Mod.5) 8cm",
+     "modelo": "Coração (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coração (Mod.6) 9cm",
+     "modelo": "Coração (Mod.6)",
+     "tamanho": "9cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Coração (Mod.7) 6cm",
+     "modelo": "Coração (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coração (Mod.7) 8cm",
+     "modelo": "Coração (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Coração (Mod.7) 9cm",
+     "modelo": "Coração (Mod.7)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coração com Babado (Mod.1) 6cm",
+     "modelo": "Coração com Babado (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Coração com Babado (Mod.1) 9cm",
+     "modelo": "Coração com Babado (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Coração com vários corações (Mod.1) 6cm",
+     "modelo": "Coração com vários corações (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coração com vários corações (Mod.1) 7cm",
+     "modelo": "Coração com vários corações (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coração Vazado (Mod.1) 15cm",
+     "modelo": "Coração Vazado (Mod.1)",
+     "tamanho": "15cm",
+     "preco": 50.0
+    }
+   ]
+  },
+  {
+   "titulo": "Academia",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/academia.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/academia-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Halter (Mod.1) 4cm",
+     "modelo": "Halter (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Kettlebell (Mod.1) 4cm",
+     "modelo": "Kettlebell (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Luva de Academia (Mod.1) 4cm",
+     "modelo": "Luva de Academia (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    }
+   ]
+  },
+  {
+   "titulo": "Afro - Cabelo",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/afro_cabelo.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/afro-cabelo-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Afro - Cabelo (Mod.1) 8cm",
+     "modelo": "Afro - Cabelo (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 30.0
+    }
+   ]
+  },
+  {
+   "titulo": "Blusa",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/blusa.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/blusa-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Blusa (Mod.1) 8cm",
+     "modelo": "Blusa (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Blusa (Mod.1) 9cm",
+     "modelo": "Blusa (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Blusa (Mod.2) 5cm",
+     "modelo": "Blusa (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Boca",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/boca.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/boca-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Boca (Mod.1) 5cm",
+     "modelo": "Boca (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Boca (Mod.1) 6cm",
+     "modelo": "Boca (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boca (Mod.1) 8cm",
+     "modelo": "Boca (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Boca (Mod.2) 5cm",
+     "modelo": "Boca (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boca (Mod.3) 5cm",
+     "modelo": "Boca (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boca (Mod.4) 6cm",
+     "modelo": "Boca (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Boca (Mod.5) 5cm",
+     "modelo": "Boca (Mod.5)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Boca (Mod.5) 6cm",
+     "modelo": "Boca (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Boca no Palito (Mod.1) 9cm",
+     "modelo": "Boca no Palito (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 25.0
+    }
+   ]
+  },
+  {
+   "titulo": "Botox",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/botox.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/botox-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Frasco Botox (Mod.1) 5cm",
+     "modelo": "Frasco Botox (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Frasco Botox (Mod.1) 6cm",
+     "modelo": "Frasco Botox (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Frasco Botox (Mod.2) 5cm",
+     "modelo": "Frasco Botox (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Kit Botox (Mod.1) 5cm",
+     "modelo": "Kit Botox (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 64.0
+    },
+    {
+     "nome": "Kit Botox (Mod.2) 6cm",
+     "modelo": "Kit Botox (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    }
+   ]
+  },
+  {
+   "titulo": "Cílio",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/cilio.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/cilio-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Cílios (Mod.1) 4cm",
+     "modelo": "Cílios (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Cílios (Mod.2) 6cm",
+     "modelo": "Cílios (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ]
+  },
+  {
+   "titulo": "Espartilho",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/espartilho.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/espartilho-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Espartilho (Mod.1) 6cm",
+     "modelo": "Espartilho (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Espartilho (Mod.2) 7cm",
+     "modelo": "Espartilho (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ]
+  },
+  {
+   "titulo": "Frasco Botox",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/frasco_botox.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/frasco-botox-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Frasco Botox (Mod.1) 5cm",
+     "modelo": "Frasco Botox (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Frasco Botox (Mod.1) 6cm",
+     "modelo": "Frasco Botox (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Frasco Botox (Mod.2) 5cm",
+     "modelo": "Frasco Botox (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Kit Botox",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/kit_botox.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/kit-botox-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Botox (Mod.1) 5cm",
+     "modelo": "Kit Botox (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 64.0
+    },
+    {
+     "nome": "Kit Botox (Mod.2)",
+     "modelo": "Kit Botox (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    }
+   ]
+  },
+  {
+   "titulo": "Lingerie",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/lingerie.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/lingerie-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Lingerie (Mod.1) 6cm",
+     "modelo": "Lingerie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Calcinha e Sutiã (Mod.1) 6cm",
+     "modelo": "Calcinha e Sutiã (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 32.0
+    }
+   ]
+  },
+  {
+   "titulo": "Óculos",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/oculos.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/oculos-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Óculos (Mod.1) 5cm",
+     "modelo": "Óculos (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Óculos (Mod.1) 8cm",
+     "modelo": "Óculos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Óculos (Mod.2) 5cm",
+     "modelo": "Óculos (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Óculos (Mod.3) 3cm",
+     "modelo": "Óculos (Mod.3)",
+     "tamanho": "3cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Óculos (Mod.3) 5cm",
+     "modelo": "Óculos (Mod.3)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Rosto",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/rosto.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/rosto-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Rosto - Salão de Beleza (Mod.1) 5cm",
+     "modelo": "Rosto - Salão de Beleza (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ]
+  },
+  {
+   "titulo": "Salão de Beleza",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/salao_de_beleza.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/salao-de-beleza-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Salão de Beleza (Mod.1) 4cm",
+     "modelo": "Salão de Beleza (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Salão de Beleza (Mod.1) 6cm",
+     "modelo": "Salão de Beleza (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Salão de Beleza (Mod.2) 5cm",
+     "modelo": "Salão de Beleza (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 60.0
+    }
+   ]
+  },
+  {
+   "titulo": "Spa",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/spa.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/spa-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Spa (Mod.1) 6cm",
+     "modelo": "Spa (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 35.0
+    }
+   ]
+  },
+  {
+   "titulo": "Vestido",
+   "tema": "Beleza e Moda Feminina",
+   "url": "Beleza%20e%20Moda%20Feminina/vestido.html",
+   "imagem": "Beleza%20e%20Moda%20Feminina/previa/vestido-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Vestido (Mod.1) 8cm",
+     "modelo": "Vestido (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Vestido (Mod.2) 8cm",
+     "modelo": "Vestido (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Vestido (Mod.3) 6cm",
+     "modelo": "Vestido (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Vestido (Mod.3) 7cm",
+     "modelo": "Vestido (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Vestido (Mod.3) 8cm",
+     "modelo": "Vestido (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Vestido (Mod.4) 10cm",
+     "modelo": "Vestido (Mod.4)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Vestido (Mod.4) 12cm",
+     "modelo": "Vestido (Mod.4)",
+     "tamanho": "12cm",
+     "preco": 17.0
+    },
+    {
+     "nome": "Vestido (Mod.4) 6cm",
+     "modelo": "Vestido (Mod.4)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    }
+   ]
+  },
+  {
+   "titulo": "Alianças",
+   "tema": "Casamento",
+   "url": "Casamento/aliancas.html",
+   "imagem": "Casamento/previa/aliancas-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Alianças (Mod.1) 5cm",
+     "modelo": "Alianças (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Alianças (Mod.1) 6cm",
+     "modelo": "Alianças (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Alianças (Mod.2) 6cm",
+     "modelo": "Alianças (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Alianças (Mod.3) 6cm",
+     "modelo": "Alianças (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
     }
    ]
   }
