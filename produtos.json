@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T12:57:13",
+ "atualizado": "2026-12-31T00:54:57",
  "produtos": [
   {
    "titulo": "Carrinhos de Páscoa",
@@ -3142,6 +3142,703 @@
    ]
   },
   {
+   "titulo": "A Casa Mágica da Gabby",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/a_casa_magica_da_gabby.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/a-casa-magica-da-gabby-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Gabby (Mod.1) 7cm",
+     "modelo": "Gabby (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Gabby (Mod.1) 7cm"
+   ]
+  },
+  {
+   "titulo": "Alice no País das Maravilhas",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/alice_no_pais_das_maravilhas.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/alice-no-pais-das-maravilhas-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Alice (Mod.1) 5cm",
+     "modelo": "Alice (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Alice (Mod.1) 6cm",
+     "modelo": "Alice (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Alice (Mod.1) 8cm",
+     "modelo": "Alice (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Alice (Mod.3) 8cm",
+     "modelo": "Alice (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Chapeleiro Louco (Mod.1) 8cm",
+     "modelo": "Chapeleiro Louco (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Chave - Alice no País das Maravilhas (Mod.1) 5cm",
+     "modelo": "Chave - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Chave - Alice no País das Maravilhas (Mod.1) 7cm",
+     "modelo": "Chave - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Coelho Branco - Alice no País das Maravilhas (Mod.1) 5cm",
+     "modelo": "Coelho Branco - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Coelho Branco - Alice no País das Maravilhas (Mod.1) 6cm",
+     "modelo": "Coelho Branco - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Coelho Branco - Alice no País das Maravilhas (Mod.2) 8cm",
+     "modelo": "Coelho Branco - Alice no País das Maravilhas (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Fechadura - Alice no País das Maravilhas (Mod.1) 7cm",
+     "modelo": "Fechadura - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Gato de Cheshire (Mod.1) 9cm",
+     "modelo": "Gato de Cheshire (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Vestido da Alice (Mod.1) 9cm",
+     "modelo": "Vestido da Alice (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Às de Copas - Alice no País das Maravilhas (Mod.1) 7cm",
+     "modelo": "Às de Copas - Alice no País das Maravilhas (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Alice (Mod.1) 5cm",
+    "Alice (Mod.1) 6cm",
+    "Alice (Mod.1) 8cm",
+    "Alice (Mod.3) 8cm",
+    "Chapeleiro Louco (Mod.1) 8cm",
+    "Chave - Alice no País das Maravilhas (Mod.1) 5cm",
+    "Chave - Alice no País das Maravilhas (Mod.1) 7cm",
+    "Coelho Branco - Alice no País das Maravilhas (Mod.1) 5cm",
+    "Coelho Branco - Alice no País das Maravilhas (Mod.1) 6cm",
+    "Coelho Branco - Alice no País das Maravilhas (Mod.2) 8cm",
+    "Fechadura - Alice no País das Maravilhas (Mod.1) 7cm",
+    "Gato de Cheshire (Mod.1) 9cm",
+    "Vestido da Alice (Mod.1) 9cm",
+    "Às de Copas - Alice no País das Maravilhas (Mod.1) 7cm"
+   ]
+  },
+  {
+   "titulo": "Alladin e Jasmine",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/alladin_e_jasmine.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/alladin-e-jasmine-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Alladin e Jasmine (Mod.1) 8cm",
+     "modelo": "Alladin e Jasmine (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Alladin e Jasmine (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Avengers",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/avengers.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/avengers-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Avengers - Escudo do Capitão América (Mod.1) 5cm",
+     "modelo": "Avengers - Escudo do Capitão América (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Homem Aranha (Mod.1) 10cm",
+     "modelo": "Homem Aranha (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Homem Aranha (Mod.1) 8cm",
+     "modelo": "Homem Aranha (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Hulk (Mod.1) 6cm",
+     "modelo": "Hulk (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Hulk (Mod.1) 8cm",
+     "modelo": "Hulk (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Máscara do Homem Aranha (Mod.1) 4cm",
+     "modelo": "Máscara do Homem Aranha (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Máscara do Homem Aranha (Mod.1) 6cm",
+     "modelo": "Máscara do Homem Aranha (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Máscara do Homem Aranha (Mod.1) 8cm",
+     "modelo": "Máscara do Homem Aranha (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Máscara do Homem de Ferro (Mod.1) 6cm",
+     "modelo": "Máscara do Homem de Ferro (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Máscara do Homem de Ferro (Mod.1) 8cm",
+     "modelo": "Máscara do Homem de Ferro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pantera Negra (Garra) (Mod.1) 5cm",
+     "modelo": "Pantera Negra Garra (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pantera Negra (Máscara) (Mod.1) 5cm",
+     "modelo": "Pantera Negra Máscara (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Wakanda para sempre (Mod.1) 6cm",
+     "modelo": "Wakanda para sempre (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Kit Homem Aranha (Mod.1) 5cm",
+     "modelo": "Kit Homem Aranha (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 35.0
+    }
+   ],
+   "modelos": [
+    "Avengers - Escudo do Capitão América (Mod.1) 5cm",
+    "Homem Aranha (Mod.1) 10cm",
+    "Homem Aranha (Mod.1) 8cm",
+    "Hulk (Mod.1) 6cm",
+    "Hulk (Mod.1) 8cm",
+    "Máscara do Homem Aranha (Mod.1) 4cm",
+    "Máscara do Homem Aranha (Mod.1) 6cm",
+    "Máscara do Homem Aranha (Mod.1) 8cm",
+    "Máscara do Homem de Ferro (Mod.1) 6cm",
+    "Máscara do Homem de Ferro (Mod.1) 8cm",
+    "Pantera Negra (Garra) (Mod.1) 5cm",
+    "Pantera Negra (Máscara) (Mod.1) 5cm",
+    "Wakanda para sempre (Mod.1) 6cm",
+    "Kit Homem Aranha (Mod.1) 5cm"
+   ]
+  },
+  {
+   "titulo": "Baby Shark",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/baby_shark.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/baby-shark-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Baby Shark (Mod.1) 6cm",
+     "modelo": "Baby Shark (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 74.0
+    },
+    {
+     "nome": "Baby Shark (Mod.2) 10cm",
+     "modelo": "Baby Shark (Mod.2)",
+     "tamanho": "10cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Baby Shark (Mod.2) 7cm",
+     "modelo": "Baby Shark (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Baby Shark (Mod.2) 8cm",
+     "modelo": "Baby Shark (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Baby Shark (Mod.3) 7cm",
+     "modelo": "Baby Shark (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Baby Shark (Mod.3) 8cm",
+     "modelo": "Baby Shark (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Baby Shark (Mod.1) 6cm",
+    "Baby Shark (Mod.2) 10cm",
+    "Baby Shark (Mod.2) 7cm",
+    "Baby Shark (Mod.2) 8cm",
+    "Baby Shark (Mod.3) 7cm",
+    "Baby Shark (Mod.3) 8cm"
+   ]
+  },
+  {
+   "titulo": "Bluey",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/bluey.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/bluey-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bluey (Mod.1) 6cm",
+     "modelo": "Bluey (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bluey (Mod.1) 7cm",
+     "modelo": "Bluey (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Bluey (Mod.2) 6cm",
+     "modelo": "Bluey (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Bluey (Mod.2) 7cm",
+     "modelo": "Bluey (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Bluey (Mod.1) 6cm",
+    "Bluey (Mod.1) 7cm",
+    "Bluey (Mod.2) 6cm",
+    "Bluey (Mod.2) 7cm"
+   ]
+  },
+  {
+   "titulo": "Bobbie Goods",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/bobbie_goods.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/bobbie-goods-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bobbie Goods (Mod.1) 5cm",
+     "modelo": "Bobbie Goods (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Bobbie Goods (Mod.2) 7cm",
+     "modelo": "Bobbie Goods (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Bobbie Goods (Mod.2) 8cm",
+     "modelo": "Bobbie Goods (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Cabeça Bob Bobbie Goods (Mod.1) 5cm",
+     "modelo": "Cabeça Bob Bobbie Goods (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Cabeça Bob Bobbie Goods (Mod.2) 6,5cm",
+     "modelo": "Cabeça Bob Bobbie Goods (Mod.2)",
+     "tamanho": "6,5cm",
+     "preco": 21.0
+    }
+   ],
+   "modelos": [
+    "Bobbie Goods (Mod.1) 5cm",
+    "Bobbie Goods (Mod.2) 7cm",
+    "Bobbie Goods (Mod.2) 8cm",
+    "Cabeça Bob Bobbie Goods (Mod.1) 5cm",
+    "Cabeça Bob Bobbie Goods (Mod.2) 6,5cm"
+   ]
+  },
+  {
+   "titulo": "Bolos Fofos",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/bolos_fofos.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/bolos-fofos-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bolos Fofos (Mod.1) 5,5cm",
+     "modelo": "Bolos Fofos (Mod.1)",
+     "tamanho": "5,5cm",
+     "preco": 70.0
+    }
+   ],
+   "modelos": [
+    "Bolos Fofos (Mod.1) 5,5cm"
+   ]
+  },
+  {
+   "titulo": "Carros - MacQueen",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/carros_macqueen.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/carros-macqueen-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Carros - MacQueen (Mod.1) 5cm",
+     "modelo": "Carros - MacQueen (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 34.0
+    },
+    {
+     "nome": "Carros - MacQueen (Mod.1) 6cm",
+     "modelo": "Carros - MacQueen (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 38.0
+    },
+    {
+     "nome": "Carros - MacQueen (Mod.1) 9cm",
+     "modelo": "Carros - MacQueen (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Carros - MacQueen (Mod.2) 6cm",
+     "modelo": "Carros - MacQueen (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Carros - MacQueen (Mod.2) 7cm",
+     "modelo": "Carros - MacQueen (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Carros - MacQueen - Relâmpago (Mod.1) 5cm",
+     "modelo": "Carros - MacQueen - Relâmpago (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Carros - MacQueen - Relâmpago (Mod.1) 6cm",
+     "modelo": "Carros - MacQueen - Relâmpago (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Carros - MacQueen - Roda (Mod.1) 5cm",
+     "modelo": "Carros - MacQueen - Roda (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ],
+   "modelos": [
+    "Carros - MacQueen (Mod.1) 5cm",
+    "Carros - MacQueen (Mod.1) 6cm",
+    "Carros - MacQueen (Mod.1) 9cm",
+    "Carros - MacQueen (Mod.2) 6cm",
+    "Carros - MacQueen (Mod.2) 7cm",
+    "Carros - MacQueen - Relâmpago (Mod.1) 5cm",
+    "Carros - MacQueen - Relâmpago (Mod.1) 6cm",
+    "Carros - MacQueen - Roda (Mod.1) 5cm"
+   ]
+  },
+  {
+   "titulo": "Chapeuzinho Vermelho",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/chapeuzinho_vermelho.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/chapeuzinho-vermelho-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Chapeuzinho Vermelho (Mod.1) 8cm",
+     "modelo": "Chapeuzinho Vermelho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Kit Chapeuzinho Vermelho (Mod.1) 5cm",
+     "modelo": "Kit Chapeuzinho Vermelho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 54.0
+    },
+    {
+     "nome": "Lobo Mau (Mod.1) 8cm",
+     "modelo": "Lobo Mau (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Chapeuzinho Vermelho (Mod.1) 8cm",
+    "Kit Chapeuzinho Vermelho (Mod.1) 5cm",
+    "Lobo Mau (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "DC Comics",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/dc_comics.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/dc-comics-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Emblema do Batman (Mod.1) 5cm",
+     "modelo": "Emblema do Batman (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Mulher Maravilha (Mod.1) 10cm",
+     "modelo": "Mulher Maravilha (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mulher Maravilha - Corpete (Mod.1) 6cm",
+     "modelo": "Mulher Maravilha - Corpete (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mulher Maravilha - Corpete (Mod.1) 8cm",
+     "modelo": "Mulher Maravilha - Corpete (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Máscara do Batman (Mod.1) 8cm",
+     "modelo": "Máscara do Batman (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "SuperMan (Mod.1) 6cm",
+     "modelo": "SuperMan (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ],
+   "modelos": [
+    "Emblema do Batman (Mod.1) 5cm",
+    "Mulher Maravilha (Mod.1) 10cm",
+    "Mulher Maravilha - Corpete (Mod.1) 6cm",
+    "Mulher Maravilha - Corpete (Mod.1) 8cm",
+    "Máscara do Batman (Mod.1) 8cm",
+    "SuperMan (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Divertidamente",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/divertidamente.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/divertidamente-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Divertidamente (Mod.1) 5cm",
+     "modelo": "Divertidamente (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 50.0
+    },
+    {
+     "nome": "Divertidamente (Mod.1) 8cm",
+     "modelo": "Divertidamente (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 100.0
+    }
+   ],
+   "modelos": [
+    "Divertidamente (Mod.1) 5cm",
+    "Divertidamente (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Encanto",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/encanto.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/encanto-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Mirabel (Mod.1) 6cm",
+     "modelo": "Mirabel (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mirabel (Mod.1) 8cm",
+     "modelo": "Mirabel (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Mirabel (Mod.1) 6cm",
+    "Mirabel (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Frozen",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/frozen.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/frozen-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Frozen (Mod.1)",
+     "modelo": "Frozen (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 54.0
+    },
+    {
+     "nome": "Frozen (Mod.1)",
+     "modelo": "Frozen (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Frozen (Mod.2) 6cm",
+     "modelo": "Frozen (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    }
+   ],
+   "modelos": [
+    "Frozen (Mod.1)",
+    "Frozen (Mod.2) 6cm"
+   ]
+  },
+  {
+   "titulo": "Galinha Pintadinha",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/galinha_pintadinha.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/galinha-pintadinha-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Galinha Pintadinha (Mod.1) 6cm",
+     "modelo": "Galinha Pintadinha (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ],
+   "modelos": [
+    "Galinha Pintadinha (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Guerreiras do KPop",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/guerreiras_do_kpop.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/guerreiras-do-kpop-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Guerreiras do KPop (Mod.1) 6cm",
+     "modelo": "Guerreiras do KPop (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    }
+   ],
+   "modelos": [
+    "Guerreiras do KPop (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Gumball",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/gumball.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/gumball-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Gumball (Mod.1) 5cm",
+     "modelo": "Gumball (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    }
+   ],
+   "modelos": [
+    "Gumball (Mod.1) 5cm"
+   ]
+  },
+  {
    "titulo": "Harry Potter",
    "tema": "Desenhos ou Filmes Animados",
    "url": "Desenhos%20ou%20Filmes%20Animados/harry_potter.html",
@@ -3155,26 +3852,259 @@
      "preco": 24.0
     },
     {
+     "nome": "Harry Potter - Coruja (Mod.1) 5cm",
+     "modelo": "Harry Potter - Coruja (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Harry Potter - Kit (Mod.1) 4cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 50.0
+    },
+    {
      "nome": "Harry Potter - Kit (Mod.1) 5cm",
      "modelo": "Harry Potter - Kit (Mod.1)",
      "tamanho": "5cm",
      "preco": 60.0
     },
     {
+     "nome": "Harry Potter - Kit (Mod.1) 6cm",
+     "modelo": "Harry Potter - Kit (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    },
+    {
      "nome": "Harry Potter - Kit (Mod.1) 8cm",
      "modelo": "Harry Potter - Kit (Mod.1)",
      "tamanho": "8cm",
      "preco": 82.0
+    },
+    {
+     "nome": "Hermione (Mod.1) 8cm",
+     "modelo": "Hermione (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "HP - Harry Potter (Mod.1) 5cm",
+     "modelo": "HP - Harry Potter (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pomo de Ouro (Mod.1) 8cm",
+     "modelo": "Pomo de Ouro (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
     }
    ],
    "modelos": [
     "Harry Potter (Mod.1) 8cm",
-    "Harry Potter 2",
-    "Harry Potter",
+    "Harry Potter - Coruja (Mod.1) 5cm",
+    "Harry Potter - Kit (Mod.1) 4cm",
     "Harry Potter - Kit (Mod.1) 5cm",
     "Harry Potter - Kit (Mod.1) 6cm",
     "Harry Potter - Kit (Mod.1) 8cm",
+    "Hermione (Mod.1) 8cm",
+    "HP - Harry Potter (Mod.1) 5cm",
     "Pomo de Ouro (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Hello Kitty",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/hello_kitty.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/hello-kitty-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Hello Kitty (Mod.1) 10cm",
+     "modelo": "Hello Kitty (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.1) 6cm",
+     "modelo": "Hello Kitty (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.2) 6cm",
+     "modelo": "Hello Kitty (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.2) 8cm",
+     "modelo": "Hello Kitty (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.3) 10cm",
+     "modelo": "Hello Kitty (Mod.3)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.4) 10cm",
+     "modelo": "Hello Kitty (Mod.4)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.4) 8cm",
+     "modelo": "Hello Kitty (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.5) 6cm",
+     "modelo": "Hello Kitty (Mod.5)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.6) 8cm",
+     "modelo": "Hello Kitty (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.7) 8cm",
+     "modelo": "Hello Kitty (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Hello Kitty (Mod.8) 8cm",
+     "modelo": "Hello Kitty (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Keroppi (Mod.1) 8cm",
+     "modelo": "Keroppi (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Keroppi (Mod.2) 5cm",
+     "modelo": "Keroppi (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Kit Hello Kitty (Mod.1) 8cm",
+     "modelo": "Kit Hello Kitty (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Kit Hello Kitty (Mod.2) 6cm",
+     "modelo": "Kit Hello Kitty (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 50.0
+    }
+   ],
+   "modelos": [
+    "Hello Kitty (Mod.1) 10cm",
+    "Hello Kitty (Mod.1) 6cm",
+    "Hello Kitty (Mod.2) 6cm",
+    "Hello Kitty (Mod.2) 8cm",
+    "Hello Kitty (Mod.3) 10cm",
+    "Hello Kitty (Mod.4) 10cm",
+    "Hello Kitty (Mod.4) 8cm",
+    "Hello Kitty (Mod.5) 6cm",
+    "Hello Kitty (Mod.6) 8cm",
+    "Hello Kitty (Mod.7) 8cm",
+    "Hello Kitty (Mod.8) 8cm",
+    "Keroppi (Mod.1) 8cm",
+    "Keroppi (Mod.2) 5cm",
+    "Kit Hello Kitty (Mod.1) 8cm",
+    "Kit Hello Kitty (Mod.2) 6cm"
+   ]
+  },
+  {
+   "titulo": "Kit Monstros SA",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/kit_monstros_sa.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/kit-monstros-sa-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Kit Monstros SA (Mod.1) 6cm",
+     "modelo": "Kit Monstros SA (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 65.0
+    }
+   ],
+   "modelos": [
+    "Kit Monstros SA (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Léo, o caminhão",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/leo_o_caminhao.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/leo-o-caminhao-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Léo, o caminhão (Mod.1) 7cm",
+     "modelo": "Léo, o caminhão (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Léo, o caminhão (Mod.1) 7cm"
+   ]
+  },
+  {
+   "titulo": "Meu Malvado Favorito",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/meu_malvado_favorito.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/meu-malvado-favorito-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Meu Malvado Favorito (Mod.1) 5cm",
+     "modelo": "Meu Malvado Favorito (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Meu Malvado Favorito (Mod.1) 6cm",
+     "modelo": "Meu Malvado Favorito (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    }
+   ],
+   "modelos": [
+    "Meu Malvado Favorito (Mod.1) 5cm",
+    "Meu Malvado Favorito (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Michael Jackson",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/michael_jackson.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/michael-jackson-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Michael Jackson (Mod.1) 7cm",
+     "modelo": "Michael Jackson (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Michael Jackson (Mod.1) 7cm"
    ]
   },
   {
@@ -3256,6 +4186,1005 @@
     "Mickey e Minnie (Mod.1) 8cm",
     "Sapatinho Minnie (Mod.1) 6cm",
     "Sapatinho Minnie (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Moana",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/moana.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/moana-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Moana (Mod.2) 6cm",
+     "modelo": "Moana (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Moana (Mod.3) 7cm",
+     "modelo": "Moana (Mod.3)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    }
+   ],
+   "modelos": [
+    "Moana (Mod.2) 6cm",
+    "Moana (Mod.3) 7cm"
+   ]
+  },
+  {
+   "titulo": "Mulan",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/mulan.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/mulan-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Mulan (Mod.1) 6cm",
+     "modelo": "Mulan (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ],
+   "modelos": [
+    "Mulan (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Mundo Bita",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/mundo_bita.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/mundo-bita-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Elefante do Mundo Bita (Mod.1) 8cm",
+     "modelo": "Elefante do Mundo Bita (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Kit Bita (Mod.1) 6cm",
+     "modelo": "Kit Bita (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    }
+   ],
+   "modelos": [
+    "Elefante do Mundo Bita (Mod.1) 8cm",
+    "Kit Bita (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Naruto",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/naruto.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/naruto-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "imagem 2026-12-30 231153",
+     "modelo": "imagem 2026-12-30 231153",
+     "tamanho": "6cm",
+     "preco": 70.0
+    }
+   ],
+   "modelos": [
+    "imagem 2026-12-30 231153"
+   ]
+  },
+  {
+   "titulo": "One Piece",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/one_piece.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/one-piece-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "One Piece (Mod.1) 6cm",
+     "modelo": "One Piece (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 90.0
+    }
+   ],
+   "modelos": [
+    "One Piece (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "Patrulha Canina",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/patrulha_canina.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/patrulha-canina-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Patrulha Canina - PAW (Mod.1) 10cm",
+     "modelo": "Patrulha Canina - PAW (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Patrulha Canina Kit (Mod.1) 6cm",
+     "modelo": "Patrulha Canina Kit (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 100.0
+    },
+    {
+     "nome": "Patrulha Canina Kit (Mod.1) 7cm",
+     "modelo": "Patrulha Canina Kit (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 120.0
+    }
+   ],
+   "modelos": [
+    "Patrulha Canina - PAW (Mod.1) 10cm",
+    "Patrulha Canina Kit (Mod.1) 6cm",
+    "Patrulha Canina Kit (Mod.1) 7cm"
+   ]
+  },
+  {
+   "titulo": "Pepa Pig",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pepa_pig.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pepa-pig-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Peppa Pig (Mod.1) 6cm",
+     "modelo": "Peppa Pig (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 70.0
+    },
+    {
+     "nome": "Peppa Pig (Mod.1) 8cm",
+     "modelo": "Peppa Pig (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Peppa Pig (Mod.2) 5cm",
+     "modelo": "Peppa Pig (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 50.0
+    }
+   ],
+   "modelos": [
+    "Peppa Pig (Mod.1) 6cm",
+    "Peppa Pig (Mod.1) 8cm",
+    "Peppa Pig (Mod.2) 5cm"
+   ]
+  },
+  {
+   "titulo": "Pequena Sereia",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pequena_sereia.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pequena-sereia-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Linguado (Mod.1) 5cm",
+     "modelo": "Linguado (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Linguado (Mod.1) 6cm",
+     "modelo": "Linguado (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Linguado (Mod.1) 7cm",
+     "modelo": "Linguado (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Pequena Sereia Ariel (Mod.1) 5cm",
+     "modelo": "Pequena Sereia Ariel (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pequena Sereia Ariel (Mod.1) 9cm",
+     "modelo": "Pequena Sereia Ariel (Mod.1)",
+     "tamanho": "9cm",
+     "preco": 28.0
+    },
+    {
+     "nome": "Pequena Sereia Ariel Criança (Mod.1) 8cm",
+     "modelo": "Pequena Sereia Ariel Criança (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Linguado (Mod.1) 5cm",
+    "Linguado (Mod.1) 6cm",
+    "Linguado (Mod.1) 7cm",
+    "Pequena Sereia Ariel (Mod.1) 5cm",
+    "Pequena Sereia Ariel (Mod.1) 9cm",
+    "Pequena Sereia Ariel Criança (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Pequeno Príncipe",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pequeno_principe.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pequeno-principe-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pequeno Príncipe (Mod.1) 6cm",
+     "modelo": "Pequeno Príncipe (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    }
+   ],
+   "modelos": [
+    "Pequeno Príncipe (Mod.1) 6cm"
+   ]
+  },
+  {
+   "titulo": "PJ Masks",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pj_masks.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pj-masks-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "PJ Masks (Mod.1) 6cm",
+     "modelo": "PJ Masks (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "PJ Masks (Mod.1) 8cm",
+     "modelo": "PJ Masks (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 28.0
+    }
+   ],
+   "modelos": [
+    "PJ Masks (Mod.1) 6cm",
+    "PJ Masks (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Pochaco",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pochaco.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pochaco-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pochaco (Mod.1) 8cm",
+     "modelo": "Pochaco (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pochaco (Mod.2) 6cm",
+     "modelo": "Pochaco (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ],
+   "modelos": [
+    "Pochaco (Mod.1) 8cm",
+    "Pochaco (Mod.2) 6cm"
+   ]
+  },
+  {
+   "titulo": "Pokemon",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/pokemon.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/pokemon-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pikachu (Mod.1) 6cm",
+     "modelo": "Pikachu (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pikachu (Mod.1) 7cm",
+     "modelo": "Pikachu (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Pokebola (Mod.1) 5cm",
+     "modelo": "Pokebola (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pokebola (Mod.1) 6cm",
+     "modelo": "Pokebola (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Pokebola (Mod.2) 5cm",
+     "modelo": "Pokebola (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Pokemon (Mod.1) 6cm",
+     "modelo": "Pokemon (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    },
+    {
+     "nome": "Pokemon (Mod.1) 8cm",
+     "modelo": "Pokemon (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Pokemon (Mod.2) 8cm",
+     "modelo": "Pokemon (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pokemon (Mod.4) 5cm",
+     "modelo": "Pokemon (Mod.4)",
+     "tamanho": "5cm",
+     "preco": 65.0
+    }
+   ],
+   "modelos": [
+    "Pikachu (Mod.1) 6cm",
+    "Pikachu (Mod.1) 7cm",
+    "Pokebola (Mod.1) 5cm",
+    "Pokebola (Mod.1) 6cm",
+    "Pokebola (Mod.2) 5cm",
+    "Pokemon (Mod.1) 6cm",
+    "Pokemon (Mod.1) 8cm",
+    "Pokemon (Mod.2) 8cm",
+    "Pokemon (Mod.4) 5cm"
+   ]
+  },
+  {
+   "titulo": "Rei Leão",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/rei_leao.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/rei-leao-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Rei Leão (Mod.1) 5cm",
+     "modelo": "Rei Leão (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 45.0
+    },
+    {
+     "nome": "Rei Leão (Mod.1) 8cm",
+     "modelo": "Rei Leão (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 65.0
+    }
+   ],
+   "modelos": [
+    "Rei Leão (Mod.1) 5cm",
+    "Rei Leão (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Snoopy",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/snoopy.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/snoopy-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Snoop (Mod.1) 10cm",
+     "modelo": "Snoop (Mod.1)",
+     "tamanho": "10cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Snoopy - Kit (Mod.1) 5cm",
+     "modelo": "Snoopy - Kit (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Snoopy - Kit (Mod.1) 6cm",
+     "modelo": "Snoopy - Kit (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 65.0
+    },
+    {
+     "nome": "Snoopy - Kit (Mod.1) 8cm",
+     "modelo": "Snoopy - Kit (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Snoopy - Kit (Mod.2) 5cm",
+     "modelo": "Snoopy - Kit (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 55.0
+    },
+    {
+     "nome": "Snoopy - Kit (Mod.2) 6cm",
+     "modelo": "Snoopy - Kit (Mod.2)",
+     "tamanho": "6cm",
+     "preco": 60.0
+    }
+   ],
+   "modelos": [
+    "Snoop (Mod.1) 10cm",
+    "Snoopy - Kit (Mod.1) 5cm",
+    "Snoopy - Kit (Mod.1) 6cm",
+    "Snoopy - Kit (Mod.1) 8cm",
+    "Snoopy - Kit (Mod.2) 5cm",
+    "Snoopy - Kit (Mod.2) 6cm"
+   ]
+  },
+  {
+   "titulo": "StarWars",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/starwars.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/starwars-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Baby Yoda (Mod.1) 8cm",
+     "modelo": "Baby Yoda (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "StarWars (Mod.1) 7cm",
+     "modelo": "StarWars (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 80.0
+    }
+   ],
+   "modelos": [
+    "Baby Yoda (Mod.1) 8cm",
+    "StarWars (Mod.1) 7cm"
+   ]
+  },
+  {
+   "titulo": "Stitch",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/stitch.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/stitch-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Lilo (Mod.1) 11cm",
+     "modelo": "Lilo (Mod.1)",
+     "tamanho": "11cm",
+     "preco": 32.0
+    },
+    {
+     "nome": "Stitch (Mod.1) 6cm",
+     "modelo": "Stitch (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Stitch (Mod.1) 8cm",
+     "modelo": "Stitch (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.2) 4cm",
+     "modelo": "Stitch (Mod.2)",
+     "tamanho": "4cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Stitch (Mod.2) 5cm",
+     "modelo": "Stitch (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Stitch (Mod.2) 6,5cm",
+     "modelo": "Stitch (Mod.2)",
+     "tamanho": "6,5cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Stitch (Mod.2) 7cm",
+     "modelo": "Stitch (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Stitch (Mod.2) 8cm",
+     "modelo": "Stitch (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.3) 8cm",
+     "modelo": "Stitch (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.4) 4cm",
+     "modelo": "Stitch (Mod.4)",
+     "tamanho": "4cm",
+     "preco": 15.0
+    },
+    {
+     "nome": "Stitch (Mod.4) 8cm",
+     "modelo": "Stitch (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.5) 8cm",
+     "modelo": "Stitch (Mod.5)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.6) 5cm",
+     "modelo": "Stitch (Mod.6)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Stitch (Mod.6) 8cm",
+     "modelo": "Stitch (Mod.6)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.7) 5cm",
+     "modelo": "Stitch (Mod.7)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Stitch (Mod.7) 6cm",
+     "modelo": "Stitch (Mod.7)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Stitch (Mod.7) 8cm",
+     "modelo": "Stitch (Mod.7)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Stitch (Mod.8) 5cm",
+     "modelo": "Stitch (Mod.8)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Stitch (Mod.8) 6cm",
+     "modelo": "Stitch (Mod.8)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Stitch (Mod.8) 8cm",
+     "modelo": "Stitch (Mod.8)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Lilo (Mod.1) 11cm",
+    "Stitch (Mod.1) 6cm",
+    "Stitch (Mod.1) 8cm",
+    "Stitch (Mod.2) 4cm",
+    "Stitch (Mod.2) 5cm",
+    "Stitch (Mod.2) 6,5cm",
+    "Stitch (Mod.2) 7cm",
+    "Stitch (Mod.2) 8cm",
+    "Stitch (Mod.3) 8cm",
+    "Stitch (Mod.4) 4cm",
+    "Stitch (Mod.4) 8cm",
+    "Stitch (Mod.5) 8cm",
+    "Stitch (Mod.6) 5cm",
+    "Stitch (Mod.6) 8cm",
+    "Stitch (Mod.7) 5cm",
+    "Stitch (Mod.7) 6cm",
+    "Stitch (Mod.7) 8cm",
+    "Stitch (Mod.8) 5cm",
+    "Stitch (Mod.8) 6cm",
+    "Stitch (Mod.8) 8cm"
+   ]
+  },
+  {
+   "titulo": "Stranger Things",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/stranger_things.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/stranger-things-mini.jpg",
+   "palavras": [],
+   "itens": [],
+   "modelos": []
+  },
+  {
+   "titulo": "Toy Story",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/toy_story.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/toy-story-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Toy Story (Mod.1) 6cm",
+     "modelo": "Toy Story (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 100.0
+    },
+    {
+     "nome": "Toy Story (Mod.2) 7cm",
+     "modelo": "Toy Story (Mod.2)",
+     "tamanho": "7cm",
+     "preco": 22.0
+    },
+    {
+     "nome": "Toy Story (Mod.2) 8cm",
+     "modelo": "Toy Story (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Toy Story (Mod.3) 8cm",
+     "modelo": "Toy Story (Mod.3)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Toy Story (Mod.4) 8cm",
+     "modelo": "Toy Story (Mod.4)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Toy Story (Mod.1) 6cm",
+    "Toy Story (Mod.2) 7cm",
+    "Toy Story (Mod.2) 8cm",
+    "Toy Story (Mod.3) 8cm",
+    "Toy Story (Mod.4) 8cm"
+   ]
+  },
+  {
+   "titulo": "Transformers",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/transformers.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/transformers-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Transformers (Mod.1) 5cm",
+     "modelo": "Transformers (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 40.0
+    }
+   ],
+   "modelos": [
+    "Transformers (Mod.1) 5cm"
+   ]
+  },
+  {
+   "titulo": "Turma da Mônica",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/turma_da_monica.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/turma-da-monica-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Jogo da Velha - Turma da Mônica (Mod.1) 12cm",
+     "modelo": "Jogo da Velha - Turma da Mônica (Mod.1)",
+     "tamanho": "12cm",
+     "preco": 80.0
+    },
+    {
+     "nome": "Rosinha (Mod.1) 5cm",
+     "modelo": "Rosinha (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Rosinha (Mod.1) 6cm",
+     "modelo": "Rosinha (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Turma da Mônica (Mod.1) 5cm",
+     "modelo": "Turma da Mônica (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 75.0
+    }
+   ],
+   "modelos": [
+    "Jogo da Velha - Turma da Mônica (Mod.1) 12cm",
+    "Rosinha (Mod.1) 5cm",
+    "Rosinha (Mod.1) 6cm",
+    "Turma da Mônica (Mod.1) 5cm"
+   ]
+  },
+  {
+   "titulo": "Turma do Mickey",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/turma_do_mickey.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/turma-do-mickey-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Bermuda (Mod.1) 8cm",
+     "modelo": "Bermuda (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Bermuda (Mod.2) 5cm",
+     "modelo": "Bermuda (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Estrela (Mod.1) 8cm",
+     "modelo": "Estrela (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Kit Mickey (Mod.1) 5cm",
+     "modelo": "Kit Mickey (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Kit Mickey (Mod.1)",
+     "modelo": "Kit Mickey (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Kit Mickey (Mod.1) 7cm",
+     "modelo": "Kit Mickey (Mod.1)",
+     "tamanho": "7cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Kit Mickey (Mod.1) 8cm",
+     "modelo": "Kit Mickey (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Kit Mickey (Mod.1)",
+     "modelo": "Kit Mickey (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 40.0
+    },
+    {
+     "nome": "Lacinho Minnie (Mod.1) 6cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Lacinho Minnie (Mod.1) 8cm",
+     "modelo": "Lacinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 14.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Logos do Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Logos do Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Luva (Mod.1) 5cm",
+     "modelo": "Luva (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 9.0
+    },
+    {
+     "nome": "Luva (Mod.1) 6cm",
+     "modelo": "Luva (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Luva (Mod.1) 8cm",
+     "modelo": "Luva (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    },
+    {
+     "nome": "Luva (Mod.2) 5cm",
+     "modelo": "Luva (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Luva (Mod.2) 8cm",
+     "modelo": "Luva (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Mickey (Mod.2) 5cm",
+     "modelo": "Mickey (Mod.2)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Mickey (Safari) (Mod.1) 5cm",
+     "modelo": "Mickey Safari (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Mickey de Natal (Mod.1) 6cm",
+     "modelo": "Mickey de Natal (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 5cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 30.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 6cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 35.0
+    },
+    {
+     "nome": "Mickey e Minnie (Mod.1) 8cm",
+     "modelo": "Mickey e Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 42.0
+    },
+    {
+     "nome": "Números com Lacinho (Mod.1) 5cm",
+     "modelo": "Números com Lacinho (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Números com Lacinho (Mod.1) 8cm",
+     "modelo": "Números com Lacinho (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Pato Donald (Mod.1) 5cm",
+     "modelo": "Pato Donald (Mod.1)",
+     "tamanho": "5cm",
+     "preco": 18.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 6cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 10.0
+    },
+    {
+     "nome": "Sapatinho Minnie (Mod.1) 8cm",
+     "modelo": "Sapatinho Minnie (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 12.0
+    }
+   ],
+   "modelos": [
+    "Bermuda (Mod.1) 8cm",
+    "Bermuda (Mod.2) 5cm",
+    "Estrela (Mod.1) 8cm",
+    "Kit Mickey (Mod.1) 5cm",
+    "Kit Mickey (Mod.1)",
+    "Kit Mickey (Mod.1) 7cm",
+    "Kit Mickey (Mod.1) 8cm",
+    "Lacinho Minnie (Mod.1) 6cm",
+    "Lacinho Minnie (Mod.1) 8cm",
+    "Logos do Mickey e Minnie (Mod.1) 5cm",
+    "Logos do Mickey e Minnie (Mod.1) 6cm",
+    "Logos do Mickey e Minnie (Mod.1) 8cm",
+    "Luva (Mod.1) 5cm",
+    "Luva (Mod.1) 6cm",
+    "Luva (Mod.1) 8cm",
+    "Luva (Mod.2) 5cm",
+    "Luva (Mod.2) 8cm",
+    "Mickey (Mod.2) 5cm",
+    "Mickey (Safari) (Mod.1) 5cm",
+    "Mickey de Natal (Mod.1) 6cm",
+    "Mickey e Minnie (Mod.1) 5cm",
+    "Mickey e Minnie (Mod.1) 6cm",
+    "Mickey e Minnie (Mod.1) 8cm",
+    "Números com Lacinho (Mod.1) 5cm",
+    "Números com Lacinho (Mod.1) 8cm",
+    "Pato Donald (Mod.1) 5cm",
+    "Sapatinho Minnie (Mod.1) 6cm",
+    "Sapatinho Minnie (Mod.1) 8cm"
+   ]
+  },
+  {
+   "titulo": "Ursinho Pooh",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/ursinho_pooh.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/ursinho-pooh-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Pote de Mel (Mod.1) 4cm",
+     "modelo": "Pote de Mel (Mod.1)",
+     "tamanho": "4cm",
+     "preco": 16.0
+    },
+    {
+     "nome": "Ursinho Pooh (Mod.1) 6cm",
+     "modelo": "Ursinho Pooh (Mod.1)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    },
+    {
+     "nome": "Ursinho Pooh (Mod.3) 6cm",
+     "modelo": "Ursinho Pooh (Mod.3)",
+     "tamanho": "6cm",
+     "preco": 20.0
+    }
+   ],
+   "modelos": [
+    "Pote de Mel (Mod.1) 4cm",
+    "Ursinho Pooh (Mod.1) 6cm",
+    "Ursinho Pooh (Mod.3) 6cm"
+   ]
+  },
+  {
+   "titulo": "Ursinhos Carinhosos",
+   "tema": "Desenhos ou Filmes Animados",
+   "url": "Desenhos%20ou%20Filmes%20Animados/ursinhos_carinhosos.html",
+   "imagem": "Desenhos%20ou%20Filmes%20Animados/previa/ursinhos-carinhosos-mini.jpg",
+   "palavras": [],
+   "itens": [
+    {
+     "nome": "Ursinhos Carinhosos (Mod.1) 8cm",
+     "modelo": "Ursinhos Carinhosos (Mod.1)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    },
+    {
+     "nome": "Ursinhos Carinhosos (Mod.2) 8cm",
+     "modelo": "Ursinhos Carinhosos (Mod.2)",
+     "tamanho": "8cm",
+     "preco": 24.0
+    }
+   ],
+   "modelos": [
+    "Ursinhos Carinhosos (Mod.1) 8cm",
+    "Ursinhos Carinhosos (Mod.2) 8cm"
    ]
   },
   {
